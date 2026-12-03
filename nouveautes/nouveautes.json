@@ -1,1 +1,61 @@
-{"Versions": [{"Version": "1.5.1", "Items": []}]}
+{
+  "Versions": [
+    {
+      "Version": "1.5.2",
+      "Items": [
+        {
+          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.2/builder.png",
+          "Titre": {
+            "en": "A brand new Builder",
+            "fr": "Un tout nouveau Builder",
+            "es": "Un Builder totalmente nuevo",
+            "pt": "Um Builder todo novo",
+            "ru": "Совершенно новый Builder"
+          },
+          "Texte": {
+            "en": "Pick a base shape (cross, dot, circle, T, corners...), then shape it with all the settings. Want more? Draw it pixel by pixel.",
+            "fr": "Choisis une forme de base (croix, point, cercle, T, coins...), puis règle-la avec tous les réglages. Envie d'aller plus loin ? Dessine-la pixel par pixel.",
+            "es": "Elige una forma base (cruz, punto, círculo, T, esquinas...) y ajústala con todos los ajustes. ¿Quieres más? Dibújala píxel a píxel.",
+            "pt": "Escolha uma forma base (cruz, ponto, círculo, T, cantos...) e ajuste com todas as opções. Quer mais? Desenhe pixel por pixel.",
+            "ru": "Выбери базовую форму (крест, точка, круг, T, уголки...) и настрой её как хочешь. Хочешь больше? Нарисуй по пикселям."
+          }
+        },
+        {
+          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.2/communaute.png",
+          "Titre": {
+            "en": "Share your crosshairs with everyone",
+            "fr": "Partage tes viseurs avec tout le monde",
+            "es": "Comparte tus miras con todos",
+            "pt": "Compartilhe suas miras com todo mundo",
+            "ru": "Делись своими прицелами со всеми"
+          },
+          "Texte": {
+            "en": "Save a crosshair from the Builder and it can join the Community crosshairs. Anonymous, or with your name if you want.",
+            "fr": "Enregistre un viseur depuis le Builder et il peut rejoindre les viseurs de la Communauté. En anonyme, ou avec ton pseudo si tu veux.",
+            "es": "Guarda una mira desde el Builder y podrá unirse a las miras de la Comunidad. Anónima, o con tu nombre si quieres.",
+            "pt": "Salve uma mira pelo Builder e ela pode entrar nas miras da Comunidade. Anônima, ou com seu nome se quiser.",
+            "ru": "Сохрани прицел в Builder, и он может попасть в прицелы сообщества. Анонимно или с твоим ником, как захочешь."
+          }
+        },
+        {
+          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.2/codes.png",
+          "Titre": {
+            "en": "Much shorter codes",
+            "fr": "Des codes bien plus courts",
+            "es": "Códigos mucho más cortos",
+            "pt": "Códigos bem mais curtos",
+            "ru": "Коды стали намного короче"
+          },
+          "Texte": {
+            "en": "Crosshair and colour codes are now 2 to 3 times shorter: easy to paste in a comment or a message. Old codes still work.",
+            "fr": "Les codes de viseur et de couleurs sont maintenant 2 à 3 fois plus courts : faciles à coller en commentaire ou en message. Les anciens codes marchent toujours.",
+            "es": "Los códigos de mira y de colores ahora son de 2 a 3 veces más cortos: fáciles de pegar en un comentario o un mensaje. Los códigos antiguos siguen funcionando.",
+            "pt": "Os códigos de mira e de cores agora são 2 a 3 vezes mais curtos: fáceis de colar num comentário ou mensagem. Os códigos antigos continuam funcionando.",
+            "ru": "Коды прицелов и цветов стали в 2–3 раза короче: их легко вставить в комментарий или сообщение. Старые коды по-прежнему работают."
+          }
+        }
+      ]
+    },
+    { "Version": "1.5.1", "Items": [] }
+  ]
+}
