@@ -1,6 +1,6 @@
 # Crosshair Patch – Privacy policy
 
-_Last updated: December 3, 2026_
+_Last updated: December 4, 2026_
 
 Crosshair Patch shows a custom crosshair on top of your screen. It does not read or modify any game.
 
@@ -13,7 +13,13 @@ Starting with version 1.3.0, the app sends **anonymous usage statistics** to und
 - views of the Pro screen, and the result of a purchase attempt (completed, cancelled, error);
 - technical context: app version, language, country (from your Windows region setting), Windows version and screen resolution, and whether the app was installed from the Microsoft Store.
 
-Each installation gets a **random identifier** that is not linked to you. The app **never** sends your name, email address, Microsoft account, computer name, files, IP address, or anything about the game you play. Purchases are handled entirely by the Microsoft Store: the app never sees your payment details.
+Starting with version 1.5.5, it also sends:
+- the **name of the fullscreen game** in front while Crosshair Patch runs (for example "Valorant"), so we know which games to support first. Only the program's name: never anything from inside the game. Browsers, video players and common apps are never reported;
+- the words typed in the **library search box** and the number of results, so we can add the crosshairs players look for;
+- **crash reports**: the type of error and where it happened in the app's code, nothing else;
+- whether the Xbox Game Bar widget is installed and pinned, and how long the Pro screen stayed open.
+
+Each installation gets a **random identifier** that is not linked to you. The app **never** sends your name, email address, Microsoft account, computer name, files, IP address, or anything from inside the game you play (only its name, see above). Purchases are handled entirely by the Microsoft Store: the app never sees your payment details.
 
 The statistics are processed by PostHog (servers in the European Union) on our behalf, and are used only to improve Crosshair Patch. They are never sold or used for advertising.
 
@@ -36,9 +42,10 @@ Crosshair Patch affiche un viseur personnalisé par-dessus ton écran. Il ne lit
 **Statistiques d'utilisation anonymes (depuis la 1.3.0) :**
 - pages visitées, viseur choisi et fonctions utilisées ;
 - affichage de l'écran Pro et résultat d'une tentative d'achat ;
-- version, langue, pays (réglage régional de Windows), version de Windows, résolution d'écran.
+- version, langue, pays (réglage régional de Windows), version de Windows, résolution d'écran ;
+- depuis la 1.5.5 : le **nom du jeu en plein écran** au premier plan (par exemple « Valorant », jamais rien de ce qui se passe dans le jeu ; jamais les navigateurs, lecteurs vidéo et logiciels courants), les mots tapés dans la **recherche de la bibliothèque** avec le nombre de résultats, les **rapports de plantage** (type d'erreur et endroit dans le code), l'état du widget Xbox Game Bar et le temps passé sur l'écran Pro.
 
-Chaque installation reçoit un **identifiant aléatoire** qui n'est pas lié à toi. Jamais de nom, d'e-mail, de compte Microsoft, de nom de PC, de fichiers, d'adresse IP, ni rien sur le jeu. Les paiements sont gérés entièrement par le Microsoft Store.
+Chaque installation reçoit un **identifiant aléatoire** qui n'est pas lié à toi. Jamais de nom, d'e-mail, de compte Microsoft, de nom de PC, de fichiers, d'adresse IP, ni rien de ce qui se passe dans le jeu (seulement son nom, voir plus haut). Les paiements sont gérés entièrement par le Microsoft Store.
 
 Les statistiques sont traitées par PostHog (serveurs dans l'Union européenne), uniquement pour améliorer l'appli, et ne sont jamais vendues ni utilisées pour de la publicité.
 
