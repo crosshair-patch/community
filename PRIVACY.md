@@ -18,6 +18,7 @@ Starting with version 1.5.5, it also sends:
 - the words typed in the **library search box** and the number of results, so we can add the crosshairs players look for;
 - **crash reports**: the type of error and where it happened in the app's code, nothing else;
 - whether the Xbox Game Bar widget is installed and pinned, and how long the Pro screen stayed open.
+- for a Pro subscription: the date the current period ends (free trial or paid month), so we know whether a subscription is in its free trial or paid. Never any payment details.
 
 Each installation gets a **random identifier** that is not linked to you. The app **never** sends your name, email address, Microsoft account, computer name, files, IP address, or anything from inside the game you play (only its name, see above). Purchases are handled entirely by the Microsoft Store: the app never sees your payment details.
 
@@ -43,7 +44,7 @@ Crosshair Patch affiche un viseur personnalisé par-dessus ton écran. Il ne lit
 - pages visitées, viseur choisi et fonctions utilisées ;
 - affichage de l'écran Pro et résultat d'une tentative d'achat ;
 - version, langue, pays (réglage régional de Windows), version de Windows, résolution d'écran ;
-- depuis la 1.5.5 : le **nom du jeu en plein écran** au premier plan (par exemple « Valorant », jamais rien de ce qui se passe dans le jeu ; jamais les navigateurs, lecteurs vidéo et logiciels courants), les mots tapés dans la **recherche de la bibliothèque** avec le nombre de résultats, les **rapports de plantage** (type d'erreur et endroit dans le code), l'état du widget Xbox Game Bar et le temps passé sur l'écran Pro.
+- depuis la 1.5.5 : le **nom du jeu en plein écran** au premier plan (par exemple « Valorant », jamais rien de ce qui se passe dans le jeu ; jamais les navigateurs, lecteurs vidéo et logiciels courants), les mots tapés dans la **recherche de la bibliothèque** avec le nombre de résultats, les **rapports de plantage** (type d'erreur et endroit dans le code), l'état du widget Xbox Game Bar, le temps passé sur l'écran Pro et, pour un abonnement Pro, la date de fin de la période en cours (essai gratuit ou mois payé), jamais tes informations de paiement.
 
 Chaque installation reçoit un **identifiant aléatoire** qui n'est pas lié à toi. Jamais de nom, d'e-mail, de compte Microsoft, de nom de PC, de fichiers, d'adresse IP, ni rien de ce qui se passe dans le jeu (seulement son nom, voir plus haut). Les paiements sont gérés entièrement par le Microsoft Store.
 
