@@ -1,6 +1,22 @@
 {
  "Crosshairs": [
   {
+   "Nom": "Magenta Circle",
+   "Code": "CX-AQD_AP8EBgoUFgQwrAI"
+  },
+  {
+   "Nom": "Red Chevron",
+   "Code": "CX-AQD_OzsEESIlBA"
+  },
+  {
+   "Nom": "White Cross",
+   "Code": "CX-AQD___8R"
+  },
+  {
+   "Nom": "White Circle",
+   "Code": "CX-AQD___8EBgoUFgQwrAI"
+  },
+  {
    "Nom": "Red Chevron",
    "Code": "CX-AQD_OzsCBAQFCAgAERUMHgggCCEEIiMIJQQwtAE"
   },
