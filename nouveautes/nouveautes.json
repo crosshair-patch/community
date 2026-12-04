@@ -1,6 +1,35 @@
 {
   "Versions": [
-    { "Version": "1.5.3", "Items": [] },
+    {
+      "Version": "1.5.5",
+      "Items": [
+        {
+          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.5/zoom-hd.png",
+          "Titre": {
+            "en": "A sharper, freer zoom",
+            "fr": "Un zoom plus net et plus libre",
+            "es": "Un zoom más nítido y más libre",
+            "pt": "Um zoom mais nítido e mais livre",
+            "ru": "Зум чётче и свободнее"
+          },
+          "Texte": {
+            "en": "New HD mode with real sharpening, adjustable smoothing and filters. Put the zoom anywhere on your screen, bind it to any key, and your crosshair now stays clean inside it.",
+            "fr": "Nouveau mode HD avec une vraie netteté, un lissage réglable et des filtres. Place le zoom où tu veux sur l'écran, mets-le sur n'importe quelle touche, et ton viseur reste propre dedans.",
+            "es": "Nuevo modo HD con nitidez real, suavizado ajustable y filtros. Pon el zoom donde quieras en la pantalla, asígnalo a cualquier tecla y tu mira se ve limpia dentro.",
+            "pt": "Novo modo HD com nitidez de verdade, suavização ajustável e filtros. Coloque o zoom onde quiser na tela, use qualquer tecla, e sua mira fica limpa dentro dele.",
+            "ru": "Новый режим HD с настоящей резкостью, настраиваемым сглаживанием и фильтрами. Ставь зум в любое место экрана, на любую клавишу — прицел внутри остаётся чётким."
+          }
+        }
+      ]
+    },
+    {
+      "Version": "1.5.4",
+      "Items": []
+    },
+    {
+      "Version": "1.5.3",
+      "Items": []
+    },
     {
       "Version": "1.5.2",
       "Items": [
@@ -57,6 +86,9 @@
         }
       ]
     },
-    { "Version": "1.5.1", "Items": [] }
+    {
+      "Version": "1.5.1",
+      "Items": []
+    }
   ]
 }
