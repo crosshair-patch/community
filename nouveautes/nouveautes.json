@@ -1,6 +1,32 @@
 {
   "Versions": [
     {
+      "Version": "1.5.6",
+      "Items": [
+        {
+          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.6/langues.png",
+          "Titre": {
+            "en": "Now in German and Polish",
+            "fr": "Maintenant en allemand et en polonais",
+            "es": "Ahora en alemán y polaco",
+            "pt": "Agora em alemão e polonês",
+            "ru": "Теперь на немецком и польском",
+            "de": "Jetzt auf Deutsch und Polnisch",
+            "pl": "Teraz po niemiecku i po polsku"
+          },
+          "Texte": {
+            "en": "Crosshair Patch now speaks Deutsch and Polski. It picks your Windows language by itself, or choose it with the globe at the bottom left.",
+            "fr": "Crosshair Patch parle maintenant allemand et polonais. Il prend la langue de Windows tout seul, ou choisis-la avec le globe en bas à gauche.",
+            "es": "Crosshair Patch ahora habla alemán y polaco. Toma solo el idioma de Windows, o elígelo con el globo abajo a la izquierda.",
+            "pt": "O Crosshair Patch agora fala alemão e polonês. Ele usa o idioma do Windows sozinho, ou escolha com o globo no canto inferior esquerdo.",
+            "ru": "Crosshair Patch теперь говорит по-немецки и по-польски. Язык Windows выбирается сам, или выбери его глобусом внизу слева.",
+            "de": "Crosshair Patch spricht jetzt Deutsch und Polnisch. Es übernimmt deine Windows-Sprache von selbst, oder wähl sie mit dem Globus unten links.",
+            "pl": "Crosshair Patch mówi teraz po niemiecku i po polsku. Sam wybiera język Windows, albo zmień go globusem w lewym dolnym rogu."
+          }
+        }
+      ]
+    },
+    {
       "Version": "1.5.5",
       "Items": [
         {
