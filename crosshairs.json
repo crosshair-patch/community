@@ -1,6 +1,14 @@
 {
  "Crosshairs": [
   {
+   "Nom": "Cyan Cross",
+   "Code": "CX-AQAAv_8"
+  },
+  {
+   "Nom": "Green Cross",
+   "Code": "CX-AQ"
+  },
+  {
    "Nom": "Green T",
    "Code": "CX-AQo"
   },
