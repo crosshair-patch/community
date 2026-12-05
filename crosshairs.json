@@ -1,6 +1,26 @@
 {
  "Crosshairs": [
   {
+   "Nom": "Red Cross",
+   "Code": "CX-AQD_OzsCAAUGBgYIABUEGhAeBCAEIQQjBDDAAg"
+  },
+  {
+   "Nom": "Neon Cyan Cross",
+   "Code": "CX-AQAA__8FEAYQCAQRHgQgBCEEIwQyZA"
+  },
+  {
+   "Nom": "Neon Cyan Cross",
+   "Code": "CX-AQAA__8FBgYGCAIwwAIyPA"
+  },
+  {
+   "Nom": "White Cross",
+   "Code": "CX-AQD___8wZA"
+  },
+  {
+   "Nom": "White Cross",
+   "Code": "CX-AQD___8BYQIACAARFgoeDiAOIQYjDiUKMJAD"
+  },
+  {
    "Nom": "Green Cross",
    "Code": "CX-AQUKBg4RFQQeBiAGIQQjBg"
   },
