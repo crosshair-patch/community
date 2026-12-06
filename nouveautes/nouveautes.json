@@ -1,29 +1,8 @@
 {
   "Versions": [
     {
-      "Version": "1.5.7",
+      "Version": "1.5.8",
       "Items": [
-        {
-          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.7/vibrance.png",
-          "Titre": {
-            "en": "New: Vibrance",
-            "fr": "Nouveau : Vibrance",
-            "es": "Nuevo: Intensidad",
-            "pt": "Novo: Vibratilidade",
-            "ru": "Новое: Сочность",
-            "de": "Neu: Dynamik",
-            "pl": "Nowość: Jaskrawość"
-          },
-          "Texte": {
-            "en": "A new Vibrance slider in Colours (Pro): it boosts dull colours, like grey roads and walls, more than colours that are already bright. Your game pops without blown-out colours.",
-            "fr": "Nouvelle barre Vibrance dans Couleurs (Pro) : elle booste les couleurs ternes, comme les routes et les murs gris, plus que celles qui sont déjà vives. Ton jeu éclate sans couleurs cramées.",
-            "es": "Nueva barra Intensidad en Colores (Pro): realza los colores apagados, como carreteras y paredes grises, más que los que ya son vivos. Tu juego brilla sin colores quemados.",
-            "pt": "Nova barra Vibratilidade em Cores (Pro): realça as cores apagadas, como ruas e paredes cinza, mais do que as que já são vivas. Seu jogo ganha vida sem cores estouradas.",
-            "ru": "Новый ползунок «Сочность» в разделе «Цвета» (Pro): он усиливает тусклые цвета, например серые дороги и стены, сильнее, чем уже яркие. Игра становится сочнее без пересвеченных цветов.",
-            "de": "Neuer Regler Dynamik unter Farben (Pro): Er verstärkt matte Farben wie graue Straßen und Wände stärker als Farben, die schon kräftig sind. Dein Spiel leuchtet, ohne dass Farben ausbrennen.",
-            "pl": "Nowy suwak Jaskrawość w Kolorach (Pro): wzmacnia matowe kolory, jak szare drogi i ściany, bardziej niż te, które już są żywe. Gra nabiera kolorów bez przepalonych barw."
-          }
-        },
         {
           "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.7/potato.png",
           "Titre": {
@@ -64,6 +43,32 @@
             "ru": "В разделе «Цвета» (Pro) нажми «Сохранить этот вид», чтобы хранить до 12 видов и переключаться в один клик или в игре клавишей. Пресеты стали намного сильнее, а в «Расширенных» и «Кривых» есть 8 мощных пресетов.",
             "de": "Unter Farben (Pro) drückst du auf „Diesen Look speichern“, um bis zu 12 Looks zu behalten und per Klick oder im Spiel per Taste zu wechseln. Die Presets sind viel stärker, und Erweitert und Kurven haben 8 starke Presets.",
             "pl": "W Kolorach (Pro) naciśnij „Zapisz ten wygląd”, aby trzymać do 12 wyglądów i przełączać je jednym kliknięciem albo w grze klawiszem. Presety są dużo mocniejsze, a Zaawansowane i Krzywe mają 8 mocnych presetów."
+          }
+        }
+      ]
+    },
+    {
+      "Version": "1.5.7",
+      "Items": [
+        {
+          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.7/vibrance.png",
+          "Titre": {
+            "en": "New: Vibrance",
+            "fr": "Nouveau : Vibrance",
+            "es": "Nuevo: Intensidad",
+            "pt": "Novo: Vibratilidade",
+            "ru": "Новое: Сочность",
+            "de": "Neu: Dynamik",
+            "pl": "Nowość: Jaskrawość"
+          },
+          "Texte": {
+            "en": "A new Vibrance slider in Colours (Pro): it boosts dull colours, like grey roads and walls, more than colours that are already bright. Your game pops without blown-out colours.",
+            "fr": "Nouvelle barre Vibrance dans Couleurs (Pro) : elle booste les couleurs ternes, comme les routes et les murs gris, plus que celles qui sont déjà vives. Ton jeu éclate sans couleurs cramées.",
+            "es": "Nueva barra Intensidad en Colores (Pro): realza los colores apagados, como carreteras y paredes grises, más que los que ya son vivos. Tu juego brilla sin colores quemados.",
+            "pt": "Nova barra Vibratilidade em Cores (Pro): realça as cores apagadas, como ruas e paredes cinza, mais do que as que já são vivas. Seu jogo ganha vida sem cores estouradas.",
+            "ru": "Новый ползунок «Сочность» в разделе «Цвета» (Pro): он усиливает тусклые цвета, например серые дороги и стены, сильнее, чем уже яркие. Игра становится сочнее без пересвеченных цветов.",
+            "de": "Neuer Regler Dynamik unter Farben (Pro): Er verstärkt matte Farben wie graue Straßen und Wände stärker als Farben, die schon kräftig sind. Dein Spiel leuchtet, ohne dass Farben ausbrennen.",
+            "pl": "Nowy suwak Jaskrawość w Kolorach (Pro): wzmacnia matowe kolory, jak szare drogi i ściany, bardziej niż te, które już są żywe. Gra nabiera kolorów bez przepalonych barw."
           }
         }
       ]
