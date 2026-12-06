@@ -1,6 +1,50 @@
 {
  "Crosshairs": [
   {
+   "Nom": "Violet Dot",
+   "Code": "CX-AQCbXP8EBRYREgwZMIwB"
+  },
+  {
+   "Nom": "White Cross",
+   "Code": "CX-AQD___8woAE"
+  },
+  {
+   "Nom": "Red X",
+   "Code": "CX-AQD_OzsRGDCkAw"
+  },
+  {
+   "Nom": "Red Cross",
+   "Code": "CX-AQD_OzsFHAgCMHg"
+  },
+  {
+   "Nom": "Neon Green Cross",
+   "Code": "CX-AQUGBgYIAjDAAjJk"
+  },
+  {
+   "Nom": "Red Cross",
+   "Code": "CX-AQD_OzsFFAgCMHg"
+  },
+  {
+   "Nom": "Green X",
+   "Code": "CX-AQUWBgIIBBgweA"
+  },
+  {
+   "Nom": "Cyan Cross",
+   "Code": "CX-AQAA__8w8AE"
+  },
+  {
+   "Nom": "Green Cross",
+   "Code": "CX-AQIABQYGBjC0AQ"
+  },
+  {
+   "Nom": "Green Cross",
+   "Code": "CX-AQUGBgYwtAE"
+  },
+  {
+   "Nom": "Green Cross",
+   "Code": "CX-AQUOBg4ICBUEHgQgBCEEIwQ"
+  },
+  {
    "Nom": "Red Cross",
    "Code": "CX-AQD_OzsBOwUOBgoIABUMMNwB"
   },
