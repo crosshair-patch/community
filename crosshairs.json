@@ -1,6 +1,59 @@
 {
  "Crosshairs": [
   {
+   "Nom": "White Dot",
+   "Code": "CX-AQD___8CBgQREgwZMKQD"
+  },
+  {
+   "Nom": "Red Cross",
+   "Auteur": "ggs",
+   "Code": "CX-AQD_OzsCAAgE"
+  },
+  {
+   "Nom": "White Cross",
+   "Code": "CX-AQD___8FCgYKMNwB"
+  },
+  {
+   "Nom": "Pink Dot",
+   "Code": "CX-AQD_abQCAAQREgwZMKQD"
+  },
+  {
+   "Nom": "Violet Cross",
+   "Code": "CX-AQCbXP8FIgYgMHg"
+  },
+  {
+   "Nom": "Magenta Cross",
+   "Code": "CX-AQD_AP8BTQUSBgg"
+  },
+  {
+   "Nom": "Blue Dot",
+   "Code": "CX-AQAea_8BTQQREgwZHjwgPCEeIzw"
+  },
+  {
+   "Nom": "Blue Dot",
+   "Code": "CX-AQAea_8BTQQREgwZIAwhBg"
+  },
+  {
+   "Nom": "Red X",
+   "Code": "CX-AQD_OzsCAAgAGDBk"
+  },
+  {
+   "Nom": "Green Chevron",
+   "Code": "CX-AQQFBhEWBB4SIBIiIxIlBDC0AQ"
+  },
+  {
+   "Nom": "Green Cross",
+   "Code": "CX-AQgAMGQ"
+  },
+  {
+   "Nom": "Red Cross",
+   "Code": "CX-AQD_OzsFDgYOCAAVBB4EIAQhBCMEMGQ"
+  },
+  {
+   "Nom": "Pixel Art",
+   "Code": "CX-AmNgYGBgYmBRE5cU4mM4wFDBIMfA3sD4wL79_8P_P-r_yR-AiTAYMKgzARWnqhSC1TIEADlSDgwMjEtgjBAG1lAH0dCsJYyrpq1ykFoZGsIYGsAgiqIGxGBlYAAA"
+  },
+  {
    "Nom": "Green Cross",
    "Code": "CX-AQIEETCgAQ"
   },
