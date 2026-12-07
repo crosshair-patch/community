@@ -1,6 +1,49 @@
 {
  "Crosshairs": [
   {
+   "Nom": "Orange Pixel",
+   "Code": "CX-AmP438PAxMCiJiXFw8PGkABC_P__f0iAsA1SAA"
+  },
+  {
+   "Nom": "Violet Pixel",
+   "Code": "CX-AmOYHfOfiYFFTVKCT4CZgYfBgOEAmLK3__MHwWM4YJACAA"
+  },
+  {
+   "Nom": "Red Cross",
+   "Code": "CX-AQD_OzsCAAUKMIwB"
+  },
+  {
+   "Nom": "Magenta Cross",
+   "Code": "CX-AQD_AP8VBB4EIAQhBCME"
+  },
+  {
+   "Nom": "Pixel Art",
+   "Code": "CX-AmNgYGBgYmBRk5Lh4eBn-PAfDIAMdSagxH9ra5A4QygDQyZDaGZo1KqlQARkALlAQYMeRgA"
+  },
+  {
+   "Nom": "Orange Cross",
+   "Code": "CX-AQD_f1AREggw3AE"
+  },
+  {
+   "Nom": "Magenta Cross",
+   "Code": "CX-AQD_AP8FBgYGCAIwwAI"
+  },
+  {
+   "Nom": "Cyan Cross",
+   "Auteur": "baba",
+   "Code": "CX-AQAAv_8FCAYIFQYeCCAIIQQjCDBk"
+  },
+  {
+   "Nom": "White Cross",
+   "Auteur": "floresnt",
+   "Code": "CX-AQD___8CAAMyBQQGBAgCECM"
+  },
+  {
+   "Nom": "Cyan X",
+   "Auteur": "stfn",
+   "Code": "CX-AQAA__8CAAYACAQVHBgeBCAEIQQjBDC0AQ"
+  },
+  {
    "Nom": "White Dot",
    "Code": "CX-AQD___8CBgQREgwZMKQD"
   },
