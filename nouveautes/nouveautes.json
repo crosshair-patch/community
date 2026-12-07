@@ -1,6 +1,32 @@
 {
   "Versions": [
     {
+      "Version": "1.5.9",
+      "Items": [
+        {
+          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.9/paiement.png",
+          "Titre": {
+            "en": "Pay with Apple Pay, Google Pay, BLIK...",
+            "fr": "Paie avec Apple Pay, Google Pay, BLIK...",
+            "es": "Paga con Apple Pay, Google Pay, BLIK...",
+            "pt": "Pague com Apple Pay, Google Pay, BLIK...",
+            "ru": "Оплата через Apple Pay, Google Pay, BLIK...",
+            "de": "Bezahlen mit Apple Pay, Google Pay, BLIK...",
+            "pl": "Płać przez Apple Pay, Google Pay, BLIK..."
+          },
+          "Texte": {
+            "en": "No card? On the Pro screen, click the green link at the bottom: Apple Pay, Google Pay, Klarna, BLIK, Bancontact and more. Pay in your browser and Pro unlocks here by itself.",
+            "fr": "Pas de carte ? Sur l'écran Pro, clique sur le lien vert en bas : Apple Pay, Google Pay, Klarna, BLIK, Bancontact et plus. Tu paies dans ton navigateur et Pro se débloque tout seul ici.",
+            "es": "¿Sin tarjeta? En la pantalla Pro, haz clic en el enlace verde de abajo: Apple Pay, Google Pay, Klarna, BLIK, Bancontact y más. Pagas en tu navegador y Pro se desbloquea solo aquí.",
+            "pt": "Sem cartão? Na tela Pro, clique no link verde embaixo: Apple Pay, Google Pay, Klarna, BLIK, Bancontact e mais. Pague no navegador e o Pro é liberado aqui sozinho.",
+            "ru": "Нет карты? На экране Pro нажми зелёную ссылку внизу: Apple Pay, Google Pay, Klarna, BLIK, Bancontact и другие. Оплати в браузере, и Pro включится здесь сам.",
+            "de": "Keine Karte? Klicke im Pro-Fenster unten auf den grünen Link: Apple Pay, Google Pay, Klarna, BLIK, Bancontact und mehr. Du zahlst im Browser und Pro wird hier von selbst freigeschaltet.",
+            "pl": "Nie masz karty? Na ekranie Pro kliknij zielony link na dole: Apple Pay, Google Pay, Klarna, BLIK, Bancontact i inne. Płacisz w przeglądarce, a Pro odblokuje się tutaj samo."
+          }
+        }
+      ]
+    },
+    {
       "Version": "1.5.8",
       "Items": [
         {
