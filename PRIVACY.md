@@ -20,6 +20,12 @@ Starting with version 1.5.5, it also sends:
 - whether the Xbox Game Bar widget is installed and pinned, and how long the Pro screen stayed open.
 - for a Pro subscription: the date the current period ends (free trial or paid month), so we know whether a subscription is in its free trial or paid. Never any payment details.
 
+Starting with version 1.6.0, it also sends:
+- when the app asks you to rate it, and when it suggests another way to pay after an unfinished purchase;
+- **errors the app recovered from** on its own: the type of error, where it happened in the app's code and its message, with any file or folder path removed;
+- when a code is pasted into the library search box: only its kind (crosshair, colours, Pro or invite code), never the code itself;
+- use of the invite window (opened, invite copied, code used and its result), and the number of friends validated.
+
 Each installation gets a **random identifier** that is not linked to you. The app **never** sends your name, email address, Microsoft account, computer name, files, IP address, or anything from inside the game you play (only its name, see above). Purchases are handled by the Microsoft Store or, if you choose another way to pay, by Stripe (see below): the app never sees your payment details.
 
 The statistics are processed by PostHog (servers in the European Union) on our behalf, and are used only to improve Crosshair Patch. They are never sold or used for advertising.
@@ -33,6 +39,14 @@ Starting with version 1.5.9, you can also buy Pro through **Stripe** instead of 
 - to block abuse, the server also counts requests per IP address for a few minutes, using a scrambled (hashed) form of the address, deleted after 24 hours at most.
 
 Purchases made through the Microsoft Store are not concerned and send nothing to Stripe.
+
+## Inviting friends
+Starting with version 1.6.0, you can invite friends: your friend gets free Pro days, and you get free Pro days when your friend really plays with the app. Only if you open the invite window or use an invite code, our licence server (Cloudflare, Europe) keeps:
+- the **fingerprint of your PC** (see above) and your **invite code**;
+- for an invited friend: who invited them (the other PC's fingerprint), and **how much they actively played** with the app during their first 14 days: minutes with a game in front, the crosshair on and the mouse or keyboard in use, on how many different days, and how many times a crosshair or setting was changed. Never anything from inside the game, never which game;
+- a **scrambled (hashed) form of your network address**, so that an invite can't be used on the inviter's own network. For an invited friend it is deleted as soon as the invite is validated or expires; for the inviter it is replaced at each check.
+
+No name, email address or account is needed or stored for invites.
 
 ## Crosshairs you share with the community
 Starting with version 1.5.2, when you save a crosshair in the Builder with **"Share in the community"** checked (you can uncheck it), the app sends that crosshair's code and, only if you typed one, the **name you chose** to show with it. We review shared crosshairs before adding some of them to the public Community crosshairs, with that name if you gave one. Leave the name empty to stay anonymous. This goes through the same anonymous statistics service, so nothing is sent if statistics are turned off.
@@ -52,7 +66,8 @@ Crosshair Patch affiche un viseur personnalisé par-dessus ton écran. Il ne lit
 - pages visitées, viseur choisi et fonctions utilisées ;
 - affichage de l'écran Pro et résultat d'une tentative d'achat ;
 - version, langue, pays (réglage régional de Windows), version de Windows, résolution d'écran ;
-- depuis la 1.5.5 : le **nom du jeu en plein écran** au premier plan (par exemple « Valorant », jamais rien de ce qui se passe dans le jeu ; jamais les navigateurs, lecteurs vidéo et logiciels courants), les mots tapés dans la **recherche de la bibliothèque** avec le nombre de résultats, les **rapports de plantage** (type d'erreur et endroit dans le code), l'état du widget Xbox Game Bar, le temps passé sur l'écran Pro et, pour un abonnement Pro, la date de fin de la période en cours (essai gratuit ou mois payé), jamais tes informations de paiement.
+- depuis la 1.5.5 : le **nom du jeu en plein écran** au premier plan (par exemple « Valorant », jamais rien de ce qui se passe dans le jeu ; jamais les navigateurs, lecteurs vidéo et logiciels courants), les mots tapés dans la **recherche de la bibliothèque** avec le nombre de résultats, les **rapports de plantage** (type d'erreur et endroit dans le code), l'état du widget Xbox Game Bar, le temps passé sur l'écran Pro et, pour un abonnement Pro, la date de fin de la période en cours (essai gratuit ou mois payé), jamais tes informations de paiement ;
+- depuis la 1.6.0 : les demandes d'avis affichées, la proposition d'un autre moyen de paiement après un achat pas terminé, les **erreurs rattrapées** par l'appli (type, endroit dans le code et message, sans aucun chemin de fichier ou de dossier), le genre d'un code collé dans la recherche (viseur, couleurs, Pro ou invitation, jamais le code lui-même), l'utilisation de la fenêtre d'invitation et le nombre d'amis validés.
 
 Chaque installation reçoit un **identifiant aléatoire** qui n'est pas lié à toi. Jamais de nom, d'e-mail, de compte Microsoft, de nom de PC, de fichiers, d'adresse IP, ni rien de ce qui se passe dans le jeu (seulement son nom, voir plus haut). Les paiements sont gérés par le Microsoft Store ou, si tu choisis un autre moyen de paiement, par Stripe (voir plus bas).
 
@@ -61,6 +76,8 @@ Les statistiques sont traitées par PostHog (serveurs dans l'Union européenne),
 **Tu peux les couper à tout moment :** clic droit sur l'icône près de l'horloge, puis décocher « Envoyer des stats anonymes ».
 
 **Paiement avec Stripe (Apple Pay, Google Pay, BLIK..., depuis la 1.5.9) :** seulement si tu choisis ce moyen de paiement, la page de paiement est gérée par Stripe, qui reçoit ton e-mail et tes informations de paiement selon sa propre politique (https://stripe.com/privacy) ; on ne voit jamais ta carte ni ton compte bancaire. Notre serveur de licences (Cloudflare, Europe) garde ton e-mail (pour t'aider si tu changes de PC ou demandes un remboursement), ton offre (à vie ou mensuelle), les références de paiement Stripe et une **empreinte de ton PC** : un code à sens unique calculé à partir d'un identifiant Windows, pour que ta licence Pro ne marche que sur ton PC (impossible de retrouver l'identifiant à partir de ce code). Pour bloquer les abus, il compte aussi les requêtes par adresse IP pendant quelques minutes, sous une forme brouillée, effacée au bout de 24 heures maximum. Les achats faits par le Microsoft Store n'envoient rien à Stripe.
+
+**Inviter des amis (depuis la 1.6.0) :** seulement si tu ouvres la fenêtre d'invitation ou utilises un code, notre serveur de licences (Cloudflare, Europe) garde l'**empreinte de ton PC** et ton **code d'invitation** ; pour un ami invité : qui l'a invité (l'empreinte de l'autre PC) et **combien il a vraiment joué** avec l'appli pendant ses 14 premiers jours (minutes avec un jeu devant, le viseur allumé et la souris ou le clavier utilisés, sur combien de jours, et combien de fois un viseur ou un réglage a changé ; jamais rien du jeu, ni quel jeu) ; et une **forme brouillée de ton adresse réseau**, pour qu'une invitation ne serve pas sur le réseau de celui qui invite (effacée dès que l'invitation est validée ou expire pour l'ami ; remplacée à chaque vérification pour celui qui invite). Aucun nom, e-mail ni compte n'est demandé ni gardé.
 
 **Viseurs partagés avec la communauté (depuis la 1.5.2) :** quand tu enregistres un viseur dans le Builder avec **« Partager dans la communauté »** cochée (tu peux la décocher), l'appli envoie le code de ce viseur et, seulement si tu en as écrit un, le **pseudo choisi**. On vérifie les viseurs reçus avant d'en ajouter certains aux viseurs publics de la Communauté, avec ce pseudo s'il y en a un. Laisse le pseudo vide pour rester anonyme. L'envoi passe par le même service de statistiques : rien n'est envoyé si les stats sont coupées.
 
