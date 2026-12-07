@@ -1,219 +1,274 @@
 {
-  "Versions": [
+ "Versions": [
+  {
+   "Version": "1.6.0",
+   "Items": [
     {
-      "Version": "1.5.9",
-      "Items": [
-        {
-          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.9/paiement.png",
-          "Titre": {
-            "en": "Pay with Apple Pay, Google Pay, BLIK...",
-            "fr": "Paie avec Apple Pay, Google Pay, BLIK...",
-            "es": "Paga con Apple Pay, Google Pay, BLIK...",
-            "pt": "Pague com Apple Pay, Google Pay, BLIK...",
-            "ru": "Оплата через Apple Pay, Google Pay, BLIK...",
-            "de": "Bezahlen mit Apple Pay, Google Pay, BLIK...",
-            "pl": "Płać przez Apple Pay, Google Pay, BLIK..."
-          },
-          "Texte": {
-            "en": "No card? On the Pro screen, click the green link at the bottom: Apple Pay, Google Pay, Klarna, BLIK, Bancontact and more. Pay in your browser and Pro unlocks here by itself.",
-            "fr": "Pas de carte ? Sur l'écran Pro, clique sur le lien vert en bas : Apple Pay, Google Pay, Klarna, BLIK, Bancontact et plus. Tu paies dans ton navigateur et Pro se débloque tout seul ici.",
-            "es": "¿Sin tarjeta? En la pantalla Pro, haz clic en el enlace verde de abajo: Apple Pay, Google Pay, Klarna, BLIK, Bancontact y más. Pagas en tu navegador y Pro se desbloquea solo aquí.",
-            "pt": "Sem cartão? Na tela Pro, clique no link verde embaixo: Apple Pay, Google Pay, Klarna, BLIK, Bancontact e mais. Pague no navegador e o Pro é liberado aqui sozinho.",
-            "ru": "Нет карты? На экране Pro нажми зелёную ссылку внизу: Apple Pay, Google Pay, Klarna, BLIK, Bancontact и другие. Оплати в браузере, и Pro включится здесь сам.",
-            "de": "Keine Karte? Klicke im Pro-Fenster unten auf den grünen Link: Apple Pay, Google Pay, Klarna, BLIK, Bancontact und mehr. Du zahlst im Browser und Pro wird hier von selbst freigeschaltet.",
-            "pl": "Nie masz karty? Na ekranie Pro kliknij zielony link na dole: Apple Pay, Google Pay, Klarna, BLIK, Bancontact i inne. Płacisz w przeglądarce, a Pro odblokuje się tutaj samo."
-          }
-        }
-      ]
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.6.0/inviter.png",
+     "Titre": {
+      "en": "Christmas gift: free Pro for you and your friends",
+      "fr": "Cadeau de Noël : la Pro offerte à toi et tes amis",
+      "es": "Regalo de Navidad: Pro gratis para ti y tus amigos",
+      "pt": "Presente de Natal: Pro grátis pra você e seus amigos",
+      "ru": "Подарок на Рождество: Pro бесплатно тебе и друзьям",
+      "de": "Weihnachtsgeschenk: Pro gratis für dich und deine Freunde",
+      "pl": "Prezent świąteczny: darmowe Pro dla ciebie i znajomych",
+      "it": "Regalo di Natale: Pro gratis per te e i tuoi amici",
+      "tr": "Yılbaşı hediyesi: sana ve arkadaşlarına bedava Pro"
+     },
+     "Texte": {
+      "en": "Our Christmas gift: click « Invite friends · free Pro » on the left and send your code. Your friend gets 7 days of Pro right away, you get 7 days for each of your first 3 friends who really play, and 20 friends = Pro for life.",
+      "fr": "Notre cadeau de Noël : clique sur « Inviter · Pro offerte » à gauche et envoie ton code. Ton ami a 7 jours de Pro tout de suite, toi 7 jours pour chacun de tes 3 premiers amis qui jouent vraiment, et 20 amis = la Pro à vie.",
+      "es": "Nuestro regalo de Navidad: haz clic en « Invitar · Pro gratis » a la izquierda y envía tu código. Tu amigo recibe 7 días de Pro al instante, tú 7 días por cada uno de tus 3 primeros amigos que jueguen de verdad, y 20 amigos = Pro de por vida.",
+      "pt": "Nosso presente de Natal: clique em « Convidar · Pro grátis » à esquerda e mande seu código. Seu amigo ganha 7 dias de Pro na hora, você 7 dias por cada um dos seus 3 primeiros amigos que jogarem de verdade, e 20 amigos = Pro vitalício.",
+      "ru": "Наш подарок на Рождество: нажми «Пригласи · Pro даром» слева и отправь свой код. Друг сразу получает 7 дней Pro, ты — 7 дней за каждого из первых 3 друзей, которые реально играют, а 20 друзей = Pro навсегда.",
+      "de": "Unser Weihnachtsgeschenk: Klick links auf „Einladen · Pro gratis\" und schick deinen Code. Dein Freund bekommt sofort 7 Tage Pro, du 7 Tage für jeden deiner ersten 3 Freunde, die wirklich spielen, und 20 Freunde = Pro für immer.",
+      "pl": "Nasz prezent świąteczny: kliknij „Zaproś · Pro za darmo\" po lewej i wyślij swój kod. Znajomy od razu dostaje 7 dni Pro, ty 7 dni za każdego z pierwszych 3 znajomych, którzy naprawdę grają, a 20 znajomych = Pro na zawsze.",
+      "it": "Il nostro regalo di Natale: clicca « Invita · Pro gratis » a sinistra e manda il tuo codice. Il tuo amico riceve subito 7 giorni di Pro, tu 7 giorni per ciascuno dei tuoi primi 3 amici che giocano davvero, e 20 amici = Pro a vita.",
+      "tr": "Yılbaşı hediyemiz: soldaki « Davet et · Pro bedava »ya tıkla ve kodunu gönder. Arkadaşın hemen 7 gün Pro kazanır, sen de gerçekten oynayan ilk 3 arkadaşının her biri için 7 gün, ve 20 arkadaş = ömür boyu Pro."
+     }
     },
     {
-      "Version": "1.5.8",
-      "Items": [
-        {
-          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.7/potato.png",
-          "Titre": {
-            "en": "New: Potato graphics",
-            "fr": "Nouveau : Graphismes potato",
-            "es": "Nuevo: Gráficos potato",
-            "pt": "Novo: Gráficos potato",
-            "ru": "Новое: Картофельная графика",
-            "de": "Neu: Potato-Grafik",
-            "pl": "Nowość: Grafika potato"
-          },
-          "Texte": {
-            "en": "New Graphics page (Pro): one button for flat, blurry textures, for more FPS and a cleaner image. It is set in your NVIDIA driver, the game files are never touched. Turn it on, then close your game and start it again.",
-            "fr": "Nouvelle page Graphismes (Pro) : un bouton pour des textures plates et floues, plus de FPS et une image plus lisible. Tout se règle dans ton pilote NVIDIA, les fichiers du jeu ne sont jamais touchés. Active-le, puis ferme ton jeu et relance-le.",
-            "es": "Nueva página Gráficos (Pro): un botón para texturas planas y borrosas, más FPS y una imagen más limpia. Se ajusta en tu driver NVIDIA, los archivos del juego nunca se tocan. Actívalo, cierra tu juego y ábrelo de nuevo.",
-            "pt": "Nova página Gráficos (Pro): um botão para texturas planas e borradas, mais FPS e uma imagem mais limpa. É ajustado no seu driver NVIDIA, os arquivos do jogo nunca são alterados. Ative, feche o jogo e abra de novo.",
-            "ru": "Новая страница «Графика» (Pro): одна кнопка для плоских размытых текстур, больше FPS и чище картинка. Настраивается в драйвере NVIDIA, файлы игры не изменяются. Включи, затем закрой игру и запусти снова.",
-            "de": "Neue Seite Grafik (Pro): ein Knopf für flache, verschwommene Texturen, mehr FPS und ein klareres Bild. Wird in deinem NVIDIA-Treiber eingestellt, die Spieldateien bleiben unberührt. Einschalten, dann das Spiel schließen und neu starten.",
-            "pl": "Nowa strona Grafika (Pro): jeden przycisk dla płaskich, rozmytych tekstur, więcej FPS i czystszy obraz. Ustawiane w sterowniku NVIDIA, pliki gry nie są ruszane. Włącz, a potem zamknij grę i uruchom ją ponownie."
-          }
-        },
-        {
-          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.7/looks.png",
-          "Titre": {
-            "en": "Save your colour looks",
-            "fr": "Sauvegarde tes looks de couleurs",
-            "es": "Guarda tus looks de color",
-            "pt": "Salve seus looks de cores",
-            "ru": "Сохраняй свои цветовые виды",
-            "de": "Speichere deine Farb-Looks",
-            "pl": "Zapisuj swoje wyglądy kolorów"
-          },
-          "Texte": {
-            "en": "In Colours (Pro), press \"Save this look\" to keep up to 12 looks and switch in one click, or in game with a key. The presets are much stronger, and Advanced and Curves get 8 pushed presets.",
-            "fr": "Dans Couleurs (Pro), appuie sur « Sauvegarder ce look » pour garder jusqu'à 12 looks et en changer en un clic, ou en jeu avec une touche. Les presets sont bien plus marqués, et Avancé et Courbes ont 8 presets poussés.",
-            "es": "En Colores (Pro), pulsa «Guardar este look» para guardar hasta 12 looks y cambiar con un clic, o en el juego con una tecla. Los presets son mucho más fuertes, y Avanzado y Curvas tienen 8 presets extremos.",
-            "pt": "Em Cores (Pro), aperte \"Salvar este look\" para guardar até 12 looks e trocar com um clique, ou no jogo com uma tecla. Os presets estão bem mais fortes, e Avançado e Curvas têm 8 presets extremos.",
-            "ru": "В разделе «Цвета» (Pro) нажми «Сохранить этот вид», чтобы хранить до 12 видов и переключаться в один клик или в игре клавишей. Пресеты стали намного сильнее, а в «Расширенных» и «Кривых» есть 8 мощных пресетов.",
-            "de": "Unter Farben (Pro) drückst du auf „Diesen Look speichern“, um bis zu 12 Looks zu behalten und per Klick oder im Spiel per Taste zu wechseln. Die Presets sind viel stärker, und Erweitert und Kurven haben 8 starke Presets.",
-            "pl": "W Kolorach (Pro) naciśnij „Zapisz ten wygląd”, aby trzymać do 12 wyglądów i przełączać je jednym kliknięciem albo w grze klawiszem. Presety są dużo mocniejsze, a Zaawansowane i Krzywe mają 8 mocnych presetów."
-          }
-        }
-      ]
-    },
-    {
-      "Version": "1.5.7",
-      "Items": [
-        {
-          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.7/vibrance.png",
-          "Titre": {
-            "en": "New: Vibrance",
-            "fr": "Nouveau : Vibrance",
-            "es": "Nuevo: Intensidad",
-            "pt": "Novo: Vibratilidade",
-            "ru": "Новое: Сочность",
-            "de": "Neu: Dynamik",
-            "pl": "Nowość: Jaskrawość"
-          },
-          "Texte": {
-            "en": "A new Vibrance slider in Colours (Pro): it boosts dull colours, like grey roads and walls, more than colours that are already bright. Your game pops without blown-out colours.",
-            "fr": "Nouvelle barre Vibrance dans Couleurs (Pro) : elle booste les couleurs ternes, comme les routes et les murs gris, plus que celles qui sont déjà vives. Ton jeu éclate sans couleurs cramées.",
-            "es": "Nueva barra Intensidad en Colores (Pro): realza los colores apagados, como carreteras y paredes grises, más que los que ya son vivos. Tu juego brilla sin colores quemados.",
-            "pt": "Nova barra Vibratilidade em Cores (Pro): realça as cores apagadas, como ruas e paredes cinza, mais do que as que já são vivas. Seu jogo ganha vida sem cores estouradas.",
-            "ru": "Новый ползунок «Сочность» в разделе «Цвета» (Pro): он усиливает тусклые цвета, например серые дороги и стены, сильнее, чем уже яркие. Игра становится сочнее без пересвеченных цветов.",
-            "de": "Neuer Regler Dynamik unter Farben (Pro): Er verstärkt matte Farben wie graue Straßen und Wände stärker als Farben, die schon kräftig sind. Dein Spiel leuchtet, ohne dass Farben ausbrennen.",
-            "pl": "Nowy suwak Jaskrawość w Kolorach (Pro): wzmacnia matowe kolory, jak szare drogi i ściany, bardziej niż te, które już są żywe. Gra nabiera kolorów bez przepalonych barw."
-          }
-        }
-      ]
-    },
-    {
-      "Version": "1.5.6",
-      "Items": [
-        {
-          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.6/langues.png",
-          "Titre": {
-            "en": "Now in German and Polish",
-            "fr": "Maintenant en allemand et en polonais",
-            "es": "Ahora en alemán y polaco",
-            "pt": "Agora em alemão e polonês",
-            "ru": "Теперь на немецком и польском",
-            "de": "Jetzt auf Deutsch und Polnisch",
-            "pl": "Teraz po niemiecku i po polsku"
-          },
-          "Texte": {
-            "en": "Crosshair Patch now speaks Deutsch and Polski. It picks your Windows language by itself, or choose it with the globe at the bottom left.",
-            "fr": "Crosshair Patch parle maintenant allemand et polonais. Il prend la langue de Windows tout seul, ou choisis-la avec le globe en bas à gauche.",
-            "es": "Crosshair Patch ahora habla alemán y polaco. Toma solo el idioma de Windows, o elígelo con el globo abajo a la izquierda.",
-            "pt": "O Crosshair Patch agora fala alemão e polonês. Ele usa o idioma do Windows sozinho, ou escolha com o globo no canto inferior esquerdo.",
-            "ru": "Crosshair Patch теперь говорит по-немецки и по-польски. Язык Windows выбирается сам, или выбери его глобусом внизу слева.",
-            "de": "Crosshair Patch spricht jetzt Deutsch und Polnisch. Es übernimmt deine Windows-Sprache von selbst, oder wähl sie mit dem Globus unten links.",
-            "pl": "Crosshair Patch mówi teraz po niemiecku i po polsku. Sam wybiera język Windows, albo zmień go globusem w lewym dolnym rogu."
-          }
-        }
-      ]
-    },
-    {
-      "Version": "1.5.5",
-      "Items": [
-        {
-          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.5/zoom-hd.png",
-          "Titre": {
-            "en": "A sharper, freer zoom",
-            "fr": "Un zoom plus net et plus libre",
-            "es": "Un zoom más nítido y más libre",
-            "pt": "Um zoom mais nítido e mais livre",
-            "ru": "Зум чётче и свободнее"
-          },
-          "Texte": {
-            "en": "New HD mode with real sharpening, adjustable smoothing and filters. Put the zoom anywhere on your screen, bind it to any key, and your crosshair now stays clean inside it.",
-            "fr": "Nouveau mode HD avec une vraie netteté, un lissage réglable et des filtres. Place le zoom où tu veux sur l'écran, mets-le sur n'importe quelle touche, et ton viseur reste propre dedans.",
-            "es": "Nuevo modo HD con nitidez real, suavizado ajustable y filtros. Pon el zoom donde quieras en la pantalla, asígnalo a cualquier tecla y tu mira se ve limpia dentro.",
-            "pt": "Novo modo HD com nitidez de verdade, suavização ajustável e filtros. Coloque o zoom onde quiser na tela, use qualquer tecla, e sua mira fica limpa dentro dele.",
-            "ru": "Новый режим HD с настоящей резкостью, настраиваемым сглаживанием и фильтрами. Ставь зум в любое место экрана, на любую клавишу — прицел внутри остаётся чётким."
-          }
-        }
-      ]
-    },
-    {
-      "Version": "1.5.4",
-      "Items": []
-    },
-    {
-      "Version": "1.5.3",
-      "Items": []
-    },
-    {
-      "Version": "1.5.2",
-      "Items": [
-        {
-          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.2/builder.png",
-          "Titre": {
-            "en": "A brand new Builder",
-            "fr": "Un tout nouveau Builder",
-            "es": "Un Builder totalmente nuevo",
-            "pt": "Um Builder todo novo",
-            "ru": "Совершенно новый Builder"
-          },
-          "Texte": {
-            "en": "Pick a base shape (cross, dot, circle, T, corners...), then shape it with all the settings. Want more? Draw it pixel by pixel.",
-            "fr": "Choisis une forme de base (croix, point, cercle, T, coins...), puis règle-la avec tous les réglages. Envie d'aller plus loin ? Dessine-la pixel par pixel.",
-            "es": "Elige una forma base (cruz, punto, círculo, T, esquinas...) y ajústala con todos los ajustes. ¿Quieres más? Dibújala píxel a píxel.",
-            "pt": "Escolha uma forma base (cruz, ponto, círculo, T, cantos...) e ajuste com todas as opções. Quer mais? Desenhe pixel por pixel.",
-            "ru": "Выбери базовую форму (крест, точка, круг, T, уголки...) и настрой её как хочешь. Хочешь больше? Нарисуй по пикселям."
-          }
-        },
-        {
-          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.2/communaute.png",
-          "Titre": {
-            "en": "Share your crosshairs with everyone",
-            "fr": "Partage tes viseurs avec tout le monde",
-            "es": "Comparte tus miras con todos",
-            "pt": "Compartilhe suas miras com todo mundo",
-            "ru": "Делись своими прицелами со всеми"
-          },
-          "Texte": {
-            "en": "Save a crosshair from the Builder and it can join the Community crosshairs. Anonymous, or with your name if you want.",
-            "fr": "Enregistre un viseur depuis le Builder et il peut rejoindre les viseurs de la Communauté. En anonyme, ou avec ton pseudo si tu veux.",
-            "es": "Guarda una mira desde el Builder y podrá unirse a las miras de la Comunidad. Anónima, o con tu nombre si quieres.",
-            "pt": "Salve uma mira pelo Builder e ela pode entrar nas miras da Comunidade. Anônima, ou com seu nome se quiser.",
-            "ru": "Сохрани прицел в Builder, и он может попасть в прицелы сообщества. Анонимно или с твоим ником, как захочешь."
-          }
-        },
-        {
-          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.2/codes.png",
-          "Titre": {
-            "en": "Much shorter codes",
-            "fr": "Des codes bien plus courts",
-            "es": "Códigos mucho más cortos",
-            "pt": "Códigos bem mais curtos",
-            "ru": "Коды стали намного короче"
-          },
-          "Texte": {
-            "en": "Crosshair and colour codes are now 2 to 3 times shorter: easy to paste in a comment or a message. Old codes still work.",
-            "fr": "Les codes de viseur et de couleurs sont maintenant 2 à 3 fois plus courts : faciles à coller en commentaire ou en message. Les anciens codes marchent toujours.",
-            "es": "Los códigos de mira y de colores ahora son de 2 a 3 veces más cortos: fáciles de pegar en un comentario o un mensaje. Los códigos antiguos siguen funcionando.",
-            "pt": "Os códigos de mira e de cores agora são 2 a 3 vezes mais curtos: fáceis de colar num comentário ou mensagem. Os códigos antigos continuam funcionando.",
-            "ru": "Коды прицелов и цветов стали в 2–3 раза короче: их легко вставить в комментарий или сообщение. Старые коды по-прежнему работают."
-          }
-        }
-      ]
-    },
-    {
-      "Version": "1.5.1",
-      "Items": []
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.6.0/recherche.png",
+     "Titre": {
+      "en": "Search in your language",
+      "fr": "Cherche dans ta langue",
+      "es": "Busca en tu idioma",
+      "pt": "Pesquise no seu idioma",
+      "ru": "Поиск на твоём языке",
+      "de": "Suche in deiner Sprache",
+      "pl": "Szukaj w swoim języku",
+      "it": "Cerca nella tua lingua",
+      "tr": "Kendi dilinde ara"
+     },
+     "Texte": {
+      "en": "Type « dot », « circle », « red »... in any language to find every crosshair of that shape or colour. Paste a crosshair or colour code in the search bar to use it right away. Crosshair Patch now speaks Italian and Turkish, and the F2 overlay opens instantly.",
+      "fr": "Tape « point », « cercle », « rouge »... dans n'importe quelle langue pour trouver tous les viseurs de cette forme ou couleur. Colle un code de viseur ou de couleurs dans la recherche pour l'utiliser tout de suite. Crosshair Patch parle maintenant italien et turc, et l'overlay F2 s'ouvre instantanément.",
+      "es": "Escribe « punto », « círculo », « rojo »... en cualquier idioma para encontrar todas las miras de esa forma o color. Pega un código de mira o de colores en la búsqueda para usarlo al instante. Crosshair Patch ahora habla italiano y turco, y el overlay F2 se abre al instante.",
+      "pt": "Digite « ponto », « círculo », « vermelho »... em qualquer idioma para achar todas as miras dessa forma ou cor. Cole um código de mira ou de cores na busca para usar na hora. O Crosshair Patch agora fala italiano e turco, e o overlay F2 abre na hora.",
+      "ru": "Пиши «точка», «круг», «красный»... на любом языке, чтобы найти все прицелы этой формы или цвета. Вставь код прицела или цветов в поиск, чтобы сразу его использовать. Crosshair Patch теперь на итальянском и турецком, а оверлей F2 открывается мгновенно.",
+      "de": "Tipp „Punkt\", „Kreis\", „rot\"... in jeder Sprache, um alle Fadenkreuze dieser Form oder Farbe zu finden. Füg einen Fadenkreuz- oder Farbcode in die Suche ein, um ihn sofort zu nutzen. Crosshair Patch spricht jetzt Italienisch und Türkisch, und das F2-Overlay öffnet sofort.",
+      "pl": "Wpisz „kropka\", „okrąg\", „czerwony\"... w dowolnym języku, by znaleźć wszystkie celowniki o tym kształcie lub kolorze. Wklej kod celownika lub kolorów w wyszukiwarkę, by od razu go użyć. Crosshair Patch mówi teraz po włosku i turecku, a nakładka F2 otwiera się natychmiast.",
+      "it": "Scrivi « punto », « cerchio », « rosso »... in qualsiasi lingua per trovare tutti i mirini di quella forma o colore. Incolla un codice mirino o colori nella ricerca per usarlo subito. Crosshair Patch ora parla italiano e turco, e l'overlay F2 si apre all'istante.",
+      "tr": "Herhangi bir dilde « nokta », « daire », « kırmızı »... yaz ve o şekil ya da renkteki tüm nişangahları bul. Bir nişangah veya renk kodunu arama çubuğuna yapıştır, hemen kullan. Crosshair Patch artık İtalyanca ve Türkçe konuşuyor ve F2 overlay'i anında açılıyor."
+     }
     }
-  ]
+   ]
+  },
+  {
+   "Version": "1.5.9",
+   "Items": [
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.9/paiement.png",
+     "Titre": {
+      "en": "Pay with Apple Pay, Google Pay, BLIK...",
+      "fr": "Paie avec Apple Pay, Google Pay, BLIK...",
+      "es": "Paga con Apple Pay, Google Pay, BLIK...",
+      "pt": "Pague com Apple Pay, Google Pay, BLIK...",
+      "ru": "Оплата через Apple Pay, Google Pay, BLIK...",
+      "de": "Bezahlen mit Apple Pay, Google Pay, BLIK...",
+      "pl": "Płać przez Apple Pay, Google Pay, BLIK..."
+     },
+     "Texte": {
+      "en": "No card? On the Pro screen, click the green link at the bottom: Apple Pay, Google Pay, Klarna, BLIK, Bancontact and more. Pay in your browser and Pro unlocks here by itself.",
+      "fr": "Pas de carte ? Sur l'écran Pro, clique sur le lien vert en bas : Apple Pay, Google Pay, Klarna, BLIK, Bancontact et plus. Tu paies dans ton navigateur et Pro se débloque tout seul ici.",
+      "es": "¿Sin tarjeta? En la pantalla Pro, haz clic en el enlace verde de abajo: Apple Pay, Google Pay, Klarna, BLIK, Bancontact y más. Pagas en tu navegador y Pro se desbloquea solo aquí.",
+      "pt": "Sem cartão? Na tela Pro, clique no link verde embaixo: Apple Pay, Google Pay, Klarna, BLIK, Bancontact e mais. Pague no navegador e o Pro é liberado aqui sozinho.",
+      "ru": "Нет карты? На экране Pro нажми зелёную ссылку внизу: Apple Pay, Google Pay, Klarna, BLIK, Bancontact и другие. Оплати в браузере, и Pro включится здесь сам.",
+      "de": "Keine Karte? Klicke im Pro-Fenster unten auf den grünen Link: Apple Pay, Google Pay, Klarna, BLIK, Bancontact und mehr. Du zahlst im Browser und Pro wird hier von selbst freigeschaltet.",
+      "pl": "Nie masz karty? Na ekranie Pro kliknij zielony link na dole: Apple Pay, Google Pay, Klarna, BLIK, Bancontact i inne. Płacisz w przeglądarce, a Pro odblokuje się tutaj samo."
+     }
+    }
+   ]
+  },
+  {
+   "Version": "1.5.8",
+   "Items": [
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.7/potato.png",
+     "Titre": {
+      "en": "New: Potato graphics",
+      "fr": "Nouveau : Graphismes potato",
+      "es": "Nuevo: Gráficos potato",
+      "pt": "Novo: Gráficos potato",
+      "ru": "Новое: Картофельная графика",
+      "de": "Neu: Potato-Grafik",
+      "pl": "Nowość: Grafika potato"
+     },
+     "Texte": {
+      "en": "New Graphics page (Pro): one button for flat, blurry textures, for more FPS and a cleaner image. It is set in your NVIDIA driver, the game files are never touched. Turn it on, then close your game and start it again.",
+      "fr": "Nouvelle page Graphismes (Pro) : un bouton pour des textures plates et floues, plus de FPS et une image plus lisible. Tout se règle dans ton pilote NVIDIA, les fichiers du jeu ne sont jamais touchés. Active-le, puis ferme ton jeu et relance-le.",
+      "es": "Nueva página Gráficos (Pro): un botón para texturas planas y borrosas, más FPS y una imagen más limpia. Se ajusta en tu driver NVIDIA, los archivos del juego nunca se tocan. Actívalo, cierra tu juego y ábrelo de nuevo.",
+      "pt": "Nova página Gráficos (Pro): um botão para texturas planas e borradas, mais FPS e uma imagem mais limpa. É ajustado no seu driver NVIDIA, os arquivos do jogo nunca são alterados. Ative, feche o jogo e abra de novo.",
+      "ru": "Новая страница «Графика» (Pro): одна кнопка для плоских размытых текстур, больше FPS и чище картинка. Настраивается в драйвере NVIDIA, файлы игры не изменяются. Включи, затем закрой игру и запусти снова.",
+      "de": "Neue Seite Grafik (Pro): ein Knopf für flache, verschwommene Texturen, mehr FPS und ein klareres Bild. Wird in deinem NVIDIA-Treiber eingestellt, die Spieldateien bleiben unberührt. Einschalten, dann das Spiel schließen und neu starten.",
+      "pl": "Nowa strona Grafika (Pro): jeden przycisk dla płaskich, rozmytych tekstur, więcej FPS i czystszy obraz. Ustawiane w sterowniku NVIDIA, pliki gry nie są ruszane. Włącz, a potem zamknij grę i uruchom ją ponownie."
+     }
+    },
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.7/looks.png",
+     "Titre": {
+      "en": "Save your colour looks",
+      "fr": "Sauvegarde tes looks de couleurs",
+      "es": "Guarda tus looks de color",
+      "pt": "Salve seus looks de cores",
+      "ru": "Сохраняй свои цветовые виды",
+      "de": "Speichere deine Farb-Looks",
+      "pl": "Zapisuj swoje wyglądy kolorów"
+     },
+     "Texte": {
+      "en": "In Colours (Pro), press \"Save this look\" to keep up to 12 looks and switch in one click, or in game with a key. The presets are much stronger, and Advanced and Curves get 8 pushed presets.",
+      "fr": "Dans Couleurs (Pro), appuie sur « Sauvegarder ce look » pour garder jusqu'à 12 looks et en changer en un clic, ou en jeu avec une touche. Les presets sont bien plus marqués, et Avancé et Courbes ont 8 presets poussés.",
+      "es": "En Colores (Pro), pulsa «Guardar este look» para guardar hasta 12 looks y cambiar con un clic, o en el juego con una tecla. Los presets son mucho más fuertes, y Avanzado y Curvas tienen 8 presets extremos.",
+      "pt": "Em Cores (Pro), aperte \"Salvar este look\" para guardar até 12 looks e trocar com um clique, ou no jogo com uma tecla. Os presets estão bem mais fortes, e Avançado e Curvas têm 8 presets extremos.",
+      "ru": "В разделе «Цвета» (Pro) нажми «Сохранить этот вид», чтобы хранить до 12 видов и переключаться в один клик или в игре клавишей. Пресеты стали намного сильнее, а в «Расширенных» и «Кривых» есть 8 мощных пресетов.",
+      "de": "Unter Farben (Pro) drückst du auf „Diesen Look speichern“, um bis zu 12 Looks zu behalten und per Klick oder im Spiel per Taste zu wechseln. Die Presets sind viel stärker, und Erweitert und Kurven haben 8 starke Presets.",
+      "pl": "W Kolorach (Pro) naciśnij „Zapisz ten wygląd”, aby trzymać do 12 wyglądów i przełączać je jednym kliknięciem albo w grze klawiszem. Presety są dużo mocniejsze, a Zaawansowane i Krzywe mają 8 mocnych presetów."
+     }
+    }
+   ]
+  },
+  {
+   "Version": "1.5.7",
+   "Items": [
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.7/vibrance.png",
+     "Titre": {
+      "en": "New: Vibrance",
+      "fr": "Nouveau : Vibrance",
+      "es": "Nuevo: Intensidad",
+      "pt": "Novo: Vibratilidade",
+      "ru": "Новое: Сочность",
+      "de": "Neu: Dynamik",
+      "pl": "Nowość: Jaskrawość"
+     },
+     "Texte": {
+      "en": "A new Vibrance slider in Colours (Pro): it boosts dull colours, like grey roads and walls, more than colours that are already bright. Your game pops without blown-out colours.",
+      "fr": "Nouvelle barre Vibrance dans Couleurs (Pro) : elle booste les couleurs ternes, comme les routes et les murs gris, plus que celles qui sont déjà vives. Ton jeu éclate sans couleurs cramées.",
+      "es": "Nueva barra Intensidad en Colores (Pro): realza los colores apagados, como carreteras y paredes grises, más que los que ya son vivos. Tu juego brilla sin colores quemados.",
+      "pt": "Nova barra Vibratilidade em Cores (Pro): realça as cores apagadas, como ruas e paredes cinza, mais do que as que já são vivas. Seu jogo ganha vida sem cores estouradas.",
+      "ru": "Новый ползунок «Сочность» в разделе «Цвета» (Pro): он усиливает тусклые цвета, например серые дороги и стены, сильнее, чем уже яркие. Игра становится сочнее без пересвеченных цветов.",
+      "de": "Neuer Regler Dynamik unter Farben (Pro): Er verstärkt matte Farben wie graue Straßen und Wände stärker als Farben, die schon kräftig sind. Dein Spiel leuchtet, ohne dass Farben ausbrennen.",
+      "pl": "Nowy suwak Jaskrawość w Kolorach (Pro): wzmacnia matowe kolory, jak szare drogi i ściany, bardziej niż te, które już są żywe. Gra nabiera kolorów bez przepalonych barw."
+     }
+    }
+   ]
+  },
+  {
+   "Version": "1.5.6",
+   "Items": [
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.6/langues.png",
+     "Titre": {
+      "en": "Now in German and Polish",
+      "fr": "Maintenant en allemand et en polonais",
+      "es": "Ahora en alemán y polaco",
+      "pt": "Agora em alemão e polonês",
+      "ru": "Теперь на немецком и польском",
+      "de": "Jetzt auf Deutsch und Polnisch",
+      "pl": "Teraz po niemiecku i po polsku"
+     },
+     "Texte": {
+      "en": "Crosshair Patch now speaks Deutsch and Polski. It picks your Windows language by itself, or choose it with the globe at the bottom left.",
+      "fr": "Crosshair Patch parle maintenant allemand et polonais. Il prend la langue de Windows tout seul, ou choisis-la avec le globe en bas à gauche.",
+      "es": "Crosshair Patch ahora habla alemán y polaco. Toma solo el idioma de Windows, o elígelo con el globo abajo a la izquierda.",
+      "pt": "O Crosshair Patch agora fala alemão e polonês. Ele usa o idioma do Windows sozinho, ou escolha com o globo no canto inferior esquerdo.",
+      "ru": "Crosshair Patch теперь говорит по-немецки и по-польски. Язык Windows выбирается сам, или выбери его глобусом внизу слева.",
+      "de": "Crosshair Patch spricht jetzt Deutsch und Polnisch. Es übernimmt deine Windows-Sprache von selbst, oder wähl sie mit dem Globus unten links.",
+      "pl": "Crosshair Patch mówi teraz po niemiecku i po polsku. Sam wybiera język Windows, albo zmień go globusem w lewym dolnym rogu."
+     }
+    }
+   ]
+  },
+  {
+   "Version": "1.5.5",
+   "Items": [
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.5/zoom-hd.png",
+     "Titre": {
+      "en": "A sharper, freer zoom",
+      "fr": "Un zoom plus net et plus libre",
+      "es": "Un zoom más nítido y más libre",
+      "pt": "Um zoom mais nítido e mais livre",
+      "ru": "Зум чётче и свободнее"
+     },
+     "Texte": {
+      "en": "New HD mode with real sharpening, adjustable smoothing and filters. Put the zoom anywhere on your screen, bind it to any key, and your crosshair now stays clean inside it.",
+      "fr": "Nouveau mode HD avec une vraie netteté, un lissage réglable et des filtres. Place le zoom où tu veux sur l'écran, mets-le sur n'importe quelle touche, et ton viseur reste propre dedans.",
+      "es": "Nuevo modo HD con nitidez real, suavizado ajustable y filtros. Pon el zoom donde quieras en la pantalla, asígnalo a cualquier tecla y tu mira se ve limpia dentro.",
+      "pt": "Novo modo HD com nitidez de verdade, suavização ajustável e filtros. Coloque o zoom onde quiser na tela, use qualquer tecla, e sua mira fica limpa dentro dele.",
+      "ru": "Новый режим HD с настоящей резкостью, настраиваемым сглаживанием и фильтрами. Ставь зум в любое место экрана, на любую клавишу — прицел внутри остаётся чётким."
+     }
+    }
+   ]
+  },
+  {
+   "Version": "1.5.4",
+   "Items": []
+  },
+  {
+   "Version": "1.5.3",
+   "Items": []
+  },
+  {
+   "Version": "1.5.2",
+   "Items": [
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.2/builder.png",
+     "Titre": {
+      "en": "A brand new Builder",
+      "fr": "Un tout nouveau Builder",
+      "es": "Un Builder totalmente nuevo",
+      "pt": "Um Builder todo novo",
+      "ru": "Совершенно новый Builder"
+     },
+     "Texte": {
+      "en": "Pick a base shape (cross, dot, circle, T, corners...), then shape it with all the settings. Want more? Draw it pixel by pixel.",
+      "fr": "Choisis une forme de base (croix, point, cercle, T, coins...), puis règle-la avec tous les réglages. Envie d'aller plus loin ? Dessine-la pixel par pixel.",
+      "es": "Elige una forma base (cruz, punto, círculo, T, esquinas...) y ajústala con todos los ajustes. ¿Quieres más? Dibújala píxel a píxel.",
+      "pt": "Escolha uma forma base (cruz, ponto, círculo, T, cantos...) e ajuste com todas as opções. Quer mais? Desenhe pixel por pixel.",
+      "ru": "Выбери базовую форму (крест, точка, круг, T, уголки...) и настрой её как хочешь. Хочешь больше? Нарисуй по пикселям."
+     }
+    },
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.2/communaute.png",
+     "Titre": {
+      "en": "Share your crosshairs with everyone",
+      "fr": "Partage tes viseurs avec tout le monde",
+      "es": "Comparte tus miras con todos",
+      "pt": "Compartilhe suas miras com todo mundo",
+      "ru": "Делись своими прицелами со всеми"
+     },
+     "Texte": {
+      "en": "Save a crosshair from the Builder and it can join the Community crosshairs. Anonymous, or with your name if you want.",
+      "fr": "Enregistre un viseur depuis le Builder et il peut rejoindre les viseurs de la Communauté. En anonyme, ou avec ton pseudo si tu veux.",
+      "es": "Guarda una mira desde el Builder y podrá unirse a las miras de la Comunidad. Anónima, o con tu nombre si quieres.",
+      "pt": "Salve uma mira pelo Builder e ela pode entrar nas miras da Comunidade. Anônima, ou com seu nome se quiser.",
+      "ru": "Сохрани прицел в Builder, и он может попасть в прицелы сообщества. Анонимно или с твоим ником, как захочешь."
+     }
+    },
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.5.2/codes.png",
+     "Titre": {
+      "en": "Much shorter codes",
+      "fr": "Des codes bien plus courts",
+      "es": "Códigos mucho más cortos",
+      "pt": "Códigos bem mais curtos",
+      "ru": "Коды стали намного короче"
+     },
+     "Texte": {
+      "en": "Crosshair and colour codes are now 2 to 3 times shorter: easy to paste in a comment or a message. Old codes still work.",
+      "fr": "Les codes de viseur et de couleurs sont maintenant 2 à 3 fois plus courts : faciles à coller en commentaire ou en message. Les anciens codes marchent toujours.",
+      "es": "Los códigos de mira y de colores ahora son de 2 a 3 veces más cortos: fáciles de pegar en un comentario o un mensaje. Los códigos antiguos siguen funcionando.",
+      "pt": "Os códigos de mira e de cores agora são 2 a 3 vezes mais curtos: fáceis de colar num comentário ou mensagem. Os códigos antigos continuam funcionando.",
+      "ru": "Коды прицелов и цветов стали в 2–3 раза короче: их легко вставить в комментарий или сообщение. Старые коды по-прежнему работают."
+     }
+    }
+   ]
+  },
+  {
+   "Version": "1.5.1",
+   "Items": []
+  }
+ ]
 }
