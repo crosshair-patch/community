@@ -1,6 +1,6 @@
 # Crosshair Patch – Privacy policy
 
-_Last updated: December 4, 2026_
+_Last updated: December 7, 2026_
 
 Crosshair Patch shows a custom crosshair on top of your screen. It does not read or modify any game.
 
@@ -20,11 +20,19 @@ Starting with version 1.5.5, it also sends:
 - whether the Xbox Game Bar widget is installed and pinned, and how long the Pro screen stayed open.
 - for a Pro subscription: the date the current period ends (free trial or paid month), so we know whether a subscription is in its free trial or paid. Never any payment details.
 
-Each installation gets a **random identifier** that is not linked to you. The app **never** sends your name, email address, Microsoft account, computer name, files, IP address, or anything from inside the game you play (only its name, see above). Purchases are handled entirely by the Microsoft Store: the app never sees your payment details.
+Each installation gets a **random identifier** that is not linked to you. The app **never** sends your name, email address, Microsoft account, computer name, files, IP address, or anything from inside the game you play (only its name, see above). Purchases are handled by the Microsoft Store or, if you choose another way to pay, by Stripe (see below): the app never sees your payment details.
 
 The statistics are processed by PostHog (servers in the European Union) on our behalf, and are used only to improve Crosshair Patch. They are never sold or used for advertising.
 
 **You can turn them off at any time**: right-click the Crosshair Patch icon near the clock, then uncheck "Send anonymous usage stats". Nothing is sent after that, and statistics not yet sent are deleted.
+
+## Paying with Stripe (Apple Pay, Google Pay, BLIK...)
+Starting with version 1.5.9, you can also buy Pro through **Stripe** instead of the Microsoft Store. Only if you choose this:
+- the payment page is run by Stripe, which receives your email address and payment details under its own privacy policy (https://stripe.com/privacy). We never see your card or bank details;
+- our licence server (Cloudflare, Europe) keeps your email address (to help you if you change PC or ask for a refund), your plan (lifetime or monthly), Stripe's payment references, and a **fingerprint of your PC**: a one-way code made from a Windows identifier, used so that your Pro licence works only on your PC. It cannot be turned back into the identifier;
+- to block abuse, the server also counts requests per IP address for a few minutes, using a scrambled (hashed) form of the address, deleted after 24 hours at most.
+
+Purchases made through the Microsoft Store are not concerned and send nothing to Stripe.
 
 ## Crosshairs you share with the community
 Starting with version 1.5.2, when you save a crosshair in the Builder with **"Share in the community"** checked (you can uncheck it), the app sends that crosshair's code and, only if you typed one, the **name you chose** to show with it. We review shared crosshairs before adding some of them to the public Community crosshairs, with that name if you gave one. Leave the name empty to stay anonymous. This goes through the same anonymous statistics service, so nothing is sent if statistics are turned off.
@@ -46,11 +54,13 @@ Crosshair Patch affiche un viseur personnalisé par-dessus ton écran. Il ne lit
 - version, langue, pays (réglage régional de Windows), version de Windows, résolution d'écran ;
 - depuis la 1.5.5 : le **nom du jeu en plein écran** au premier plan (par exemple « Valorant », jamais rien de ce qui se passe dans le jeu ; jamais les navigateurs, lecteurs vidéo et logiciels courants), les mots tapés dans la **recherche de la bibliothèque** avec le nombre de résultats, les **rapports de plantage** (type d'erreur et endroit dans le code), l'état du widget Xbox Game Bar, le temps passé sur l'écran Pro et, pour un abonnement Pro, la date de fin de la période en cours (essai gratuit ou mois payé), jamais tes informations de paiement.
 
-Chaque installation reçoit un **identifiant aléatoire** qui n'est pas lié à toi. Jamais de nom, d'e-mail, de compte Microsoft, de nom de PC, de fichiers, d'adresse IP, ni rien de ce qui se passe dans le jeu (seulement son nom, voir plus haut). Les paiements sont gérés entièrement par le Microsoft Store.
+Chaque installation reçoit un **identifiant aléatoire** qui n'est pas lié à toi. Jamais de nom, d'e-mail, de compte Microsoft, de nom de PC, de fichiers, d'adresse IP, ni rien de ce qui se passe dans le jeu (seulement son nom, voir plus haut). Les paiements sont gérés par le Microsoft Store ou, si tu choisis un autre moyen de paiement, par Stripe (voir plus bas).
 
 Les statistiques sont traitées par PostHog (serveurs dans l'Union européenne), uniquement pour améliorer l'appli, et ne sont jamais vendues ni utilisées pour de la publicité.
 
 **Tu peux les couper à tout moment :** clic droit sur l'icône près de l'horloge, puis décocher « Envoyer des stats anonymes ».
+
+**Paiement avec Stripe (Apple Pay, Google Pay, BLIK..., depuis la 1.5.9) :** seulement si tu choisis ce moyen de paiement, la page de paiement est gérée par Stripe, qui reçoit ton e-mail et tes informations de paiement selon sa propre politique (https://stripe.com/privacy) ; on ne voit jamais ta carte ni ton compte bancaire. Notre serveur de licences (Cloudflare, Europe) garde ton e-mail (pour t'aider si tu changes de PC ou demandes un remboursement), ton offre (à vie ou mensuelle), les références de paiement Stripe et une **empreinte de ton PC** : un code à sens unique calculé à partir d'un identifiant Windows, pour que ta licence Pro ne marche que sur ton PC (impossible de retrouver l'identifiant à partir de ce code). Pour bloquer les abus, il compte aussi les requêtes par adresse IP pendant quelques minutes, sous une forme brouillée, effacée au bout de 24 heures maximum. Les achats faits par le Microsoft Store n'envoient rien à Stripe.
 
 **Viseurs partagés avec la communauté (depuis la 1.5.2) :** quand tu enregistres un viseur dans le Builder avec **« Partager dans la communauté »** cochée (tu peux la décocher), l'appli envoie le code de ce viseur et, seulement si tu en as écrit un, le **pseudo choisi**. On vérifie les viseurs reçus avant d'en ajouter certains aux viseurs publics de la Communauté, avec ce pseudo s'il y en a un. Laisse le pseudo vide pour rester anonyme. L'envoi passe par le même service de statistiques : rien n'est envoyé si les stats sont coupées.
 
