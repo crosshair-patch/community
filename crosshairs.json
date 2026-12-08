@@ -2,7 +2,8 @@
  "Crosshairs": [
   {
    "Nom": "White Cross",
-   "Code": "CX-AQD___8FCggEETBk"
+   "Code": "CX-AQD___8FCggEETBk",
+   "Joueurs": 1
   },
   {
    "Nom": "Magenta Cross",
@@ -14,15 +15,18 @@
   },
   {
    "Nom": "Blue Cross",
-   "Code": "CX-AQAea_8CAAUKCAQRMGQ"
+   "Code": "CX-AQAea_8CAAUKCAQRMGQ",
+   "Joueurs": 1
   },
   {
    "Nom": "Pixel Art",
-   "Code": "CX-As1SS07DMBScxFiWuiCr7hDZUakrVghRJHIEL-IbcAgWlZqjsEQ9RY7SI2TJomp4b1wTd8FnAVKfkjyP5_nNxDbG1arExY01dw9wgOmANVB1MAPwJE8PjCj2AA6od0BxkIGkvdlpGir5wvT3mlylc6jHTtNG6-LSv46COnDUUZsaUUh9S1Q903WkXv7Bg3mnhZFW0i9f0l3_SAtgxZqFbnCaNp0buLQauLdqU3zXMid9rgBpsCjlUGTTeSbAnGq2YZp7pkBkA6Zkw5FSVBwBQqugjYCDBFhjExAk1Oe_WZ8EKTot0sIQMiqcUP7HXTuPKN9ytOwyMNvm1Pb1d9Q3Dc857NdHeXrKyCiv1yNFSJeRdT7rKIvkbRJo4sykGtLtZbN0e31Uj1SbBDUU3D5_AA"
+   "Code": "CX-As1SS07DMBScxFiWuiCr7hDZUakrVghRJHIEL-IbcAgWlZqjsEQ9RY7SI2TJomp4b1wTd8FnAVKfkjyP5_nNxDbG1arExY01dw9wgOmANVB1MAPwJE8PjCj2AA6od0BxkIGkvdlpGir5wvT3mlylc6jHTtNG6-LSv46COnDUUZsaUUh9S1Q903WkXv7Bg3mnhZFW0i9f0l3_SAtgxZqFbnCaNp0buLQauLdqU3zXMid9rgBpsCjlUGTTeSbAnGq2YZp7pkBkA6Zkw5FSVBwBQqugjYCDBFhjExAk1Oe_WZ8EKTot0sIQMiqcUP7HXTuPKN9ytOwyMNvm1Pb1d9Q3Dc857NdHeXrKyCiv1yNFSJeRdT7rKIvkbRJo4sykGtLtZbN0e31Uj1SbBDUU3D5_AA",
+   "Joueurs": 1
   },
   {
    "Nom": "Cyan Cross",
-   "Code": "CX-AQAAv_8FCAYICAARFTAWBh48IDwhHiM8JQYw8AE"
+   "Code": "CX-AQAAv_8FCAYICAARFTAWBh48IDwhHiM8JQYw8AE",
+   "Joueurs": 1
   },
   {
    "Nom": "Pixel Art",
@@ -51,20 +55,24 @@
   {
    "Nom": "Cyan Cross",
    "Auteur": "CJ",
-   "Code": "CX-AQAA__8FEgYICAQeCiAKIQQjCjBk"
+   "Code": "CX-AQAA__8FEgYICAQeCiAKIQQjCjBk",
+   "Joueurs": 1
   },
   {
    "Nom": "Cyan Cross",
    "Auteur": "CJ",
-   "Code": "CX-AQAA__8FFAgEHgogCiEEIwowZA"
+   "Code": "CX-AQAA__8FFAgEHgogCiEEIwowZA",
+   "Joueurs": 1
   },
   {
    "Nom": "Red Cross",
-   "Code": "CX-AQD_OzsFEAYGFQ4eECMQMLQB"
+   "Code": "CX-AQD_OzsFEAYGFQ4eECMQMLQB",
+   "Joueurs": 1
   },
   {
    "Nom": "White Cross",
-   "Code": "CX-AQD___8CAAMyBQgGCAgAECM"
+   "Code": "CX-AQD___8CAAMyBQgGCAgAECM",
+   "Joueurs": 1
   },
   {
    "Nom": "Pixel Art",
@@ -85,16 +93,19 @@
   },
   {
    "Nom": "Green Cross",
-   "Code": "CX-ATCgAQ"
+   "Code": "CX-ATCgAQ",
+   "Joueurs": 3
   },
   {
    "Nom": "Violet Cross",
    "Auteur": "thgdrgr",
-   "Code": "CX-AQCbXP8CAAgAFQQeBCAEIQQjBDCEAg"
+   "Code": "CX-AQCbXP8CAAgAFQQeBCAEIQQjBDCEAg",
+   "Joueurs": 1
   },
   {
    "Nom": "White Cross",
-   "Code": "CX-AQD___8IADCgAQ"
+   "Code": "CX-AQD___8IADCgAQ",
+   "Joueurs": 1
   },
   {
    "Nom": "Violet Pixel",
@@ -112,7 +123,8 @@
   },
   {
    "Nom": "Green Cross",
-   "Code": "CX-AQUKBgoIABUEHgQgBCEEIwQwZA"
+   "Code": "CX-AQUKBgoIABUEHgQgBCEEIwQwZA",
+   "Joueurs": 1
   },
   {
    "Nom": "Red Cross",
@@ -160,7 +172,8 @@
   },
   {
    "Nom": "Green Dot",
-   "Code": "CX-AQQGDhESDBk"
+   "Code": "CX-AQQGDhESDBk",
+   "Joueurs": 1
   },
   {
    "Nom": "Green Dot",
@@ -180,7 +193,8 @@
   },
   {
    "Nom": "White Pixel",
-   "Code": "CX-AmP4__8_i5qUNA8XG0MCEP38Px_CMNjCCAA"
+   "Code": "CX-AmP4__8_i5qUNA8XG0MCEP38Px_CMNjCCAA",
+   "Joueurs": 1
   },
   {
    "Nom": "Neon Green X",
@@ -204,11 +218,13 @@
   },
   {
    "Nom": "White Cross",
-   "Code": "CX-AQD___8wwAI"
+   "Code": "CX-AQD___8wwAI",
+   "Joueurs": 1
   },
   {
    "Nom": "Cyan Cross",
-   "Code": "CX-AQAA__8IADB4"
+   "Code": "CX-AQAA__8IADB4",
+   "Joueurs": 1
   },
   {
    "Nom": "Blue Pixel",
@@ -233,7 +249,8 @@
   },
   {
    "Nom": "Cyan Pixel",
-   "Code": "CX-ApXRvQ3CMBAF4HdOFIyEorRUoaLOABQexRILZIOcBANQMk5omIMxUsXEPyeSiAKK0yfFjn2-BziXH6HMidwL2DguUPfZAKuBZgdUFaB9HYDCAvkk8aSJKpOKZ2srlfnNRbXRUkerImqp92aMjolpBDAQ1xMoiVsvXR7sxfkZwP4e3d6iY7dUvsu-9J-cI-eme9K90of0JX1K3-v3_DGHr3M0n1mHvbO1kIvkJLlJjpJrc1Vv"
+   "Code": "CX-ApXRvQ3CMBAF4HdOFIyEorRUoaLOABQexRILZIOcBANQMk5omIMxUsXEPyeSiAKK0yfFjn2-BziXH6HMidwL2DguUPfZAKuBZgdUFaB9HYDCAvkk8aSJKpOKZ2srlfnNRbXRUkerImqp92aMjolpBDAQ1xMoiVsvXR7sxfkZwP4e3d6iY7dUvsu-9J-cI-eme9K90of0JX1K3-v3_DGHr3M0n1mHvbO1kIvkJLlJjpJrc1Vv",
+   "Joueurs": 1
   },
   {
    "Nom": "Neon Black Cross",
@@ -249,11 +266,13 @@
   },
   {
    "Nom": "Cyan Cross",
-   "Code": "CX-AQAA__8CAAgAMHg"
+   "Code": "CX-AQAA__8CAAgAMHg",
+   "Joueurs": 1
   },
   {
    "Nom": "Cyan X",
-   "Code": "CX-AQAAv_8Y"
+   "Code": "CX-AQAAv_8Y",
+   "Joueurs": 1
   },
   {
    "Nom": "Green Target",
@@ -293,7 +312,8 @@
   },
   {
    "Nom": "Green Pixel",
-   "Code": "CX-AmNR4xVUk2NgMGCgDHAwMDMwJDDIMTAyMPwB8tktgIRFAQMD44EHDAx8jAeAVjATZRJQJQA"
+   "Code": "CX-AmNR4xVUk2NgMGCgDHAwMDMwJDDIMTAyMPwB8tktgIRFAQMD44EHDAx8jAeAVjATZRJQJQA",
+   "Joueurs": 1
   },
   {
    "Nom": "Red Dot",
@@ -301,15 +321,18 @@
   },
   {
    "Nom": "Red Pixel",
-   "Code": "CX-AQD_OzsEJh0dBgYwz_8wwDDAAg"
+   "Code": "CX-AQD_OzsEJh0dBgYwz_8wwDDAAg",
+   "Joueurs": 1
   },
   {
    "Nom": "White Pixel",
-   "Code": "CX-AmP4__8_i5qgoJwcAzMDAwMPEBsA8QEGXFwUwP-H4f__D8z_0cWJMsrgABMA"
+   "Code": "CX-AmP4__8_i5qgoJwcAzMDAwMPEBsA8QEGXFwUwP-H4f__D8z_0cWJMsrgABMA",
+   "Joueurs": 1
   },
   {
    "Nom": "White Pixel",
-   "Code": "CX-AmP4__8_i5qgoJwcAzMDA4McEFcA8QEGBvYGOJfxAYTLw4AG-P8w_P__gfk_ujiSUTC9IK4BilEGB5gA"
+   "Code": "CX-AmP4__8_i5qgoJwcAzMDA4McEFcA8QEGBvYGOJfxAYTLw4AG-P8w_P__gfk_ujiSUTC9IK4BilEGB5gA",
+   "Joueurs": 1
   },
   {
    "Nom": "Red Cross",
@@ -325,7 +348,8 @@
   },
   {
    "Nom": "Cyan Pixel",
-   "Code": "CX-AQAA__8EJhwdCAYYGOfnGBg"
+   "Code": "CX-AQAA__8EJhwdCAYYGOfnGBg",
+   "Joueurs": 1
   },
   {
    "Nom": "Violet X",
@@ -333,15 +357,18 @@
   },
   {
    "Nom": "Pink Cross",
-   "Code": "CX-AQD_abQ"
+   "Code": "CX-AQD_abQ",
+   "Joueurs": 1
   },
   {
    "Nom": "Red X",
-   "Code": "CX-AQD_OzsY"
+   "Code": "CX-AQD_OzsY",
+   "Joueurs": 1
   },
   {
    "Nom": "Red Cross",
-   "Code": "CX-AQD_OzsFBgYGBwgIAg"
+   "Code": "CX-AQD_OzsFBgYGBwgIAg",
+   "Joueurs": 2
   },
   {
    "Nom": "Green X",
@@ -349,11 +376,13 @@
   },
   {
    "Nom": "Red Cross",
-   "Code": "CX-AQD_OzsFGAYKMNwB"
+   "Code": "CX-AQD_OzsFGAYKMNwB",
+   "Joueurs": 1
   },
   {
    "Nom": "Cyan Cross",
-   "Code": "CX-AQAA__8"
+   "Code": "CX-AQAA__8",
+   "Joueurs": 3
   },
   {
    "Nom": "Cyan Cross",
@@ -374,11 +403,13 @@
   },
   {
    "Nom": "Red Pixel",
-   "Code": "CX-AmP4b23NoiYhKcDH2ICA_4EAmW_QwgQA"
+   "Code": "CX-AmP4b23NoiYhKcDH2ICA_4EAmW_QwgQA",
+   "Joueurs": 1
   },
   {
    "Nom": "Cyan X",
-   "Code": "CX-AQAA__8FEAYCCAQYHgggCCEEIwgwtAE"
+   "Code": "CX-AQAA__8FEAYCCAQYHgggCCEEIwgwtAE",
+   "Joueurs": 1
   },
   {
    "Nom": "White Dot",
@@ -430,7 +461,8 @@
   },
   {
    "Nom": "Red Cross",
-   "Code": "CX-AQD_OzsRMGQ"
+   "Code": "CX-AQD_OzsRMGQ",
+   "Joueurs": 1
   },
   {
    "Nom": "Green Dot",
@@ -466,7 +498,8 @@
   },
   {
    "Nom": "Green T",
-   "Code": "CX-AQow8AE"
+   "Code": "CX-AQow8AE",
+   "Joueurs": 1
   },
   {
    "Nom": "Cyan Circle",
@@ -486,7 +519,8 @@
   },
   {
    "Nom": "Green Pixel",
-   "Code": "CX-AmNRYxMzEVFgAAEnMMniAKZUwCTTATBlwIAK2CBUApicOQFEcs7ElEEAHrAMM4rRKJYa9DACAA"
+   "Code": "CX-AmNRYxMzEVFgAAEnMMniAKZUwCTTATBlwIAK2CBUApicOQFEcs7ElEEAHrAMM4rRKJYa9DACAA",
+   "Joueurs": 1
   },
   {
    "Nom": "White X",
@@ -507,7 +541,8 @@
   },
   {
    "Nom": "White Pixel",
-   "Code": "CX-AQD___8CAAQmGh0MBgYAYPn_nwYAYA"
+   "Code": "CX-AQD___8CAAQmGh0MBgYAYPn_nwYAYA",
+   "Joueurs": 1
   },
   {
    "Nom": "Magenta Cross",
@@ -519,7 +554,8 @@
   },
   {
    "Nom": "Cyan Cross",
-   "Code": "CX-AQAAv_8GCjBk"
+   "Code": "CX-AQAAv_8GCjBk",
+   "Joueurs": 1
   },
   {
    "Nom": "Red Cross",
@@ -527,7 +563,8 @@
   },
   {
    "Nom": "Green Scope",
-   "Code": "CX-AQgIFBUY"
+   "Code": "CX-AQgIFBUY",
+   "Joueurs": 1
   },
   {
    "Nom": "Cyan Cross",
@@ -544,7 +581,8 @@
   },
   {
    "Nom": "Cyan Target",
-   "Code": "CX-AQAA__8EBQYGBggAERIIFBYEMNwB"
+   "Code": "CX-AQAA__8EBQYGBggAERIIFBYEMNwB",
+   "Joueurs": 1
   },
   {
    "Nom": "Cyan Diamond",
@@ -633,12 +671,13 @@
   },
   {
    "Nom": "Blue Pixel",
-   "Code": "CX-AmOQy_7PxMCiJiYmIsKQwMDGgE4w8P_8_3_-BwYMCRABAA"
+   "Code": "CX-AmOQy_7PxMCiJiYmIsKQwMDGgE4w8P_8_3_-BwYMCRABAA",
+   "Joueurs": 1
   },
   {
    "Nom": "Blue Pixel",
    "Code": "CX-AmOQy_7PoiYmJiLCkMDAxoBOMPD__P9__gcGDAkQAQA",
-   "Joueurs": 1
+   "Joueurs": 2
   },
   {
    "Nom": "Red Pixel",
@@ -646,7 +685,8 @@
   },
   {
    "Nom": "Red Dot",
-   "Code": "CX-AQD_OzsEERII"
+   "Code": "CX-AQD_OzsEERII",
+   "Joueurs": 1
   },
   {
    "Nom": "Violet Cross",
@@ -656,7 +696,7 @@
   {
    "Nom": "Red Dot",
    "Code": "CX-AQD_OzsEERIMGQ",
-   "Joueurs": 1
+   "Joueurs": 2
   },
   {
    "Nom": "Pixel Art",
@@ -692,7 +732,8 @@
   },
   {
    "Nom": "Green Cross",
-   "Code": "CX-AQUSBggIBDC0AQ"
+   "Code": "CX-AQUSBggIBDC0AQ",
+   "Joueurs": 1
   },
   {
    "Nom": "Neon Cyan Cross",
@@ -733,7 +774,7 @@
   {
    "Nom": "Red Pixel",
    "Code": "CX-AmP4b23NoiYmJcLDkMDAxgAkQID_w____B_ATLAYGwMA",
-   "Joueurs": 1
+   "Joueurs": 2
   },
   {
    "Nom": "Neon White Cross",
@@ -802,7 +843,8 @@
   },
   {
    "Nom": "White Cross",
-   "Code": "CX-AQD___8FCgYKMNwB"
+   "Code": "CX-AQD___8FCgYKMNwB",
+   "Joueurs": 1
   },
   {
    "Nom": "Pink Dot",
@@ -885,7 +927,7 @@
   {
    "Nom": "Green Cross",
    "Code": "CX-ATC0AQ",
-   "Joueurs": 2
+   "Joueurs": 5
   },
   {
    "Nom": "Green Cross",
@@ -919,7 +961,7 @@
   {
    "Nom": "White Scope",
    "Code": "CX-AQD___8FAgYICAARFBU4GBkeBCAEIQQjBDDcAQ",
-   "Joueurs": 6
+   "Joueurs": 9
   },
   {
    "Nom": "Cyan Cross",
@@ -976,7 +1018,8 @@
   },
   {
    "Nom": "Violet T",
-   "Code": "CX-AQCbXP8IAgo"
+   "Code": "CX-AQCbXP8IAgo",
+   "Joueurs": 1
   },
   {
    "Nom": "White Cross",
@@ -1054,7 +1097,7 @@
   {
    "Nom": "White Diamond",
    "Code": "CX-AQD___8FEgYQERkcHTCMATMGNPABNZADNrIBN_8A_w",
-   "Joueurs": 1
+   "Joueurs": 3
   },
   {
    "Nom": "Red Cross",
@@ -1102,7 +1145,8 @@
   },
   {
    "Nom": "Cyan Cross",
-   "Code": "CX-AQAAv_8FCggAERUEHjwgPCEeIzwwhAI"
+   "Code": "CX-AQAAv_8FCggAERUEHjwgPCEeIzwwhAI",
+   "Joueurs": 1
   },
   {
    "Nom": "Red Cross",
@@ -1148,12 +1192,12 @@
   {
    "Nom": "Red Scope",
    "Code": "CX-AQD_OzsCAAgAFBUYMIwB",
-   "Joueurs": 4
+   "Joueurs": 6
   },
   {
    "Nom": "Pink Pixel",
    "Code": "CX-AmP4n7mFiYFFTVKSj4-ZgYfBgOEAkOL___8_gscAAA",
-   "Joueurs": 2
+   "Joueurs": 3
   },
   {
    "Nom": "Cyan Cross",
@@ -1183,7 +1227,7 @@
   {
    "Nom": "Violet Dot",
    "Code": "CX-AQCbXP8EBRYREgwZMIwB",
-   "Joueurs": 2
+   "Joueurs": 3
   },
   {
    "Nom": "White Cross",
@@ -1257,7 +1301,7 @@
   {
    "Nom": "Neon Green Chevron",
    "Code": "CX-AQQFAAYKCAAiMGQyyAE0kAM2yAE3_zs7",
-   "Joueurs": 3
+   "Joueurs": 4
   },
   {
    "Nom": "Violet Cross",
@@ -1267,7 +1311,7 @@
   {
    "Nom": "Green Ring",
    "Code": "CX-AQQHCAgSERIMFBUWFgQaBA",
-   "Joueurs": 2
+   "Joueurs": 3
   },
   {
    "Nom": "Magenta Cross",
@@ -1336,12 +1380,12 @@
   {
    "Nom": "Neon Pink X",
    "Code": "CX-AQD_abQFEAYACAoLFRIYHgQgBCEEIwQwtAEyejMUNJADNbYC",
-   "Joueurs": 6
+   "Joueurs": 7
   },
   {
    "Nom": "Neon Silver X",
    "Code": "CX-AQDCltECAAUQBgAICgsVEhgeBCAEIQQjBDC0ATJ6MxQ0kAM1tgI",
-   "Joueurs": 4
+   "Joueurs": 5
   },
   {
    "Nom": "Red Cross",
@@ -1366,7 +1410,8 @@
   },
   {
    "Nom": "Cyan Cross",
-   "Code": "CX-AQAA__8wZA"
+   "Code": "CX-AQAA__8wZA",
+   "Joueurs": 1
   },
   {
    "Nom": "Blue Dot",
@@ -1388,7 +1433,8 @@
   },
   {
    "Nom": "Neon Cyan Cross",
-   "Code": "CX-AQAA__8FBgYGCAIgDCEGMMACMmQ"
+   "Code": "CX-AQAA__8FBgYGCAIgDCEGMMACMmQ",
+   "Joueurs": 1
   },
   {
    "Nom": "Red Dot",
@@ -1507,7 +1553,7 @@
   {
    "Nom": "Neon White Dot",
    "Code": "CX-AQD___8CAAQFAAYACAARFQQZHgQgBCEEIwQwZDIKMwI",
-   "Joueurs": 8
+   "Joueurs": 10
   },
   {
    "Nom": "Cyan Pixel",
@@ -1520,7 +1566,7 @@
   {
    "Nom": "Orange Corners",
    "Code": "CX-AQD_f1AEBQAGAAgAERVQHg4fIA4hBiMOMIwB",
-   "Joueurs": 2
+   "Joueurs": 4
   },
   {
    "Nom": "Blue Pixel",
@@ -1529,7 +1575,7 @@
   {
    "Nom": "Magenta Cross",
    "Code": "CX-AQD_AP8FCgYKCAQRHgQgBCEEIwQqRDBk",
-   "Joueurs": 1
+   "Joueurs": 2
   },
   {
    "Nom": "Blue Pixel",
@@ -1551,7 +1597,7 @@
   {
    "Nom": "Yellow T",
    "Code": "CX-AQD__wAKMLQB",
-   "Joueurs": 1
+   "Joueurs": 3
   },
   {
    "Nom": "Magenta Dot",
@@ -1574,7 +1620,7 @@
   {
    "Nom": "Red Cross",
    "Code": "CX-AQD_Ozs",
-   "Joueurs": 5
+   "Joueurs": 6
   },
   {
    "Nom": "Red Cross",
@@ -1725,7 +1771,8 @@
   },
   {
    "Nom": "Neon Cyan Cross",
-   "Code": "CX-AQAA__8RMLQBMmQ"
+   "Code": "CX-AQAA__8RMLQBMmQ",
+   "Joueurs": 1
   },
   {
    "Nom": "Pixel Art",
@@ -1749,7 +1796,7 @@
   {
    "Nom": "Red Cross",
    "Code": "CX-AQD_OzsR",
-   "Joueurs": 2
+   "Joueurs": 3
   },
   {
    "Nom": "Green Dot",
@@ -1773,7 +1820,7 @@
   {
    "Nom": "Green Cross",
    "Code": "CX-ARE",
-   "Joueurs": 2
+   "Joueurs": 3
   },
   {
    "Nom": "Green Chevron",
@@ -1791,7 +1838,7 @@
   {
    "Nom": "Green Cross",
    "Code": "CX-AQUGBgYIAjDAAg",
-   "Joueurs": 2
+   "Joueurs": 3
   },
   {
    "Nom": "Green Cross",
@@ -1804,7 +1851,7 @@
   {
    "Nom": "Yellow Cross",
    "Code": "CX-AQD__wA",
-   "Joueurs": 6
+   "Joueurs": 1
   },
   {
    "Nom": "Cyan Diamond",
@@ -1916,7 +1963,7 @@
   {
    "Nom": "Neon Black Cross",
    "Code": "CX-AQAAAAACBAUGBgYIABAjEgwVDDCwBDI8MwY0qgE1qgE3m1z_",
-   "Joueurs": 11
+   "Joueurs": 1
   },
   {
    "Nom": "Cyan Cross",
@@ -1926,12 +1973,12 @@
   {
    "Nom": "Green Cross",
    "Code": "CX-AQ",
-   "Joueurs": 23
+   "Joueurs": 25
   },
   {
    "Nom": "Green T",
    "Code": "CX-AQo",
-   "Joueurs": 2
+   "Joueurs": 1
   },
   {
    "Nom": "Neon Cyan Cross",
@@ -1953,7 +2000,8 @@
   },
   {
    "Nom": "Black Cross",
-   "Code": "CX-AQAAAAAR"
+   "Code": "CX-AQAAAAAR",
+   "Joueurs": 1
   },
   {
    "Nom": "Cyan Cross",
@@ -1969,8 +2017,7 @@
   },
   {
    "Nom": "Green Target",
-   "Code": "CX-AQQRFBYE",
-   "Joueurs": 6
+   "Code": "CX-AQQRFBYE"
   },
   {
    "Nom": "Neon Cyan Cross",
@@ -2039,7 +2086,7 @@
   {
    "Nom": "Neon Cyan Cross Nova",
    "Code": "CX-AQAA__8FBgYGCAAgDCEGMMACMmQ",
-   "Joueurs": 15
+   "Joueurs": 16
   },
   {
    "Nom": "Pixel Zero",
@@ -2049,7 +2096,7 @@
   {
    "Nom": "Pixel Spark",
    "Code": "CX-AmP4__8_EwOLmqQkHx__AXuGP8wf_sPBByAPJKjOBOQwMDCAFDGEBjCwrWRgyJoAokKzpoatWrUya9WqaRBqatjKUKgciGINZQAA",
-   "Joueurs": 12
+   "Joueurs": 14
   },
   {
    "Nom": "Cyan Diamond Apex",
@@ -2069,7 +2116,7 @@
   {
    "Nom": "Black Dot Frost",
    "Code": "CX-AQAAAAACAAQREgwZMJAD",
-   "Joueurs": 2
+   "Joueurs": 3
   },
   {
    "Nom": "Black Dot Titan",
@@ -2084,7 +2131,7 @@
   {
    "Nom": "Cyan Cross Zero",
    "Code": "CX-AQAA__8FBgYGCAIwwAI",
-   "Joueurs": 15
+   "Joueurs": 16
   },
   {
    "Nom": "Cyan Cross Rogue",
@@ -2142,7 +2189,7 @@
    "Nom": "Four dots",
    "Auteur": "Crosshair Patch",
    "Code": "CP-q1Zyzi_NSS0tUrJSUjYwcAMCJR0lp6LEvOSM1GIlq7TEnOJUHaWAzIrUHCBXyczEymAUDAZgaIGfT2XgbGBgjI9PdUBn_40CYoFSLQA",
-   "Joueurs": 25
+   "Joueurs": 26
   },
   {
    "Nom": "Five dots",
@@ -2166,7 +2213,7 @@
    "Nom": "Triangle down",
    "Auteur": "Crosshair Patch",
    "Code": "CP-q1Zyzi_NSS0tUrJSUnZzs3A2MFDSUXIqSsxLzkgtVrJKS8wpTtVRCsisSM0BcpXMTKwMRsHgB8ZuQOCMxAcRSHxDEGGBpMECKoaLb2JoYYTMNzO0MEPmAyVNUByAYh3YMGTrgDwU44GqjVH5JkaofDMzVL6RCSrf2BmVb4hq3SigFlCqBQA",
-   "Joueurs": 19
+   "Joueurs": 20
   },
   {
    "Nom": "Hexagon",
@@ -2178,7 +2225,7 @@
    "Nom": "Octagon",
    "Auteur": "Crosshair Patch",
    "Code": "CP-q1Zyzi_NSS0tUrJSUjYwcAMCJR0lp6LEvOSM1GIlq7TEnOJUHaWAzIrUHCBXyczEymAUUAEYurlZIPON3dyckflmYIQAQEljZO0WEAzXDlWDpB3FAGe4InL5QNvw8ikzH9296P5B9y96eGCEF3p4oof3KCAXKNUCAA",
-   "Joueurs": 33
+   "Joueurs": 34
   },
   {
    "Nom": "Star",
@@ -2217,7 +2264,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 138
+   "Joueurs": 144
   },
   {
    "Nom": "Anime Original (animated)",
@@ -2226,7 +2273,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 82
+   "Joueurs": 83
   },
   {
    "Nom": "Anya Forger (animated)",
@@ -2235,7 +2282,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 94
+   "Joueurs": 97
   },
   {
    "Nom": "Astra Yao (animated)",
@@ -2253,7 +2300,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 30
+   "Joueurs": 32
   },
   {
    "Nom": "Frieren (animated)",
@@ -2280,7 +2327,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 18
+   "Joueurs": 20
   },
   {
    "Nom": "Hatsune Miku (animated)",
@@ -2298,7 +2345,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 16
+   "Joueurs": 19
   },
   {
    "Nom": "Hoshino Blue Archive (animated)",
@@ -2307,7 +2354,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 17
+   "Joueurs": 18
   },
   {
    "Nom": "Itsuki Nakano (animated)",
@@ -2316,7 +2363,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 10
+   "Joueurs": 11
   },
   {
    "Nom": "Mai Sakurajima (animated)",
@@ -2334,7 +2381,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 235
+   "Joueurs": 272
   },
   {
    "Nom": "Miku Nakano (animated)",
@@ -2343,7 +2390,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 22
+   "Joueurs": 23
   },
   {
    "Nom": "Misaki Shokuhou (animated)",
@@ -2361,7 +2408,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 15
+   "Joueurs": 16
   },
   {
    "Nom": "Natsuki (animated)",
@@ -2379,7 +2426,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 6
+   "Joueurs": 7
   },
   {
    "Nom": "Rin Tohsaka (animated)",
@@ -2388,7 +2435,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 4
+   "Joueurs": 7
   },
   {
    "Nom": "Rukia Kuchiki (animated)",
@@ -2397,7 +2444,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 10
+   "Joueurs": 11
   },
   {
    "Nom": "Serika Blue Archive (animated)",
@@ -2487,7 +2534,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 5
+   "Joueurs": 6
   },
   {
    "Nom": "Frieren",
@@ -2505,7 +2552,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 2
+   "Joueurs": 3
   },
   {
    "Nom": "Haru Urara",
@@ -2523,7 +2570,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 12
+   "Joueurs": 13
   },
   {
    "Nom": "Hoshimachi Suisei",
@@ -2898,7 +2945,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 4
+   "Joueurs": 5
   },
   {
    "Nom": "Utahime Iori (animated)",
@@ -3244,7 +3291,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 6
+   "Joueurs": 7
   },
   {
    "Nom": "Minori Aizawa (animated)",
@@ -3351,7 +3398,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 3
+   "Joueurs": 4
   },
   {
    "Nom": "Ryo Fujihashi (animated)",
@@ -3625,7 +3672,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 1
+   "Joueurs": 2
   },
   {
    "Nom": "Chisato Hasegawa (animated)",
@@ -3660,7 +3707,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 4
+   "Joueurs": 5
   },
   {
    "Nom": "Fubuki (animated)",
@@ -4162,7 +4209,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 2
+   "Joueurs": 3
   },
   {
    "Nom": "Asuna Yuuki",
@@ -4278,7 +4325,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 3
+   "Joueurs": 4
   },
   {
    "Nom": "Himiko Toga (animated)",
@@ -4605,7 +4652,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 143
+   "Joueurs": 168
   },
   {
    "Nom": "Nezuko Kamado",
@@ -4693,7 +4740,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 5
+   "Joueurs": 6
   },
   {
    "Nom": "Power",
@@ -4824,7 +4871,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 1
+   "Joueurs": 2
   },
   {
    "Nom": "Shinobu Kocho (animated)",
@@ -4921,7 +4968,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 118
+   "Joueurs": 139
   },
   {
    "Nom": "Zero Two",
@@ -5216,7 +5263,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 2
+   "Joueurs": 3
   },
   {
    "Nom": "Kurenai Yuhi",
@@ -5440,7 +5487,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 2
+   "Joueurs": 3
   },
   {
    "Nom": "Serie (animated)",
@@ -5529,7 +5576,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 3
+   "Joueurs": 4
   },
   {
    "Nom": "Soi Fon (animated)",
@@ -5672,7 +5719,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 3
+   "Joueurs": 4
   },
   {
    "Nom": "Yoko Littner (animated)",
@@ -5690,7 +5737,7 @@
    "Taille": 192,
    "X": 0,
    "Y": 0,
-   "Joueurs": 6
+   "Joueurs": 7
   }
  ]
 }
