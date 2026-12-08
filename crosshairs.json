@@ -1,12 +1,215 @@
 {
  "Crosshairs": [
   {
+   "Nom": "Cyan Pixel",
+   "Code": "CX-AQAA__8EJhwdCAYYGOfnGBg"
+  },
+  {
+   "Nom": "Violet X",
+   "Code": "CX-AQCbXP8CBBEWBBgZHgQgBCEEIwQlBA"
+  },
+  {
+   "Nom": "Pink Cross",
+   "Code": "CX-AQD_abQ"
+  },
+  {
+   "Nom": "Red X",
+   "Code": "CX-AQD_OzsY"
+  },
+  {
+   "Nom": "Red Cross",
+   "Code": "CX-AQD_OzsFBgYGBwgIAg"
+  },
+  {
+   "Nom": "Green X",
+   "Code": "CX-AQEiBQgGCAgAGDCsAg"
+  },
+  {
+   "Nom": "Red Cross",
+   "Code": "CX-AQD_OzsFGAYKMNwB"
+  },
+  {
+   "Nom": "Cyan Cross",
+   "Code": "CX-AQAA__8"
+  },
+  {
+   "Nom": "Cyan Cross",
+   "Code": "CX-AQAA__8BQBEw8AE"
+  },
+  {
+   "Nom": "Cyan X",
+   "Code": "CX-AQAA__8FCgYAGB4IIAghBCMIMLQB"
+  },
+  {
+   "Nom": "Magenta Cross",
+   "Auteur": "pink cross",
+   "Code": "CX-AQD_AP8FBgYGCAQRMMAC"
+  },
+  {
+   "Nom": "Green Cross",
+   "Code": "CX-AQIABRAGEggAMIwB"
+  },
+  {
+   "Nom": "Red Pixel",
+   "Code": "CX-AmP4b23NoiYhKcDH2ICA_4EAmW_QwgQA"
+  },
+  {
+   "Nom": "Cyan X",
+   "Code": "CX-AQAA__8FEAYCCAQYHgggCCEEIwgwtAE"
+  },
+  {
+   "Nom": "White Dot",
+   "Code": "CX-AQD___8CAAQREggwZA"
+  },
+  {
+   "Nom": "White Cross",
+   "Code": "CX-AQD___8CAAUGBgYICBEVBB4EIAQhBCMEMGQ"
+  },
+  {
+   "Nom": "White Dot",
+   "Code": "CX-AQD___8EBQoREggwZA"
+  },
+  {
+   "Nom": "White Dot",
+   "Code": "CX-AQD___8EBQoREggwmAI"
+  },
+  {
+   "Nom": "White Dot",
+   "Code": "CX-AQD___8EBQoREgg"
+  },
+  {
+   "Nom": "Yellow X",
+   "Code": "CX-AQD__wACCAUOBgQHCAgIEgwWBBglBDDYBA"
+  },
+  {
+   "Nom": "Yellow Ring",
+   "Code": "CX-AQD__wACCAQGCggAERQVDBYEGgYeHiAeIQ4jHiUEMJAD"
+  },
+  {
+   "Nom": "Cyan Pixel",
+   "Code": "CX-AmNg-P-fRU1CSoCHsQEEGYDgh_wPeRANEQEA"
+  },
+  {
+   "Nom": "Red Cross",
+   "Code": "CX-AQD_OzsFCAYICAg"
+  },
+  {
+   "Nom": "Green Cross",
+   "Code": "CX-AQUIBgYIACAMIQYwwAI"
+  },
+  {
+   "Nom": "Yellow Cross",
+   "Code": "CX-AQD__wACCAUOBg4IDBEVBBYEIAwhBiUEMJAD"
+  },
+  {
+   "Nom": "White Target",
+   "Code": "CX-AQD___8EERQWBA"
+  },
+  {
+   "Nom": "Red Cross",
+   "Code": "CX-AQD_OzsRMGQ"
+  },
+  {
+   "Nom": "Green Dot",
+   "Code": "CX-AQQGDhEZMGQ"
+  },
+  {
+   "Nom": "Green Dot",
+   "Code": "CX-AQQGDhESDBkwZA"
+  },
+  {
+   "Nom": "Green Dot",
+   "Code": "CX-AQQGDgcIERIMGTCgAQ"
+  },
+  {
+   "Nom": "Green Dot",
+   "Code": "CX-AQQGDgcIERIMGTC0AQ"
+  },
+  {
+   "Nom": "Green X",
+   "Code": "CX-AQIABQgGCBUIGCAMIQYweA"
+  },
+  {
+   "Nom": "Green Pixel",
+   "Code": "CX-AQIABCYcHAgIGBgY__8YGBg"
+  },
+  {
+   "Nom": "Green Dot",
+   "Code": "CX-AQQGDgcIERIMGQ"
+  },
+  {
+   "Nom": "Blue Cross",
+   "Code": "CX-AQAea_8FGDC0AQ"
+  },
+  {
+   "Nom": "Green T",
+   "Code": "CX-AQow8AE"
+  },
+  {
+   "Nom": "Cyan Circle",
+   "Code": "CX-AQAAv_8EFBYEIAwhBiUEMMAC"
+  },
+  {
+   "Nom": "Cyan Scope",
+   "Code": "CX-AQAAv_8ICBQVGDDAAg"
+  },
+  {
+   "Nom": "Cyan Cross",
+   "Code": "CX-AQAA__8FCgYGCAIwwAI"
+  },
+  {
+   "Nom": "Cyan Cross",
+   "Code": "CX-AQAA__8FDgYICAAgDCEGMNQC"
+  },
+  {
+   "Nom": "Green Pixel",
+   "Code": "CX-AmNRYxMzEVFgAAEnMMniAKZUwCTTATBlwIAK2CBUApicOQFEcs7ElEEAHrAMM4rRKJYa9DACAA"
+  },
+  {
+   "Nom": "White X",
+   "Auteur": "wedrsdf",
+   "Code": "CX-AQD___8CAAUABgoIABUEFgQYHg4gDiEGIw4lBA"
+  },
+  {
+   "Nom": "Green Cross",
+   "Code": "CX-AQUGBgIIAjDAAg"
+  },
+  {
+   "Nom": "Green Cross",
+   "Code": "CX-AQgAMHg"
+  },
+  {
+   "Nom": "Red Cross",
+   "Code": "CX-AQD_OzsFDgYKCAQRMKwC"
+  },
+  {
+   "Nom": "White Pixel",
+   "Code": "CX-AQD___8CAAQmGh0MBgYAYPn_nwYAYA"
+  },
+  {
+   "Nom": "Magenta Cross",
+   "Code": "CX-AQD_AP8wjAE"
+  },
+  {
+   "Nom": "Green Chevron",
+   "Code": "CX-AQQKESIlBDD8Ag"
+  },
+  {
+   "Nom": "Cyan Cross",
+   "Code": "CX-AQAAv_8GCjBk"
+  },
+  {
+   "Nom": "Red Cross",
+   "Code": "CX-AQD_OzsRMKwC"
+  },
+  {
    "Nom": "Green Scope",
    "Code": "CX-AQgIFBUY"
   },
   {
    "Nom": "Cyan Cross",
-   "Code": "CX-AQAAv_8FCgYOCAoeECMQMHg"
+   "Code": "CX-AQAAv_8FCgYOCAoeECMQMHg",
+   "Joueurs": 2
   },
   {
    "Nom": "White Cross",
@@ -22,7 +225,8 @@
   },
   {
    "Nom": "Cyan Diamond",
-   "Code": "CX-AQAA__8FCAYKHTC0AQ"
+   "Code": "CX-AQAA__8FCAYKHTC0AQ",
+   "Joueurs": 1
   },
   {
    "Nom": "Red Pixel",
@@ -30,7 +234,8 @@
   },
   {
    "Nom": "Red Pixel",
-   "Code": "CX-AmP4b23NoiYhLcDF2ACB_4EAxjZIAQA"
+   "Code": "CX-AmP4b23NoiYhLcDF2ACB_4EAxjZIAQA",
+   "Joueurs": 1
   },
   {
    "Nom": "Red Pixel",
@@ -66,7 +271,8 @@
   },
   {
    "Nom": "White Target",
-   "Code": "CX-AQD___8CAAQFAAgAERQVPiAMIQYwwAI"
+   "Code": "CX-AQD___8CAAQFAAgAERQVPiAMIQYwwAI",
+   "Joueurs": 1
   },
   {
    "Nom": "White Cross",
@@ -94,11 +300,13 @@
   },
   {
    "Nom": "Magenta Cross",
-   "Code": "CX-AQD_AP8"
+   "Code": "CX-AQD_AP8",
+   "Joueurs": 2
   },
   {
    "Nom": "Red Pixel",
-   "Code": "CX-AmP4b23NxMCiJiYuIsSQwMDGgEIwMPyf___nfyCNJsHGAAA"
+   "Code": "CX-AmP4b23NxMCiJiYuIsSQwMDGgEIwMPyf___nfyCNJsHGAAA",
+   "Joueurs": 1
   },
   {
    "Nom": "Blue Pixel",
@@ -106,7 +314,8 @@
   },
   {
    "Nom": "Blue Pixel",
-   "Code": "CX-AmOQy_7PoiYmJiLCkMDAxoBOMPD__P9__gcGDAkQAQA"
+   "Code": "CX-AmOQy_7PoiYmJiLCkMDAxoBOMPD__P9__gcGDAkQAQA",
+   "Joueurs": 1
   },
   {
    "Nom": "Red Pixel",
@@ -118,11 +327,13 @@
   },
   {
    "Nom": "Violet Cross",
-   "Code": "CX-AQCbXP8R"
+   "Code": "CX-AQCbXP8R",
+   "Joueurs": 2
   },
   {
    "Nom": "Red Dot",
-   "Code": "CX-AQD_OzsEERIMGQ"
+   "Code": "CX-AQD_OzsEERIMGQ",
+   "Joueurs": 1
   },
   {
    "Nom": "Pixel Art",
@@ -134,7 +345,8 @@
   },
   {
    "Nom": "Pixel Art",
-   "Code": "CX-AmP4__8_EwuLmqi4mBDjPwbWFwziCxjiGhirmP--_8HekP__7_7_3_7_v_3_f4Ic4__qPwgFDOw_GNSZgNoZGBhAuhkYQ0OATKEVDgwMjFotyEzW0KAVoaEODFoNDCKrgGChF4hEZjIwrQDqD9VqDQ3AagLQCqB-gxYmAA"
+   "Code": "CX-AmP4__8_EwuLmqi4mBDjPwbWFwziCxjiGhirmP--_8HekP__7_7_3_7_v_3_f4Ic4__qPwgFDOw_GNSZgNoZGBhAuhkYQ0OATKEVDgwMjFotyEzW0KAVoaEODFoNDCKrgGChF4hEZjIwrQDqD9VqDQ3AagLQCqB-gxYmAA",
+   "Joueurs": 1
   },
   {
    "Nom": "Green Dot",
@@ -143,11 +355,13 @@
   {
    "Nom": "Pixel Art",
    "Auteur": "ruru GAY",
-   "Code": "CX-AmP4__8_EwuLmpiEiADjDwb5BijB_x8FfIBLAAl1JqAIAwMDSA8DY6gDAwPjKgwiNHRVaGjWqlWrVqIRYAlsOsBGGbQwAQA"
+   "Code": "CX-AmP4__8_EwuLmpiEiADjDwb5BijB_x8FfIBLAAl1JqAIAwMDSA8DY6gDAwPjKgwiNHRVaGjWqlWrVqIRYAlsOsBGGbQwAQA",
+   "Joueurs": 2
   },
   {
    "Nom": "Cyan Cross",
-   "Code": "CX-AQAA__8CAAgCHgQgBCEEIwQwZA"
+   "Code": "CX-AQAA__8CAAgCHgQgBCEEIwQwZA",
+   "Joueurs": 1
   },
   {
    "Nom": "Green Pixel",
@@ -159,7 +373,8 @@
   },
   {
    "Nom": "Neon Cyan Cross",
-   "Code": "CX-AQAA__8FBgYGCAIwwAIyJDME"
+   "Code": "CX-AQAA__8FBgYGCAIwwAIyJDME",
+   "Joueurs": 1
   },
   {
    "Nom": "Red Cross",
@@ -172,7 +387,8 @@
   },
   {
    "Nom": "Violet Pixel",
-   "Code": "CX-AQCbXP8EJhoaDAxALgdw4wwAAGAGAAAwxw7gdAIwZA"
+   "Code": "CX-AQCbXP8EJhoaDAxALgdw4wwAAGAGAAAwxw7gdAIwZA",
+   "Joueurs": 1
   },
   {
    "Nom": "Pixel Art",
@@ -193,11 +409,13 @@
   },
   {
    "Nom": "Red Pixel",
-   "Code": "CX-AmP4b23NoiYmJcLDkMDAxgAkQID_w____B_ATLAYGwMA"
+   "Code": "CX-AmP4b23NoiYmJcLDkMDAxgAkQID_w____B_ATLAYGwMA",
+   "Joueurs": 1
   },
   {
    "Nom": "Neon White Cross",
-   "Code": "CX-AQD___8FCAYICAAwhAIyZDMo"
+   "Code": "CX-AQD___8FCAYICAAwhAIyZDMo",
+   "Joueurs": 5
   },
   {
    "Nom": "White Cross",
@@ -217,7 +435,8 @@
   },
   {
    "Nom": "Magenta Cross",
-   "Code": "CX-AQD_AP8VBB4EIAQhBCME"
+   "Code": "CX-AQD_AP8VBB4EIAQhBCME",
+   "Joueurs": 1
   },
   {
    "Nom": "Pixel Art",
@@ -229,17 +448,20 @@
   },
   {
    "Nom": "Magenta Cross",
-   "Code": "CX-AQD_AP8FBgYGCAIwwAI"
+   "Code": "CX-AQD_AP8FBgYGCAIwwAI",
+   "Joueurs": 1
   },
   {
    "Nom": "Cyan Cross",
    "Auteur": "baba",
-   "Code": "CX-AQAAv_8FCAYIFQYeCCAIIQQjCDBk"
+   "Code": "CX-AQAAv_8FCAYIFQYeCCAIIQQjCDBk",
+   "Joueurs": 1
   },
   {
    "Nom": "White Cross",
    "Auteur": "floresnt",
-   "Code": "CX-AQD___8CAAMyBQQGBAgCECM"
+   "Code": "CX-AQD___8CAAMyBQQGBAgCECM",
+   "Joueurs": 1
   },
   {
    "Nom": "Cyan X",
@@ -269,7 +491,8 @@
   },
   {
    "Nom": "Magenta Cross",
-   "Code": "CX-AQD_AP8BTQUSBgg"
+   "Code": "CX-AQD_AP8BTQUSBgg",
+   "Joueurs": 1
   },
   {
    "Nom": "Blue Dot",
@@ -289,7 +512,8 @@
   },
   {
    "Nom": "Green Cross",
-   "Code": "CX-AQgAMGQ"
+   "Code": "CX-AQgAMGQ",
+   "Joueurs": 2
   },
   {
    "Nom": "Red Cross",
@@ -305,21 +529,25 @@
   },
   {
    "Nom": "White Cross",
-   "Code": "CX-AQD___8CAAUKBgoIABUSHgYgBiEEIwYweA"
+   "Code": "CX-AQD___8CAAUKBgoIABUSHgYgBiEEIwYweA",
+   "Joueurs": 2
   },
   {
    "Nom": "Pixel Art",
    "Auteur": "idk",
-   "Code": "CX-AmOYHfOfRU1cSoiH8QFDBYMcA3vDfxiAi6gzAVX9t7YGKWNgDGFgYBB1YIAzQsNWhoaGZk0NhTMw1QAA"
+   "Code": "CX-AmOYHfOfRU1cSoiH8QFDBYMcA3vDfxiAi6gzAVX9t7YGKWNgDGFgYBB1YIAzQsNWhoaGZk0NhTMw1QAA",
+   "Joueurs": 1
   },
   {
    "Nom": "Violet Pixel",
    "Auteur": "rob run special 2",
-   "Code": "CX-AmOYHfOfRU1CSoCHsQEEGYDgh_wPeRANEQEA"
+   "Code": "CX-AmOYHfOfRU1CSoCHsQEEGYDgh_wPeRANEQEA",
+   "Joueurs": 1
   },
   {
    "Nom": "Red Cross",
-   "Code": "CX-AQD_OzsFFAYKCAQLDAYNBg8QEDwRFQQeIiAiIRAjIjCgAQ"
+   "Code": "CX-AQD_OzsFFAYKCAQLDAYNBg8QEDwRFQQeIiAiIRAjIjCgAQ",
+   "Joueurs": 1
   },
   {
    "Nom": "Neon Red Cross",
@@ -333,15 +561,18 @@
   },
   {
    "Nom": "Green Cross",
-   "Code": "CX-ATC0AQ"
+   "Code": "CX-ATC0AQ",
+   "Joueurs": 2
   },
   {
    "Nom": "Green Cross",
-   "Code": "CX-ATBk"
+   "Code": "CX-ATBk",
+   "Joueurs": 2
   },
   {
    "Nom": "White Dot",
-   "Code": "CX-AQD___8EERIMGTDcAQ"
+   "Code": "CX-AQD___8EERIMGTDcAQ",
+   "Joueurs": 1
   },
   {
    "Nom": "White Dot",
@@ -349,7 +580,8 @@
   },
   {
    "Nom": "Red Dot",
-   "Code": "CX-AQD_OzsECAoREgwZMNwB"
+   "Code": "CX-AQD_OzsECAoREgwZMNwB",
+   "Joueurs": 1
   },
   {
    "Nom": "Neon Red Cross",
@@ -358,15 +590,18 @@
   },
   {
    "Nom": "Neon Red Cross",
-   "Code": "CX-AQD_OzsFBgYGCAQaAjDAAjJk"
+   "Code": "CX-AQD_OzsFBgYGCAQaAjDAAjJk",
+   "Joueurs": 1
   },
   {
    "Nom": "White Scope",
-   "Code": "CX-AQD___8FAgYICAARFBU4GBkeBCAEIQQjBDDcAQ"
+   "Code": "CX-AQD___8FAgYICAARFBU4GBkeBCAEIQQjBDDcAQ",
+   "Joueurs": 6
   },
   {
    "Nom": "Cyan Cross",
-   "Code": "CX-AQAA__8FCgYGCAIwhAI"
+   "Code": "CX-AQAA__8FCgYGCAIwhAI",
+   "Joueurs": 1
   },
   {
    "Nom": "Blue Cross",
@@ -374,7 +609,8 @@
   },
   {
    "Nom": "Pixel Art",
-   "Code": "CX-Ai2NMQ6CQBBFZ4grxtKwSkKviRU9zR5hisWa2kOsGeg4gzGUGw-hIVt4EE9htQ5iJnnV-28gxrjYZ7t848C94cU5c2T-cHcdQxIuhUufTfpo3M0FF7pyZP4JOYssk0MigVhVU0FbAG2tAiBtEI1Bg3U98cxC1Q6EtIQVKX1KerG3_T0Doc9k13ptSR09KaPWQGj-Nxem2lyev5QDfgE"
+   "Code": "CX-Ai2NMQ6CQBBFZ4grxtKwSkKviRU9zR5hisWa2kOsGeg4gzGUGw-hIVt4EE9htQ5iJnnV-28gxrjYZ7t848C94cU5c2T-cHcdQxIuhUufTfpo3M0FF7pyZP4JOYssk0MigVhVU0FbAG2tAiBtEI1Bg3U98cxC1Q6EtIQVKX1KerG3_T0Doc9k13ptSR09KaPWQGj-Nxem2lyev5QDfgE",
+   "Joueurs": 1
   },
   {
    "Nom": "Pixel Art",
@@ -382,7 +618,8 @@
   },
   {
    "Nom": "Cyan Cross",
-   "Code": "CX-AQAA__8CAAgIMGQ"
+   "Code": "CX-AQAA__8CAAgIMGQ",
+   "Joueurs": 1
   },
   {
    "Nom": "White Cross",
@@ -432,19 +669,23 @@
   },
   {
    "Nom": "Pixel Art",
-   "Code": "CX-AmP4__8_EwOLmpiYiAjDBwZ-BgTB-IPB_sB_OGD-wyDfgKZEnQkowcDAANbNEApkMWTiIBgzHRgYWDMDGEJBIGvVqlUrwQSYC5aAKMFpAMh4AA"
+   "Code": "CX-AmP4__8_EwOLmpiYiAjDBwZ-BgTB-IPB_sB_OGD-wyDfgKZEnQkowcDAANbNEApkMWTiIBgzHRgYWDMDGEJBIGvVqlUrwQSYC5aAKMFpAMh4AA",
+   "Joueurs": 1
   },
   {
    "Nom": "Neon Red Cross",
-   "Code": "CX-AQD_OzsCBAUYBhYIABUEHgQgBCEEIwQwZDKYATMONKoBNaoBNwAAAA"
+   "Code": "CX-AQD_OzsCBAUYBhYIABUEHgQgBCEEIwQwZDKYATMONKoBNaoBNwAAAA",
+   "Joueurs": 1
   },
   {
    "Nom": "Pixel Art",
-   "Code": "CX-AmP4__8_EwOLmpiYiAjDBwZ-BgTB_IfB_sB_OABz0ZSoMwElGBgYwLoZQoEshkwcBFfmAggRGhW6NDRr1apVK8EEmIuQxW0AyHgA"
+   "Code": "CX-AmP4__8_EwOLmpiYiAjDBwZ-BgTB_IfB_sB_OABz0ZSoMwElGBgYwLoZQoEshkwcBFfmAggRGhW6NDRr1apVK8EEmIuQxW0AyHgA",
+   "Joueurs": 1
   },
   {
    "Nom": "Pixel Art",
-   "Code": "CX-AmNgYGBgUZOW5uLiYWY4YPD__4cDBkCWOhNQ_L-1NUiCIYCBlYFhAZCYFpmZOg3I5WIAixksYAQA"
+   "Code": "CX-AmNgYGBgUZOW5uLiYWY4YPD__4cDBkCWOhNQ_L-1NUiCIYCBlYFhAZCYFpmZOg3I5WIAixksYAQA",
+   "Joueurs": 1
   },
   {
    "Nom": "Red Pixel",
@@ -452,19 +693,23 @@
   },
   {
    "Nom": "Magenta Cross",
-   "Code": "CX-AQD_AP8FDgYKMLQB"
+   "Code": "CX-AQD_AP8FDgYKMLQB",
+   "Joueurs": 1
   },
   {
    "Nom": "Green Cross",
-   "Code": "CX-AQUIBggw1AI"
+   "Code": "CX-AQUIBggw1AI",
+   "Joueurs": 1
   },
   {
    "Nom": "Green Cross",
-   "Code": "CX-AQUKBggWBDCEAg"
+   "Code": "CX-AQUKBggWBDCEAg",
+   "Joueurs": 1
   },
   {
    "Nom": "Neon Red Cross",
-   "Code": "CX-AQD_OzsRMLQBMmQ"
+   "Code": "CX-AQD_OzsRMLQBMmQ",
+   "Joueurs": 1
   },
   {
    "Nom": "White T",
@@ -480,19 +725,23 @@
   },
   {
    "Nom": "Red Pixel",
-   "Code": "CX-AmP4b23NxMCiJiXFw8PGkABC_PwfPiRA2AYLGAE"
+   "Code": "CX-AmP4b23NxMCiJiXFw8PGkABC_PwfPiRA2AYLGAE",
+   "Joueurs": 1
   },
   {
    "Nom": "White Diamond",
-   "Code": "CX-AQD___8FEgYQERkcHTCMATMGNPABNZADNrIBN_8A_w"
+   "Code": "CX-AQD___8FEgYQERkcHTCMATMGNPABNZADNrIBN_8A_w",
+   "Joueurs": 1
   },
   {
    "Nom": "Red Cross",
-   "Code": "CX-AQD_OzsFFhESDBkwtAE"
+   "Code": "CX-AQD_OzsFFhESDBkwtAE",
+   "Joueurs": 1
   },
   {
    "Nom": "White Cross",
-   "Code": "CX-AQD___8IAg"
+   "Code": "CX-AQD___8IAg",
+   "Joueurs": 1
   },
   {
    "Nom": "Red Cross",
@@ -504,7 +753,8 @@
   },
   {
    "Nom": "Pixel Art",
-   "Code": "CX-AmPQZ6hmURMVFRNj-MPA_IGB_wCDPQMS8______k__-o___w__92IOcDugIIU50JaA5QGmwQQ2gAAwMDayiQYIgCM5fiYoZCQAhjaGjUKgepVaGrljCuWhoa6iAKlSFoApJtAA"
+   "Code": "CX-AmPQZ6hmURMVFRNj-MPA_IGB_wCDPQMS8______k__-o___w__92IOcDugIIU50JaA5QGmwQQ2gAAwMDayiQYIgCM5fiYoZCQAhjaGjUKgepVaGrljCuWhoa6iAKlSFoApJtAA",
+   "Joueurs": 1
   },
   {
    "Nom": "Orange Cross",
@@ -516,7 +766,8 @@
   },
   {
    "Nom": "Pixel Art",
-   "Code": "CX-AmNwYGhgURMRkZBg-M-AFf2HgMNICAxwqVdnAhoJlAebyRAaysCASoZNxU2GhoZNDYWDAFYgf9UEtlVTISREBAZAKvGbhmm7wR1GAA"
+   "Code": "CX-AmNwYGhgURMRkZBg-M-AFf2HgMNICAxwqVdnAhoJlAebyRAaysCASoZNxU2GhoZNDYWDAFYgf9UEtlVTISREBAZAKvGbhmm7wR1GAA",
+   "Joueurs": 1
   },
   {
    "Nom": "Neon Cyan Cross",
@@ -532,11 +783,13 @@
   },
   {
    "Nom": "Red Cross",
-   "Code": "CX-AQD_OzsCAA"
+   "Code": "CX-AQD_OzsCAA",
+   "Joueurs": 1
   },
   {
    "Nom": "Green Cross",
-   "Code": "CX-AQIACAAw8AE"
+   "Code": "CX-AQIACAAw8AE",
+   "Joueurs": 1
   },
   {
    "Nom": "Green Cross",
@@ -548,15 +801,18 @@
   },
   {
    "Nom": "Cyan Pixel",
-   "Code": "CX-AQAA__8CAAQmHh4DA3-AMGQ"
+   "Code": "CX-AQAA__8CAAQmHh4DA3-AMGQ",
+   "Joueurs": 1
   },
   {
    "Nom": "Cyan Cross",
-   "Code": "CX-AQAA__8CAAgAMGQ"
+   "Code": "CX-AQAA__8CAAgAMGQ",
+   "Joueurs": 1
   },
   {
    "Nom": "Cyan Cross",
-   "Code": "CX-AQAAv_8CAAgAMGQ"
+   "Code": "CX-AQAAv_8CAAgAMGQ",
+   "Joueurs": 1
   },
   {
    "Nom": "Cyan Cross",
@@ -568,28 +824,34 @@
   },
   {
    "Nom": "Red Scope",
-   "Code": "CX-AQD_OzsCAAgAFBUYMIwB"
+   "Code": "CX-AQD_OzsCAAgAFBUYMIwB",
+   "Joueurs": 4
   },
   {
    "Nom": "Pink Pixel",
-   "Code": "CX-AmP4n7mFiYFFTVKSj4-ZgYfBgOEAkOL___8_gscAAA"
+   "Code": "CX-AmP4n7mFiYFFTVKSj4-ZgYfBgOEAkOL___8_gscAAA",
+   "Joueurs": 2
   },
   {
    "Nom": "Cyan Cross",
    "Auteur": "Thorben ist ein bastard",
-   "Code": "CX-AQAA__8FBgYGCAIaAjDAAg"
+   "Code": "CX-AQAA__8FBgYGCAIaAjDAAg",
+   "Joueurs": 1
   },
   {
    "Nom": "White Pixel",
-   "Code": "CX-AQD___8CBAQmGRoODAMADAAwAeAHg____8HgB4AMADAAwDB4"
+   "Code": "CX-AQD___8CBAQmGRoODAMADAAwAeAHg____8HgB4AMADAAwDB4",
+   "Joueurs": 1
   },
   {
    "Nom": "White Pixel",
-   "Code": "CX-AmP4__8_EwuLmpiYiAhDAgMbA5DgZ2D4ACPk__cDVfz_-P8HQgxIgNWxMRhUAAA"
+   "Code": "CX-AmP4__8_EwuLmpiYiAhDAgMbA5DgZ2D4ACPk__cDVfz_-P8HQgxIgNWxMRhUAAA",
+   "Joueurs": 1
   },
   {
    "Nom": "Neon Cyan Cross",
-   "Code": "CX-AQAA__8CBAUGBgYIAjDAAjJs"
+   "Code": "CX-AQAA__8CBAUGBgYIAjDAAjJs",
+   "Joueurs": 1
   },
   {
    "Nom": "Neon Cyan Cross",
@@ -597,7 +859,8 @@
   },
   {
    "Nom": "Violet Dot",
-   "Code": "CX-AQCbXP8EBRYREgwZMIwB"
+   "Code": "CX-AQCbXP8EBRYREgwZMIwB",
+   "Joueurs": 2
   },
   {
    "Nom": "White Cross",
@@ -609,7 +872,8 @@
   },
   {
    "Nom": "Red Cross",
-   "Code": "CX-AQD_OzsFHAgCMHg"
+   "Code": "CX-AQD_OzsFHAgCMHg",
+   "Joueurs": 1
   },
   {
    "Nom": "Neon Green Cross",
@@ -617,7 +881,8 @@
   },
   {
    "Nom": "Red Cross",
-   "Code": "CX-AQD_OzsFFAgCMHg"
+   "Code": "CX-AQD_OzsFFAgCMHg",
+   "Joueurs": 1
   },
   {
    "Nom": "Green X",
@@ -625,7 +890,8 @@
   },
   {
    "Nom": "Cyan Cross",
-   "Code": "CX-AQAA__8w8AE"
+   "Code": "CX-AQAA__8w8AE",
+   "Joueurs": 2
   },
   {
    "Nom": "Green Cross",
@@ -645,7 +911,8 @@
   },
   {
    "Nom": "White Dot",
-   "Code": "CX-AQD___8EERIMGQ"
+   "Code": "CX-AQD___8EERIMGQ",
+   "Joueurs": 3
   },
   {
    "Nom": "Cyan Cross",
@@ -661,19 +928,23 @@
   },
   {
    "Nom": "Red Pixel",
-   "Code": "CX-AmP4b23NaM2iJiYmIsKQwMDGgEHwv6__9_0DFgkgYXCHEQA"
+   "Code": "CX-AmP4b23NaM2iJiYmIsKQwMDGgEHwv6__9_0DFgkgYXCHEQA",
+   "Joueurs": 1
   },
   {
    "Nom": "Neon Green Chevron",
-   "Code": "CX-AQQFAAYKCAAiMGQyyAE0kAM2yAE3_zs7"
+   "Code": "CX-AQQFAAYKCAAiMGQyyAE0kAM2yAE3_zs7",
+   "Joueurs": 3
   },
   {
    "Nom": "Violet Cross",
-   "Code": "CX-AQCbXP8CAAUQBhIVBB4EIAQhBCMEMHg"
+   "Code": "CX-AQCbXP8CAAUQBhIVBB4EIAQhBCMEMHg",
+   "Joueurs": 1
   },
   {
    "Nom": "Green Ring",
-   "Code": "CX-AQQHCAgSERIMFBUWFgQaBA"
+   "Code": "CX-AQQHCAgSERIMFBUWFgQaBA",
+   "Joueurs": 2
   },
   {
    "Nom": "Magenta Cross",
@@ -693,7 +964,8 @@
   },
   {
    "Nom": "Green Cross",
-   "Code": "CX-AQUEBgQIAA"
+   "Code": "CX-AQUEBgQIAA",
+   "Joueurs": 3
   },
   {
    "Nom": "Green Pixel",
@@ -713,15 +985,18 @@
   },
   {
    "Nom": "Red Cross",
-   "Code": "CX-AQD_OzsFBgYECAAQIxEw1AI"
+   "Code": "CX-AQD_OzsFBgYECAAQIxEw1AI",
+   "Joueurs": 1
   },
   {
    "Nom": "White Cross",
-   "Code": "CX-AQD___8ICDC0AQ"
+   "Code": "CX-AQD___8ICDC0AQ",
+   "Joueurs": 1
   },
   {
    "Nom": "Neon Red Cross",
-   "Code": "CX-AQD_OzsFChEZMGQydjMC"
+   "Code": "CX-AQD_OzsFChEZMGQydjMC",
+   "Joueurs": 1
   },
   {
    "Nom": "Neon Red Cross",
@@ -737,28 +1012,34 @@
   },
   {
    "Nom": "Neon Pink X",
-   "Code": "CX-AQD_abQFEAYACAoLFRIYHgQgBCEEIwQwtAEyejMUNJADNbYC"
+   "Code": "CX-AQD_abQFEAYACAoLFRIYHgQgBCEEIwQwtAEyejMUNJADNbYC",
+   "Joueurs": 6
   },
   {
    "Nom": "Neon Silver X",
-   "Code": "CX-AQDCltECAAUQBgAICgsVEhgeBCAEIQQjBDC0ATJ6MxQ0kAM1tgI"
+   "Code": "CX-AQDCltECAAUQBgAICgsVEhgeBCAEIQQjBDC0ATJ6MxQ0kAM1tgI",
+   "Joueurs": 4
   },
   {
    "Nom": "Red Cross",
-   "Code": "CX-AQD_OzsGChUEHgQgBCEEIwQ"
+   "Code": "CX-AQD_OzsGChUEHgQgBCEEIwQ",
+   "Joueurs": 1
   },
   {
    "Nom": "White Cross",
-   "Code": "CX-AQD___8"
+   "Code": "CX-AQD___8",
+   "Joueurs": 4
   },
   {
    "Nom": "Pixel Art",
    "Auteur": "rob run specials",
-   "Code": "CX-AmOYHfOfRU1cSoiH4QCDAQMPAwMD4wP76v_3_rA3ANkgEWYGdSagqv_W1mBlDAFAcVYgBjNAgGkFA2uoVmtoaNCK0AAGrQaoMFwNkAEA"
+   "Code": "CX-AmOYHfOfRU1cSoiH4QCDAQMPAwMD4wP76v_3_rA3ANkgEWYGdSagqv_W1mBlDAFAcVYgBjNAgGkFA2uoVmtoaNCK0AAGrQaoMFwNkAEA",
+   "Joueurs": 1
   },
   {
    "Nom": "White Cross",
-   "Code": "CX-AQD___8FCAYGCAAQIw"
+   "Code": "CX-AQD___8FCAYGCAAQIw",
+   "Joueurs": 6
   },
   {
    "Nom": "Cyan Cross",
@@ -770,7 +1051,8 @@
   },
   {
    "Nom": "Neon Blue Dot",
-   "Code": "CX-AQAea_8EERIMGTCgATJk"
+   "Code": "CX-AQAea_8EERIMGTCgATJk",
+   "Joueurs": 6
   },
   {
    "Nom": "Red Cross",
@@ -787,7 +1069,8 @@
   },
   {
    "Nom": "Red Dot",
-   "Code": "CX-AQD_OzsEEQ"
+   "Code": "CX-AQD_OzsEEQ",
+   "Joueurs": 1
   },
   {
    "Nom": "Red Dot",
@@ -811,7 +1094,8 @@
   },
   {
    "Nom": "Red Cross",
-   "Code": "CX-AQD_OzsIDBE"
+   "Code": "CX-AQD_OzsIDBE",
+   "Joueurs": 1
   },
   {
    "Nom": "Blue Cross",
@@ -831,7 +1115,8 @@
   },
   {
    "Nom": "Cyan Cross",
-   "Code": "CX-AQAAv_8BKgUQBhAIEhEweA"
+   "Code": "CX-AQAAv_8BKgUQBhAIEhEweA",
+   "Joueurs": 1
   },
   {
    "Nom": "Green Cross",
@@ -851,7 +1136,8 @@
   },
   {
    "Nom": "White Cross",
-   "Code": "CX-AQD___8CADDcAQ"
+   "Code": "CX-AQD___8CADDcAQ",
+   "Joueurs": 1
   },
   {
    "Nom": "Pixel Art",
@@ -860,7 +1146,8 @@
   {
    "Nom": "Pixel Art",
    "Auteur": "Crosshair Black & White",
-   "Code": "CX-AmP4__8_EwOLmpQMDwc_w4f_YABkqDMBaQYGBpA4QygDQyZDaGZo1qqVQARkALlAQQA"
+   "Code": "CX-AmP4__8_EwOLmpQMDwc_w4f_YABkqDMBaQYGBpA4QygDQyZDaGZo1qqVQARkALlAQQA",
+   "Joueurs": 1
   },
   {
    "Nom": "Neon Cyan Cross",
@@ -868,19 +1155,23 @@
   },
   {
    "Nom": "Red Pixel",
-   "Code": "CX-AmP4b23NoiYhKcbHYMDAcICBmYGBhwEM-D_Y_z_wH8KGiIIVGGxhBAA"
+   "Code": "CX-AmP4b23NoiYhKcbHYMDAcICBmYGBhwEM-D_Y_z_wH8KGiIIVGGxhBAA",
+   "Joueurs": 1
   },
   {
    "Nom": "Red Pixel",
-   "Code": "CX-AmP4b23NoqYkKcbHYMDAcICBmYGBhwEM-D_Y_z_wH8KGiIIVGGxhBAA"
+   "Code": "CX-AmP4b23NoqYkKcbHYMDAcICBmYGBhwEM-D_Y_z_wH8KGiIIVGGxhBAA",
+   "Joueurs": 1
   },
   {
    "Nom": "Red Pixel",
-   "Code": "CX-AmP4b23NoqYhKcbHYMDAcICBmYGBhwEM-D_Y_z_wH8KGiIIVGGxhBAA"
+   "Code": "CX-AmP4b23NoqYhKcbHYMDAcICBmYGBhwEM-D_Y_z_wH8KGiIIVGGxhBAA",
+   "Joueurs": 1
   },
   {
    "Nom": "Red Pixel",
-   "Code": "CX-AmP4b23NoqYpKcbHYMDAcICBmYGBhwEM-D_Y_z_wH8KGiIIVGGxhBAA"
+   "Code": "CX-AmP4b23NoqYpKcbHYMDAcICBmYGBhwEM-D_Y_z_wH8KGiIIVGGxhBAA",
+   "Joueurs": 1
   },
   {
    "Nom": "White Cross",
@@ -892,7 +1183,8 @@
   },
   {
    "Nom": "Neon White Dot",
-   "Code": "CX-AQD___8CAAQFAAYACAARFQQZHgQgBCEEIwQwZDIKMwI"
+   "Code": "CX-AQD___8CAAQFAAYACAARFQQZHgQgBCEEIwQwZDIKMwI",
+   "Joueurs": 8
   },
   {
    "Nom": "Cyan Pixel",
@@ -904,7 +1196,8 @@
   },
   {
    "Nom": "Orange Corners",
-   "Code": "CX-AQD_f1AEBQAGAAgAERVQHg4fIA4hBiMOMIwB"
+   "Code": "CX-AQD_f1AEBQAGAAgAERVQHg4fIA4hBiMOMIwB",
+   "Joueurs": 2
   },
   {
    "Nom": "Blue Pixel",
@@ -912,7 +1205,8 @@
   },
   {
    "Nom": "Magenta Cross",
-   "Code": "CX-AQD_AP8FCgYKCAQRHgQgBCEEIwQqRDBk"
+   "Code": "CX-AQD_AP8FCgYKCAQRHgQgBCEEIwQqRDBk",
+   "Joueurs": 1
   },
   {
    "Nom": "Blue Pixel",
@@ -928,11 +1222,13 @@
   },
   {
    "Nom": "Red Pixel",
-   "Code": "CX-AmP4b23NoiYkIKPAwMrAwFDAwMCOQSWg89ggVF2l_n8Q-FHAkPgfJohEPWBg4AdSH7BRCgwGKQA"
+   "Code": "CX-AmP4b23NoiYkIKPAwMrAwFDAwMCOQSWg89ggVF2l_n8Q-FHAkPgfJohEPWBg4AdSH7BRCgwGKQA",
+   "Joueurs": 1
   },
   {
    "Nom": "Yellow T",
-   "Code": "CX-AQD__wAKMLQB"
+   "Code": "CX-AQD__wAKMLQB",
+   "Joueurs": 1
   },
   {
    "Nom": "Magenta Dot",
@@ -949,15 +1245,18 @@
   {
    "Nom": "White Cross",
    "Auteur": "arc raiders",
-   "Code": "CX-AQD___8BWggAFQQeBCAEIQQjBDCMAQ"
+   "Code": "CX-AQD___8BWggAFQQeBCAEIQQjBDCMAQ",
+   "Joueurs": 1
   },
   {
    "Nom": "Red Cross",
-   "Code": "CX-AQD_Ozs"
+   "Code": "CX-AQD_Ozs",
+   "Joueurs": 5
   },
   {
    "Nom": "Red Cross",
-   "Code": "CX-AQD_OzsFChEeCiAKIQQjCg"
+   "Code": "CX-AQD_OzsFChEeCiAKIQQjCg",
+   "Joueurs": 1
   },
   {
    "Nom": "Green Cross",
@@ -965,27 +1264,33 @@
   },
   {
    "Nom": "White Cross",
-   "Code": "CX-AQD___8IAA"
+   "Code": "CX-AQD___8IAA",
+   "Joueurs": 1
   },
   {
    "Nom": "Green Cross",
-   "Code": "CX-AQUQBg4IADCgAQ"
+   "Code": "CX-AQUQBg4IADCgAQ",
+   "Joueurs": 1
   },
   {
    "Nom": "Cyan Cross",
-   "Code": "CX-AQAA__8FEAYOCAAwoAE"
+   "Code": "CX-AQAA__8FEAYOCAAwoAE",
+   "Joueurs": 1
   },
   {
    "Nom": "Violet Cross",
-   "Code": "CX-AQCbXP8FBgYGCAAwhAI"
+   "Code": "CX-AQCbXP8FBgYGCAAwhAI",
+   "Joueurs": 1
   },
   {
    "Nom": "Purple Dot",
-   "Code": "CX-AQCGAP8EBSQGHAcUCAoREhQZMIQC"
+   "Code": "CX-AQCGAP8EBSQGHAcUCAoREhQZMIQC",
+   "Joueurs": 2
   },
   {
    "Nom": "Pixel Art",
-   "Code": "CX-AmNgYGBgYmBRk5bh4uBhZjh8_vNhhgMG6kxA4f___4NEGQIYWBkYFrAmTA3jDOBiAHMB"
+   "Code": "CX-AmNgYGBgYmBRk5bh4uBhZjh8_vNhhgMG6kxA4f___4NEGQIYWBkYFrAmTA3jDOBiAHMB",
+   "Joueurs": 2
   },
   {
    "Nom": "White Cross",
@@ -993,7 +1298,8 @@
   },
   {
    "Nom": "Magenta Cross",
-   "Code": "CX-AQD_AP8IAA"
+   "Code": "CX-AQD_AP8IAA",
+   "Joueurs": 2
   },
   {
    "Nom": "Green Dot",
@@ -1001,15 +1307,18 @@
   },
   {
    "Nom": "Red Pixel",
-   "Code": "CX-AmP4b23NoiYuJcTDcIDBgIGHAQTsGP831IBZIBFmBgA"
+   "Code": "CX-AmP4b23NoiYuJcTDcIDBgIGHAQTsGP831IBZIBFmBgA",
+   "Joueurs": 1
   },
   {
    "Nom": "Red Pixel",
-   "Code": "CX-AQD_OzsEJhkcDggDAAwAADgH4BwAADAAwA"
+   "Code": "CX-AQD_OzsEJhkcDggDAAwAADgH4BwAADAAwA",
+   "Joueurs": 1
   },
   {
    "Nom": "Red Cross",
-   "Code": "CX-AQD_OzsFEgYIHgQgBCEEIwQ"
+   "Code": "CX-AQD_OzsFEgYIHgQgBCEEIwQ",
+   "Joueurs": 2
   },
   {
    "Nom": "Neon Green Cross",
@@ -1017,7 +1326,8 @@
   },
   {
    "Nom": "Neon Cyan Cross",
-   "Code": "CX-AQAA__8BTgIEBQgGCAgIIAwhBjC0ATJkNPABNfABNx5r_w"
+   "Code": "CX-AQAA__8BTgIEBQgGCAgIIAwhBjC0ATJkNPABNfABNx5r_w",
+   "Joueurs": 1
   },
   {
    "Nom": "Green Cross",
@@ -1041,11 +1351,13 @@
   },
   {
    "Nom": "White Cross",
-   "Code": "CX-AQD___8wZA"
+   "Code": "CX-AQD___8wZA",
+   "Joueurs": 2
   },
   {
    "Nom": "White Cross",
-   "Code": "CX-AQD___8BYQIACAARFgoeDiAOIQYjDiUKMJAD"
+   "Code": "CX-AQD___8BYQIACAARFgoeDiAOIQYjDiUKMJAD",
+   "Joueurs": 1
   },
   {
    "Nom": "Green Cross",
@@ -1053,7 +1365,8 @@
   },
   {
    "Nom": "Cyan Pixel",
-   "Code": "CX-AQAAv_8CAAQmHBwICBgYGP__GBgY"
+   "Code": "CX-AQAAv_8CAAQmHBwICBgYGP__GBgY",
+   "Joueurs": 1
   },
   {
    "Nom": "Cyan Pixel",
@@ -1065,11 +1378,13 @@
   },
   {
    "Nom": "Blue Cross",
-   "Code": "CX-AQAea_8FCgYKBwgICBUOMKAB"
+   "Code": "CX-AQAea_8FCgYKBwgICBUOMKAB",
+   "Joueurs": 1
   },
   {
    "Nom": "Cyan Dot",
-   "Code": "CX-AQAA__8EERIMGQ"
+   "Code": "CX-AQAA__8EERIMGQ",
+   "Joueurs": 2
   },
   {
    "Nom": "Cyan Dot",
@@ -1077,11 +1392,13 @@
   },
   {
    "Nom": "Blue Cross",
-   "Code": "CX-AQAea_8CBAUKBwgIABUEIAwhBjCgAQ"
+   "Code": "CX-AQAea_8CBAUKBwgIABUEIAwhBjCgAQ",
+   "Joueurs": 1
   },
   {
    "Nom": "Blue Cross",
-   "Code": "CX-AQAea_8CBAUKBgoHCAgEFQQgDCEGMKAB"
+   "Code": "CX-AQAea_8CBAUKBgoHCAgEFQQgDCEGMKAB",
+   "Joueurs": 1
   },
   {
    "Nom": "Neon Cyan Cross",
@@ -1094,11 +1411,13 @@
   {
    "Nom": "Green Pixel",
    "Auteur": "madolf",
-   "Code": "CX-AmNRk5LgEagzf8xmkAxC9v___0k4xgNCx9_UAQA"
+   "Code": "CX-AmNRk5LgEagzf8xmkAxC9v___0k4xgNCx9_UAQA",
+   "Joueurs": 2
   },
   {
    "Nom": "Blue Pixel",
-   "Code": "CX-AQAea_8EJh4fBAL_"
+   "Code": "CX-AQAea_8EJh4fBAL_",
+   "Joueurs": 1
   },
   {
    "Nom": "Red T",
@@ -1106,19 +1425,23 @@
   },
   {
    "Nom": "Red Cross",
-   "Code": "CX-AQD_OzsR"
+   "Code": "CX-AQD_OzsR",
+   "Joueurs": 2
   },
   {
    "Nom": "Green Dot",
-   "Code": "CX-AQQREgwZ"
+   "Code": "CX-AQQREgwZ",
+   "Joueurs": 2
   },
   {
    "Nom": "Red Pixel",
-   "Code": "CX-AhXKQQqCQACF4W9GmYQKcudKXERr9wYZdDCPMAfpEHMkb2AT_-rxPseytI--H0enjaO4KP-SsE1C2KSW7k6u_ycGmbhyxtNsV5rCtc6K5K6NE7csvitMDB3rIFVba3jtjMzf-AM"
+   "Code": "CX-AhXKQQqCQACF4W9GmYQKcudKXERr9wYZdDCPMAfpEHMkb2AT_-rxPseytI--H0enjaO4KP-SsE1C2KSW7k6u_ycGmbhyxtNsV5rCtc6K5K6NE7csvitMDB3rIFVba3jtjMzf-AM",
+   "Joueurs": 1
   },
   {
    "Nom": "Cyan Cross",
-   "Code": "CX-AQAA__8CAAUGBgYIAh4IIAghBCMIMMAC"
+   "Code": "CX-AQAA__8CAAUGBgYIAh4IIAghBCMIMMAC",
+   "Joueurs": 1
   },
   {
    "Nom": "White Target",
@@ -1126,7 +1449,8 @@
   },
   {
    "Nom": "Green Cross",
-   "Code": "CX-ARE"
+   "Code": "CX-ARE",
+   "Joueurs": 2
   },
   {
    "Nom": "Green Chevron",
@@ -1134,7 +1458,8 @@
   },
   {
    "Nom": "Blue Pixel",
-   "Code": "CX-AmOQy_7PoiYqISbAYMAABBIJ_Af-KDAINDA4MTBaMLA_YJABMzkYWOyZP7BJgNTwMAAA"
+   "Code": "CX-AmOQy_7PoiYqISbAYMAABBIJ_Af-KDAINDA4MTBaMLA_YJABMzkYWOyZP7BJgNTwMAAA",
+   "Joueurs": 1
   },
   {
    "Nom": "Magenta Cross",
@@ -1142,7 +1467,8 @@
   },
   {
    "Nom": "Green Cross",
-   "Code": "CX-AQUGBgYIAjDAAg"
+   "Code": "CX-AQUGBgYIAjDAAg",
+   "Joueurs": 2
   },
   {
    "Nom": "Green Cross",
@@ -1154,7 +1480,8 @@
   },
   {
    "Nom": "Yellow Cross",
-   "Code": "CX-AQD__wA"
+   "Code": "CX-AQD__wA",
+   "Joueurs": 6
   },
   {
    "Nom": "Cyan Diamond",
@@ -1162,7 +1489,8 @@
   },
   {
    "Nom": "Orange Pixel",
-   "Code": "CX-AmP438PAGM_EwKLGI6whxczAwHCAkYfBoIEHyDLgABICYIKBkaGBwQDIAokzMCQAuWwODFEMTAwMEgwMDkAu0wGG2wzMYALMhUiAlIAVg7VBDAAZhTAZbBHYSrDlBhUA"
+   "Code": "CX-AmP438PAGM_EwKLGI6whxczAwHCAkYfBoIEHyDLgABICYIKBkaGBwQDIAokzMCQAuWwODFEMTAwMEgwMDkAu0wGG2wzMYALMhUiAlIAVg7VBDAAZhTAZbBHYSrDlBhUA",
+   "Joueurs": 1
   },
   {
    "Nom": "Pixel Art",
@@ -1170,12 +1498,14 @@
   },
   {
    "Nom": "Cyan Cross",
-   "Code": "CX-AQAA__8FBgYGCAQwwAI"
+   "Code": "CX-AQAA__8FBgYGCAQwwAI",
+   "Joueurs": 1
   },
   {
    "Nom": "White Cross",
    "Auteur": "my first",
-   "Code": "CX-AQD___8CAAUeBh4HCAgKHgQgBCEEIwQw3AE"
+   "Code": "CX-AQD___8CAAUeBh4HCAgKHgQgBCEEIwQw3AE",
+   "Joueurs": 1
   },
   {
    "Nom": "Cyan Cross",
@@ -1191,7 +1521,8 @@
   },
   {
    "Nom": "Blue Cross",
-   "Code": "CX-AQAea_8IBBYEGgIlBDCEAg"
+   "Code": "CX-AQAea_8IBBYEGgIlBDCEAg",
+   "Joueurs": 1
   },
   {
    "Nom": "Green Cross",
@@ -1221,7 +1552,8 @@
   },
   {
    "Nom": "Magenta Circle",
-   "Code": "CX-AQD_AP8EBgoUFgQwrAI"
+   "Code": "CX-AQD_AP8EBgoUFgQwrAI",
+   "Joueurs": 7
   },
   {
    "Nom": "Red Chevron",
@@ -1229,11 +1561,13 @@
   },
   {
    "Nom": "White Cross",
-   "Code": "CX-AQD___8R"
+   "Code": "CX-AQD___8R",
+   "Joueurs": 1
   },
   {
    "Nom": "White Circle",
-   "Code": "CX-AQD___8EBgoUFgQwrAI"
+   "Code": "CX-AQD___8EBgoUFgQwrAI",
+   "Joueurs": 3
   },
   {
    "Nom": "Red Chevron",
@@ -1258,19 +1592,23 @@
   },
   {
    "Nom": "Neon Black Cross",
-   "Code": "CX-AQAAAAACBAUGBgYIABAjEgwVDDCwBDI8MwY0qgE1qgE3m1z_"
+   "Code": "CX-AQAAAAACBAUGBgYIABAjEgwVDDCwBDI8MwY0qgE1qgE3m1z_",
+   "Joueurs": 11
   },
   {
    "Nom": "Cyan Cross",
-   "Code": "CX-AQAAv_8"
+   "Code": "CX-AQAAv_8",
+   "Joueurs": 3
   },
   {
    "Nom": "Green Cross",
-   "Code": "CX-AQ"
+   "Code": "CX-AQ",
+   "Joueurs": 23
   },
   {
    "Nom": "Green T",
-   "Code": "CX-AQo"
+   "Code": "CX-AQo",
+   "Joueurs": 2
   },
   {
    "Nom": "Neon Cyan Cross",
@@ -1282,11 +1620,13 @@
   },
   {
    "Nom": "Green Cross",
-   "Code": "CX-AQUGBgYIAh4IIAghBCMIMMAC"
+   "Code": "CX-AQUGBgYIAh4IIAghBCMIMMAC",
+   "Joueurs": 1
   },
   {
    "Nom": "Black Cross",
-   "Code": "CX-AQAAAAA"
+   "Code": "CX-AQAAAAA",
+   "Joueurs": 1
   },
   {
    "Nom": "Black Cross",
@@ -1306,19 +1646,23 @@
   },
   {
    "Nom": "Green Target",
-   "Code": "CX-AQQRFBYE"
+   "Code": "CX-AQQRFBYE",
+   "Joueurs": 6
   },
   {
    "Nom": "Neon Cyan Cross",
-   "Code": "CX-AQAA__8FBgYGCAIyZA"
+   "Code": "CX-AQAA__8FBgYGCAIyZA",
+   "Joueurs": 1
   },
   {
    "Nom": "Neon Cyan Cross",
-   "Code": "CX-AQAA__8FBgYGCAIwwAIyZA"
+   "Code": "CX-AQAA__8FBgYGCAIwwAIyZA",
+   "Joueurs": 4
   },
   {
    "Nom": "Neon Purple Cross",
-   "Code": "CX-AQCAAP8FEgYIMIwBMmQ"
+   "Code": "CX-AQCAAP8FEgYIMIwBMmQ",
+   "Joueurs": 16
   },
   {
    "Nom": "White Cross",
@@ -1326,11 +1670,13 @@
   },
   {
    "Nom": "Magenta Dot",
-   "Code": "CX-AQD_AP8BIgQREgwZMLQB"
+   "Code": "CX-AQD_AP8BIgQREgwZMLQB",
+   "Joueurs": 1
   },
   {
    "Nom": "Green Cross",
-   "Code": "CX-AQUSBgg"
+   "Code": "CX-AQUSBgg",
+   "Joueurs": 1
   },
   {
    "Nom": "Green Cross",
@@ -1346,7 +1692,8 @@
   },
   {
    "Nom": "Magenta Cross",
-   "Code": "CX-AQD_AP8R"
+   "Code": "CX-AQD_AP8R",
+   "Joueurs": 1
   },
   {
    "Nom": "Green Cross",
@@ -1358,154 +1705,187 @@
   },
   {
    "Nom": "Green Cross Hex",
-   "Code": "CX-AREw1AI"
+   "Code": "CX-AREw1AI",
+   "Joueurs": 2
   },
   {
    "Nom": "Cyan Cross Ember",
-   "Code": "CX-AQAA__8CABEw3AE"
+   "Code": "CX-AQAA__8CABEw3AE",
+   "Joueurs": 3
   },
   {
    "Nom": "Neon Cyan Cross Nova",
-   "Code": "CX-AQAA__8FBgYGCAAgDCEGMMACMmQ"
+   "Code": "CX-AQAA__8FBgYGCAAgDCEGMMACMmQ",
+   "Joueurs": 15
   },
   {
    "Nom": "Pixel Zero",
-   "Code": "CX-AmP4__8_EwOLmpiYiAjDBwZ-BjTiPxxgk1VnAkkwMIB1M4QCWQyZhIjQ0MzQ0KxVq1atBBNgLhHawMYDAA"
+   "Code": "CX-AmP4__8_EwOLmpiYiAjDBwZ-BjTiPxxgk1VnAkkwMIB1M4QCWQyZhIjQ0MzQ0KxVq1atBBNgLhHawMYDAA",
+   "Joueurs": 11
   },
   {
    "Nom": "Pixel Spark",
-   "Code": "CX-AmP4__8_EwOLmqQkHx__AXuGP8wf_sPBByAPJKjOBOQwMDCAFDGEBjCwrWRgyJoAokKzpoatWrUya9WqaRBqatjKUKgciGINZQAA"
+   "Code": "CX-AmP4__8_EwOLmqQkHx__AXuGP8wf_sPBByAPJKjOBOQwMDCAFDGEBjCwrWRgyJoAokKzpoatWrUya9WqaRBqatjKUKgciGINZQAA",
+   "Joueurs": 12
   },
   {
    "Nom": "Cyan Diamond Apex",
-   "Code": "CX-AQAA__8FAgYCBxQIBBUOHR4WMNgE"
+   "Code": "CX-AQAA__8FAgYCBxQIBBUOHR4WMNgE",
+   "Joueurs": 2
   },
   {
    "Nom": "Neon Green Cross Halo",
-   "Code": "CX-AQUGCAIyZA"
+   "Code": "CX-AQUGCAIyZA",
+   "Joueurs": 4
   },
   {
    "Nom": "Neon Cyan Cross Frost",
-   "Code": "CX-AQAA__8yZA"
+   "Code": "CX-AQAA__8yZA",
+   "Joueurs": 12
   },
   {
    "Nom": "Black Dot Frost",
-   "Code": "CX-AQAAAAACAAQREgwZMJAD"
+   "Code": "CX-AQAAAAACAAQREgwZMJAD",
+   "Joueurs": 2
   },
   {
    "Nom": "Black Dot Titan",
-   "Code": "CX-AQAAAAACAAQREgwZMIwB"
+   "Code": "CX-AQAAAAACAAQREgwZMIwB",
+   "Joueurs": 6
   },
   {
    "Nom": "Pink Cross Ember",
-   "Code": "CX-AQD_abQFFAYICAgVBB4EIAQhBCMEMIwB"
+   "Code": "CX-AQD_abQFFAYICAgVBB4EIAQhBCMEMIwB",
+   "Joueurs": 8
   },
   {
    "Nom": "Cyan Cross Zero",
-   "Code": "CX-AQAA__8FBgYGCAIwwAI"
+   "Code": "CX-AQAA__8FBgYGCAIwwAI",
+   "Joueurs": 15
   },
   {
    "Nom": "Cyan Cross Rogue",
-   "Code": "CX-AQAAv_8FFAgKFQQwZA"
+   "Code": "CX-AQAAv_8FFAgKFQQwZA",
+   "Joueurs": 5
   },
   {
    "Nom": "Green Pixel Storm",
-   "Code": "CX-AmNRE2cQcmA4wEAyYGYA6jJg4IEzmP8DwQFkEQiDDJMB"
+   "Code": "CX-AmNRE2cQcmA4wEAyYGYA6jJg4IEzmP8DwQFkEQiDDJMB",
+   "Joueurs": 5
   },
   {
    "Nom": "Target",
    "Auteur": "Crosshair Patch",
-   "Code": "CP-q1Zyzi_NSS0tUrJSUnZzM3YydlLSUXIqSsxLzkgtVrJKS8wpTtVRCsisSM0BcpXMTKwMRgEZwNDNzQKZbwZGCACUNETiGoMIZwTfCESYIPgmcEG4dhQDLAzMXZH4hgaGFoYWBhZIfJAaJL4RyEx8fEML_HwC-tHtQ3UPunsx_IPuX_TwQA8v9PDECG_0-BgFxAKlWgA"
+   "Code": "CP-q1Zyzi_NSS0tUrJSUnZzM3YydlLSUXIqSsxLzkgtVrJKS8wpTtVRCsisSM0BcpXMTKwMRgEZwNDNzQKZbwZGCACUNETiGoMIZwTfCESYIPgmcEG4dhQDLAzMXZH4hgaGFoYWBhZIfJAaJL4RyEx8fEML_HwC-tHtQ3UPunsx_IPuX_TwQA8v9PDECG_0-BgFxAKlWgA",
+   "Joueurs": 35
   },
   {
    "Nom": "Triple ring",
    "Auteur": "Crosshair Patch",
-   "Code": "CP-q1Zyzi_NSS0tUrJSUjYwcAMCJR0lp6LEvOSM1GIlq7TEnOJUHaWAzIrUHCBXyczEymAUEAEM3dwskPlmYISQtoBgGDAGEc4IvgmIMELwnYFRA1EEARZAtrMhwjiI-RYIvjPITDjfCMQ0hJgK5hsamLsaWCDznY1R-RaGlPHRzUO1D8096O5F9w-6fzHCAz280MMTPbzR4wMjvkYBLqBUCwA"
+   "Code": "CP-q1Zyzi_NSS0tUrJSUjYwcAMCJR0lp6LEvOSM1GIlq7TEnOJUHaWAzIrUHCBXyczEymAUEAEM3dwskPlmYISQtoBgGDAGEc4IvgmIMELwnYFRA1EEARZAtrMhwjiI-RYIvjPITDjfCMQ0hJgK5hsamLsaWCDznY1R-RaGlPHRzUO1D8096O5F9w-6fzHCAz280MMTPbzR4wMjvkYBLqBUCwA",
+   "Joueurs": 33
   },
   {
    "Nom": "Bullseye",
    "Auteur": "Crosshair Patch",
-   "Code": "CP-q1Zyzi_NSS0tUrJSUnYDAgMDJR0lp6LEvOSM1GIlq7TEnOJUHaWAzIrUHCBXyczEymAU0AOYu6JwDd3cLFCkLQxRFAA55sh8ZwMDY2TtFhCMi28M1YPgGztTxkc1j5D96O7F8A-6f9HDAz28RgGtgFItAA"
+   "Code": "CP-q1Zyzi_NSS0tUrJSUnYDAgMDJR0lp6LEvOSM1GIlq7TEnOJUHaWAzIrUHCBXyczEymAU0AOYu6JwDd3cLFCkLQxRFAA55sh8ZwMDY2TtFhCMi28M1YPgGztTxkc1j5D96O7F8A-6f9HDAz28RgGtgFItAA",
+   "Joueurs": 52
   },
   {
    "Nom": "Ring of 4 dots",
    "Auteur": "Crosshair Patch",
-   "Code": "CP-q1Zyzi_NSS0tUrJSUnZzMzBwc1PSUXIqSsxLzkgtVrJKS8wpTtVRCsisSM0BcpXMTKwMRsEgBGZghJtPMTC0wM-nENDc_aOASkCpFgA"
+   "Code": "CP-q1Zyzi_NSS0tUrJSUnZzMzBwc1PSUXIqSsxLzkgtVrJKS8wpTtVRCsisSM0BcpXMTKwMRsEgBGZghJtPMTC0wM-nENDc_aOASkCpFgA",
+   "Joueurs": 19
   },
   {
    "Nom": "Ring of 6 dots",
    "Auteur": "Crosshair Patch",
-   "Code": "CP-q1Zyzi_NSS0tUrJSUnYDAyUdJaeixLzkjNRiJau0xJziVB2lgMyK1BwgV8nMxMpgFNACGFrg55MGjEGEM24-6WBkuW8U4ARKtQA"
+   "Code": "CP-q1Zyzi_NSS0tUrJSUnYDAyUdJaeixLzkjNRiJau0xJziVB2lgMyK1BwgV8nMxMpgFNACGFrg55MGjEGEM24-6WBkuW8U4ARKtQA",
+   "Joueurs": 18
   },
   {
    "Nom": "Ring of 8 dots",
    "Auteur": "Crosshair Patch",
-   "Code": "CP-q1Zyzi_NSS0tUrJSUnZzs3A2MFDSUXIqSsxLzkgtVrJKS8wpTtVRCsisSM0BcpXMTKwMRgE1gKEFfj6mLLIKdD6tgTPINmPcfFoD0v1PWviOAqKBUi0A"
+   "Code": "CP-q1Zyzi_NSS0tUrJSUnZzs3A2MFDSUXIqSsxLzkgtVrJKS8wpTtVRCsisSM0BcpXMTKwMRgE1gKEFfj6mLLIKdD6tgTPINmPcfFoD0v1PWviOAqKBUi0A",
+   "Joueurs": 10
   },
   {
    "Nom": "Ring of 12 dots",
    "Auteur": "Crosshair Patch",
-   "Code": "CP-q1Zyzi_NSS0tUrJSUnZzM3YydlLSUXIqSsxLzkgtVrJKS8wpTtVRCsisSM0BcpXMTKwMRgE2YGiBl-9sYGCMj0-OZQgr0PnUBmYQw81w8akNqO8_guFPIP5GAQwo1QIA"
+   "Code": "CP-q1Zyzi_NSS0tUrJSUnZzM3YydlLSUXIqSsxLzkgtVrJKS8wpTtVRCsisSM0BcpXMTKwMRgE2YGiBl-9sYGCMj0-OZQgr0PnUBmYQw81w8akNqO8_guFPIP5GAQwo1QIA",
+   "Joueurs": 13
   },
   {
    "Nom": "Four dots",
    "Auteur": "Crosshair Patch",
-   "Code": "CP-q1Zyzi_NSS0tUrJSUjYwcAMCJR0lp6LEvOSM1GIlq7TEnOJUHaWAzIrUHCBXyczEymAUDAZgaIGfT2XgbGBgjI9PdUBn_40CYoFSLQA"
+   "Code": "CP-q1Zyzi_NSS0tUrJSUjYwcAMCJR0lp6LEvOSM1GIlq7TEnOJUHaWAzIrUHCBXyczEymAUDAZgaIGfT2XgbGBgjI9PdUBn_40CYoFSLQA",
+   "Joueurs": 25
   },
   {
    "Nom": "Five dots",
    "Auteur": "Crosshair Patch",
-   "Code": "CP-q1Zyzi_NSS0tUrJSUnYDAgMDJR0lp6LEvOSM1GIlq7TEnOJUHaWAzIrUHCBXyczEymAUDEJgBka4-RQDQwv8fAoBzd0_CqgElGoB"
+   "Code": "CP-q1Zyzi_NSS0tUrJSUnYDAgMDJR0lp6LEvOSM1GIlq7TEnOJUHaWAzIrUHCBXyczEymAUDEJgBka4-RQDQwv8fAoBzd0_CqgElGoB",
+   "Joueurs": 15
   },
   {
    "Nom": "Three dots",
    "Auteur": "Crosshair Patch",
-   "Code": "CP-q1Zyzi_NSS0tUrJSUnZzMzBwc1PSUXIqSsxLzkgtVrJKS8wpTtVRCsisSM0BcpXMTKwMRsFgBIYW-PkDDIwNDJzx8UfBUAFKtQA"
+   "Code": "CP-q1Zyzi_NSS0tUrJSUnZzMzBwc1PSUXIqSsxLzkgtVrJKS8wpTtVRCsisSM0BcpXMTKwMRsFgBIYW-PkDDIwNDJzx8UfBUAFKtQA",
+   "Joueurs": 19
   },
   {
    "Nom": "Triangle",
    "Auteur": "Crosshair Patch",
-   "Code": "CP-q1Zyzi_NSS0tUrJSUnYDAyUdJaeixLzkjNRiJau0xJziVB2lgMyK1BwgV8nMxMpgFNACGFqg8o2dUflGJqh8MzNUvokRKt_ZGJVvYYhqHVAExTqgDhTrgCaiWGdogWKhiaEFioUWYCNx8g2hYkjWoVhoDEp5aD4eBYMSKNUCAA"
+   "Code": "CP-q1Zyzi_NSS0tUrJSUnYDAyUdJaeixLzkjNRiJau0xJziVB2lgMyK1BwgV8nMxMpgFNACGFqg8o2dUflGJqh8MzNUvokRKt_ZGJVvYYhqHVAExTqgDhTrgCaiWGdogWKhiaEFioUWYCNx8g2hYkjWoVhoDEp5aD4eBYMSKNUCAA",
+   "Joueurs": 30
   },
   {
    "Nom": "Triangle down",
    "Auteur": "Crosshair Patch",
-   "Code": "CP-q1Zyzi_NSS0tUrJSUnZzs3A2MFDSUXIqSsxLzkgtVrJKS8wpTtVRCsisSM0BcpXMTKwMRsHgB8ZuQOCMxAcRSHxDEGGBpMECKoaLb2JoYYTMNzO0MEPmAyVNUByAYh3YMGTrgDwU44GqjVH5JkaofDMzVL6RCSrf2BmVb4hq3SigFlCqBQA"
+   "Code": "CP-q1Zyzi_NSS0tUrJSUnZzs3A2MFDSUXIqSsxLzkgtVrJKS8wpTtVRCsisSM0BcpXMTKwMRsHgB8ZuQOCMxAcRSHxDEGGBpMECKoaLb2JoYYTMNzO0MEPmAyVNUByAYh3YMGTrgDwU44GqjVH5JkaofDMzVL6RCSrf2BmVb4hq3SigFlCqBQA",
+   "Joueurs": 19
   },
   {
    "Nom": "Hexagon",
    "Auteur": "Crosshair Patch",
-   "Code": "CP-q1Zyzi_NSS0tUrJSUnZzM3YydlLSUXIqSsxLzkgtVrJKS8wpTtVRCsisSM0BcpXMTKwMRgEtgLEzKt_VHFXawhBFgRkYwYGhBQTDlYMIJA1GIMKEEj7QdLx8ysxHdy-6f9D9ixEe6OGFEZ6jgEpAqRYA"
+   "Code": "CP-q1Zyzi_NSS0tUrJSUnZzM3YydlLSUXIqSsxLzkgtVrJKS8wpTtVRCsisSM0BcpXMTKwMRgEtgLEzKt_VHFXawhBFgRkYwYGhBQTDlYMIJA1GIMKEEj7QdLx8ysxHdy-6f9D9ixEe6OGFEZ6jgEpAqRYA",
+   "Joueurs": 31
   },
   {
    "Nom": "Octagon",
    "Auteur": "Crosshair Patch",
-   "Code": "CP-q1Zyzi_NSS0tUrJSUjYwcAMCJR0lp6LEvOSM1GIlq7TEnOJUHaWAzIrUHCBXyczEymAUUAEYurlZIPON3dyckflmYIQAQEljZO0WEAzXDlWDpB3FAGe4InL5QNvw8ikzH9296P5B9y96eGCEF3p4oof3KCAXKNUCAA"
+   "Code": "CP-q1Zyzi_NSS0tUrJSUjYwcAMCJR0lp6LEvOSM1GIlq7TEnOJUHaWAzIrUHCBXyczEymAUUAEYurlZIPON3dyckflmYIQAQEljZO0WEAzXDlWDpB3FAGe4InL5QNvw8ikzH9296P5B9y96eGCEF3p4oof3KCAXKNUCAA",
+   "Joueurs": 33
   },
   {
    "Nom": "Star",
    "Auteur": "Crosshair Patch",
-   "Code": "CP-q1Zyzi_NSS0tUrJSUnYDAgMDJR0lp6LEvOSM1GIlq7TEnOJUHaWAzIrUHCBXyczEymAUkAMMLfDzjZ1R-UYm-PlmZqh8EyM8fEM3NwsQRrUcyQlgw5F0GIMIJBeBlKK42BmqBu48qBnE8s3ACMm5hhYoHjAxd0XlOxuj8EH-Qea7GhiYI_NB7jUYBTQASrUA"
+   "Code": "CP-q1Zyzi_NSS0tUrJSUnYDAgMDJR0lp6LEvOSM1GIlq7TEnOJUHaWAzIrUHCBXyczEymAUkAMMLfDzjZ1R-UYm-PlmZqh8EyM8fEM3NwsQRrUcyQlgw5F0GIMIJBeBlKK42BmqBu48qBnE8s3ACMm5hhYoHjAxd0XlOxuj8EH-Qea7GhiYI_NB7jUYBTQASrUA",
+   "Joueurs": 15
   },
   {
    "Nom": "Sun",
    "Auteur": "Crosshair Patch",
-   "Code": "CP-q1Zyzi_NSS0tUrJSUnZzMzBwc1PSUXIqSsxLzkgtVrJKS8wpTtVRCsisSM0BcpXMTKwMRgEIGFpQk28G4psh-OYgviuCbwxUbeiMpNsZIgYHFm5uhqjGo1pgZGBggmohsnVgSSPcfDdXE0MLI3M3XHxC-jHtQ3cPunvR_IPuX_TwQA8v9PCkdnyNYKBUCwA"
+   "Code": "CP-q1Zyzi_NSS0tUrJSUnZzMzBwc1PSUXIqSsxLzkgtVrJKS8wpTtVRCsisSM0BcpXMTKwMRgEIGFpQk28G4psh-OYgviuCbwxUbeiMpNsZIgYHFm5uhqjGo1pgZGBggmohsnVgSSPcfDdXE0MLI3M3XHxC-jHtQ3cPunvR_IPuX_TwQA8v9PCkdnyNYKBUCwA",
+   "Joueurs": 19
   },
   {
    "Nom": "3-arm star",
    "Auteur": "Crosshair Patch",
-   "Code": "CP-q1Zyzi_NSS0tUrJSUjYwcAMCJR2lgPzMvBIlq5Ki0lQdJaeixGIlK2MdpaD8ksSSzPw8JStDC4NaAA"
+   "Code": "CP-q1Zyzi_NSS0tUrJSUjYwcAMCJR2lgPzMvBIlq5Ki0lQdJaeixGIlK2MdpaD8ksSSzPw8JStDC4NaAA",
+   "Joueurs": 51
   },
   {
    "Nom": "6-arm star",
    "Auteur": "Crosshair Patch",
-   "Code": "CP-q1Zyzi_NSS0tUrJSUjYwcAMCJR2lgPzMvBIlq5Ki0lQdJaeixGIlK7NaAA"
+   "Code": "CP-q1Zyzi_NSS0tUrJSUjYwcAMCJR2lgPzMvBIlq5Ki0lQdJaeixGIlK7NaAA",
+   "Joueurs": 29
   },
   {
    "Nom": "8-arm star",
    "Auteur": "Crosshair Patch",
-   "Code": "CP-q1Zyzi_NSS0tUrJSUjYwcAMCJR2lgPzMvBIlq5Ki0lQdJaeixGIlK4taAA"
+   "Code": "CP-q1Zyzi_NSS0tUrJSUjYwcAMCJR2lgPzMvBIlq5Ki0lQdJaeixGIlK4taAA",
+   "Joueurs": 31
   },
   {
    "Nom": "Alya Kujou (animated)",
@@ -1513,7 +1893,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/alya-kujou-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 138
   },
   {
    "Nom": "Anime Original (animated)",
@@ -1521,7 +1902,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/anime-original-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 82
   },
   {
    "Nom": "Anya Forger (animated)",
@@ -1529,7 +1911,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/anya-forger-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 94
   },
   {
    "Nom": "Astra Yao (animated)",
@@ -1537,7 +1920,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/astra-yao-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 42
   },
   {
    "Nom": "Fern (animated)",
@@ -1545,7 +1929,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/fern-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 30
   },
   {
    "Nom": "Frieren (animated)",
@@ -1553,7 +1938,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/frieren-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 26
   },
   {
    "Nom": "Gentildonna (animated)",
@@ -1561,7 +1947,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/gentildonna-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Haru Urara (animated)",
@@ -1569,7 +1956,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/haru-urara-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 18
   },
   {
    "Nom": "Hatsune Miku (animated)",
@@ -1577,7 +1965,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/hatsune-miku-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 37
   },
   {
    "Nom": "Hoshimachi Suisei (animated)",
@@ -1585,7 +1974,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/hoshimachi-suisei-v2-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 16
   },
   {
    "Nom": "Hoshino Blue Archive (animated)",
@@ -1593,7 +1983,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/hoshino-blue-archive-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 17
   },
   {
    "Nom": "Itsuki Nakano (animated)",
@@ -1601,7 +1992,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/itsuki-nakano-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 10
   },
   {
    "Nom": "Mai Sakurajima (animated)",
@@ -1609,7 +2001,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/mai-sakurajima-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 6
   },
   {
    "Nom": "Marin Kitagawa (animated)",
@@ -1617,7 +2010,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/marin-kitagawa-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 235
   },
   {
    "Nom": "Miku Nakano (animated)",
@@ -1625,7 +2019,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/miku-nakano-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 22
   },
   {
    "Nom": "Misaki Shokuhou (animated)",
@@ -1633,7 +2028,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/misaki-shokuhou-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 20
   },
   {
    "Nom": "Miyabi (animated)",
@@ -1641,7 +2037,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/miyabi-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 15
   },
   {
    "Nom": "Natsuki (animated)",
@@ -1649,7 +2046,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/natsuki-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 10
   },
   {
    "Nom": "Orihime Inoue (animated)",
@@ -1657,7 +2055,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/orihime-inoue-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 6
   },
   {
    "Nom": "Rin Tohsaka (animated)",
@@ -1665,7 +2064,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/rin-tohsaka-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Rukia Kuchiki (animated)",
@@ -1673,7 +2073,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/rukia-kuchiki-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 10
   },
   {
    "Nom": "Serika Blue Archive (animated)",
@@ -1681,7 +2082,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/serika-blue-archive-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 10
   },
   {
    "Nom": "Tohru (animated)",
@@ -1689,7 +2091,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/tohru-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 9
   },
   {
    "Nom": "Yor Forger (animated)",
@@ -1697,7 +2100,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/yor-forger-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 7
   },
   {
    "Nom": "Yuki Suou (animated)",
@@ -1705,7 +2109,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/yuki-suou-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Yuri (animated)",
@@ -1713,7 +2118,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/yuri-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Alya Kujou",
@@ -1721,7 +2127,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/alya-kujou.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 12
   },
   {
    "Nom": "Anime Original",
@@ -1729,7 +2136,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/anime-original.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 11
   },
   {
    "Nom": "Anya Forger",
@@ -1737,7 +2145,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/anya-forger.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 31
   },
   {
    "Nom": "Astra Yao",
@@ -1745,7 +2154,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/astra-yao.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 10
   },
   {
    "Nom": "Fern",
@@ -1753,7 +2163,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/fern.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 5
   },
   {
    "Nom": "Frieren",
@@ -1761,7 +2172,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/frieren.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Gentildonna",
@@ -1769,7 +2181,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/gentildonna.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Haru Urara",
@@ -1777,7 +2190,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/haru-urara.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Hatsune Miku",
@@ -1785,7 +2199,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/hatsune-miku.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 12
   },
   {
    "Nom": "Hoshimachi Suisei",
@@ -1793,7 +2208,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/hoshimachi-suisei-v2.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Hoshino Blue Archive",
@@ -1801,7 +2217,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/hoshino-blue-archive.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Itsuki Nakano",
@@ -1809,7 +2226,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/itsuki-nakano.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Mai Sakurajima",
@@ -1817,7 +2235,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/mai-sakurajima.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Marin Kitagawa",
@@ -1825,7 +2244,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/marin-kitagawa.png",
    "Taille": 90,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Miku Nakano",
@@ -1833,7 +2253,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/miku-nakano.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Misaki Shokuhou",
@@ -1841,7 +2262,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/misaki-shokuhou.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 7
   },
   {
    "Nom": "Miyabi",
@@ -1849,7 +2271,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/miyabi.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Natsuki",
@@ -1857,7 +2280,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/natsuki.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Orihime Inoue",
@@ -1881,7 +2305,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/rukia-kuchiki.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Serika Blue Archive",
@@ -1889,7 +2314,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/serika-blue-archive.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Tohru",
@@ -1897,7 +2323,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/tohru.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Yor Forger",
@@ -1905,7 +2332,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/yor-forger.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Yuki Suou",
@@ -1913,7 +2341,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/yuki-suou.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Yuri",
@@ -1921,7 +2350,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/yuri.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Balalaika (animated)",
@@ -1929,7 +2359,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/balalaika-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 8
   },
   {
    "Nom": "Balsa (animated)",
@@ -1937,7 +2368,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/balsa-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 10
   },
   {
    "Nom": "Charlotte Roselei (animated)",
@@ -1945,7 +2377,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/charlotte-roselei-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Elma (animated)",
@@ -1953,7 +2386,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/elma-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Hina (animated)",
@@ -1961,7 +2395,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/hina-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Hinata Hyuga (animated)",
@@ -1969,7 +2404,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/hinata-hyuga-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Izumi Curtis (animated)",
@@ -1977,7 +2413,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/izumi-curtis-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Koala (animated)",
@@ -1985,7 +2422,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/koala-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 5
   },
   {
    "Nom": "Kobayashi (animated)",
@@ -1993,7 +2431,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/kobayashi-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Kobeni Higashiyama (animated)",
@@ -2001,7 +2440,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/kobeni-higashiyama-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Konan (animated)",
@@ -2009,7 +2449,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/konan-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Kushina Uzumaki (animated)",
@@ -2017,7 +2458,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/kushina-uzumaki-v2-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 5
   },
   {
    "Nom": "Lisa Lisa (animated)",
@@ -2025,7 +2467,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/lisa-lisa-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Makima (animated)",
@@ -2033,7 +2476,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/makima-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 5
   },
   {
    "Nom": "Mei Mei (animated)",
@@ -2041,7 +2485,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/mei-mei-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 6
   },
   {
    "Nom": "Mereoleona Vermillion (animated)",
@@ -2049,7 +2494,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/mereoleona-vermillion-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 8
   },
   {
    "Nom": "Nelliel Tu Odelschwanck (animated)",
@@ -2057,7 +2503,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/nelliel-tu-odelschwanck-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Olivier Mira Armstrong (animated)",
@@ -2065,7 +2512,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/olivier-mira-armstrong-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 5
   },
   {
    "Nom": "Perona (animated)",
@@ -2073,7 +2521,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/perona-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Quanxi (animated)",
@@ -2081,7 +2530,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/quanxi-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 6
   },
   {
    "Nom": "Retsu Unohana (animated)",
@@ -2089,7 +2539,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/retsu-unohana-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Sakura Haruno (animated)",
@@ -2097,7 +2548,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/sakura-haruno-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Tashigi (animated)",
@@ -2113,7 +2565,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/temari-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 5
   },
   {
    "Nom": "Tier Harribel (animated)",
@@ -2121,7 +2574,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/tier-harribel-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Utahime Iori (animated)",
@@ -2129,7 +2583,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/utahime-iori-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Balalaika",
@@ -2137,7 +2592,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/balalaika.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Balsa",
@@ -2145,7 +2601,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/balsa.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Charlotte Roselei",
@@ -2153,7 +2610,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/charlotte-roselei.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 5
   },
   {
    "Nom": "Elma",
@@ -2161,7 +2619,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/elma.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Hina",
@@ -2169,7 +2628,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/hina.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Hinata Hyuga",
@@ -2177,7 +2637,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/hinata-hyuga.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Izumi Curtis",
@@ -2193,7 +2654,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/koala.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Kobayashi",
@@ -2201,7 +2663,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/kobayashi.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Kobeni Higashiyama",
@@ -2209,7 +2672,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/kobeni-higashiyama.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Konan",
@@ -2217,7 +2681,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/konan.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 6
   },
   {
    "Nom": "Kushina Uzumaki",
@@ -2225,7 +2690,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/kushina-uzumaki-v2.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Lisa Lisa",
@@ -2241,7 +2707,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/makima.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Mei Mei",
@@ -2249,7 +2716,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/mei-mei.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Mereoleona Vermillion",
@@ -2257,7 +2725,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/mereoleona-vermillion.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Nelliel Tu Odelschwanck",
@@ -2273,7 +2742,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/olivier-mira-armstrong.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Perona",
@@ -2281,7 +2751,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/perona.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Quanxi",
@@ -2289,7 +2760,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/quanxi.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Retsu Unohana",
@@ -2297,7 +2769,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/retsu-unohana.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Sakura Haruno",
@@ -2305,7 +2778,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/sakura-haruno.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Tashigi",
@@ -2321,7 +2795,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/temari.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Tier Harribel",
@@ -2329,7 +2804,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/tier-harribel.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Utahime Iori",
@@ -2337,7 +2813,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/utahime-iori.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Ako Fujisawa (animated)",
@@ -2345,7 +2822,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/ako-fujisawa-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Alicia Arcturus (animated)",
@@ -2353,7 +2831,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/alicia-arcturus-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Asagi Igawa (animated)",
@@ -2361,7 +2840,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/asagi-igawa-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Celestine Lucullus (animated)",
@@ -2369,7 +2849,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/celestine-lucullus-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Claudia Levantine (animated)",
@@ -2377,7 +2858,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/claudia-levantine-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Fumi Hoshiya (animated)",
@@ -2385,7 +2867,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/fumi-hoshiya-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 6
   },
   {
    "Nom": "Hikaru Kodama (animated)",
@@ -2393,7 +2876,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/hikaru-kodama-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 6
   },
   {
    "Nom": "Hiroko Takashiro (animated)",
@@ -2409,7 +2893,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/ingrid-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Lieri Bishop (animated)",
@@ -2417,7 +2902,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/lieri-bishop-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Maia (animated)",
@@ -2425,7 +2911,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/maia-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Minami Takasaki (animated)",
@@ -2433,7 +2920,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/minami-takasaki-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 6
   },
   {
    "Nom": "Minori Aizawa (animated)",
@@ -2441,7 +2929,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/minori-aizawa-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 5
   },
   {
    "Nom": "Mio Fukatani (animated)",
@@ -2449,7 +2938,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/mio-fukatani-v2-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Mio Sudou (animated)",
@@ -2457,7 +2947,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/mio-sudou-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Murasaki Yatsu (animated)",
@@ -2473,7 +2964,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/nana-saikawa-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Naomi Evans (animated)",
@@ -2481,7 +2973,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/naomi-evans-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Narumi Jinguji (animated)",
@@ -2489,7 +2982,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/narumi-jinguji-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Oboro (animated)",
@@ -2497,7 +2991,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/oboro-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Olga Discordia (animated)",
@@ -2505,7 +3000,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/olga-discordia-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Reika Kitami (animated)",
@@ -2513,7 +3009,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/reika-kitami-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Remi Shinjou (animated)",
@@ -2521,7 +3018,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/remi-shinjou-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Ren Nanase (animated)",
@@ -2529,7 +3027,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/ren-nanase-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Ryo Fujihashi (animated)",
@@ -2545,7 +3044,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/saki-watase-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Ako Fujisawa",
@@ -2553,7 +3053,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/ako-fujisawa.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Alicia Arcturus",
@@ -2569,7 +3070,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/asagi-igawa.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Celestine Lucullus",
@@ -2577,7 +3079,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/celestine-lucullus.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Claudia Levantine",
@@ -2585,7 +3088,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/claudia-levantine.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Fumi Hoshiya",
@@ -2593,7 +3097,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/fumi-hoshiya.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Hikaru Kodama",
@@ -2617,7 +3122,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/ingrid.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Lieri Bishop",
@@ -2633,7 +3139,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/maia.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Minami Takasaki",
@@ -2641,7 +3148,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/minami-takasaki.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Minori Aizawa",
@@ -2657,7 +3165,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/mio-fukatani-v2.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Mio Sudou",
@@ -2681,7 +3190,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/nana-saikawa.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Naomi Evans",
@@ -2705,7 +3215,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/oboro.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Olga Discordia",
@@ -2729,7 +3240,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/remi-shinjou.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Ren Nanase",
@@ -2737,7 +3249,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/ren-nanase.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Ryo Fujihashi",
@@ -2761,7 +3274,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/android-18-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Boa Hancock (animated)",
@@ -2769,7 +3283,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/boa-hancock-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Bulma (animated)",
@@ -2777,7 +3292,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/bulma-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Cattleya (animated)",
@@ -2785,7 +3301,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/cattleya-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Chisato Hasegawa (animated)",
@@ -2793,7 +3310,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/chisato-hasegawa-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Echidna (animated)",
@@ -2809,7 +3327,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/erza-scarlet-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Faye Valentine (animated)",
@@ -2817,7 +3336,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/faye-valentine-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Fubuki (animated)",
@@ -2825,7 +3345,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/fubuki-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Fujiko Mine (animated)",
@@ -2833,7 +3354,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/fujiko-mine-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Himeno (animated)",
@@ -2841,7 +3363,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/himeno-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Lucoa (animated)",
@@ -2849,7 +3372,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/lucoa-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Mirajane Strauss (animated)",
@@ -2857,7 +3381,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/mirajane-strauss-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Misato Katsuragi (animated)",
@@ -2865,7 +3390,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/misato-katsuragi-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Nami (animated)",
@@ -2873,7 +3399,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/nami-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Nana Osaki (animated)",
@@ -2881,7 +3408,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/nana-osaki-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Nico Robin (animated)",
@@ -2889,7 +3417,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/nico-robin-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Rangiku Matsumoto (animated)",
@@ -2897,7 +3426,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/rangiku-matsumoto-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Reiju Vinsmoke (animated)",
@@ -2905,7 +3435,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/reiju-vinsmoke-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Revy (animated)",
@@ -2913,7 +3444,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/revy-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Riza Hawkeye (animated)",
@@ -2921,7 +3453,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/riza-hawkeye-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Shoko Ieiri (animated)",
@@ -2929,7 +3462,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/shoko-ieiri-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Tsunade (animated)",
@@ -2937,7 +3471,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/tsunade-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Vanessa Enoteca (animated)",
@@ -2945,7 +3480,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/vanessa-enoteca-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Yoruichi Shihoin (animated)",
@@ -2953,7 +3489,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/yoruichi-shihoin-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Yuki Tsukumo (animated)",
@@ -2961,7 +3498,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/yuki-tsukumo-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Android 18",
@@ -2977,7 +3515,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/boa-hancock.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Bulma",
@@ -2985,7 +3524,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/bulma.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Cattleya",
@@ -2993,7 +3533,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/cattleya.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Chisato Hasegawa",
@@ -3009,7 +3550,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/echidna.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Erza Scarlet",
@@ -3017,7 +3559,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/erza-scarlet.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Faye Valentine",
@@ -3025,7 +3568,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/faye-valentine.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Fubuki",
@@ -3033,7 +3577,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/fubuki.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Fujiko Mine",
@@ -3041,7 +3586,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/fujiko-mine.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Himeno",
@@ -3081,7 +3627,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/nami.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Nana Osaki",
@@ -3089,7 +3636,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/nana-osaki.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Nico Robin",
@@ -3105,7 +3653,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/rangiku-matsumoto.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Reiju Vinsmoke",
@@ -3129,7 +3678,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/riza-hawkeye.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Shoko Ieiri",
@@ -3137,7 +3687,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/shoko-ieiri.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Tsunade",
@@ -3145,7 +3696,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/tsunade.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Vanessa Enoteca",
@@ -3153,7 +3705,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/vanessa-enoteca.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Yoruichi Shihoin",
@@ -3161,7 +3714,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/yoruichi-shihoin.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Yuki Tsukumo",
@@ -3169,7 +3723,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/yuki-tsukumo.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "2B (animated)",
@@ -3177,7 +3732,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/2b-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 5
   },
   {
    "Nom": "2B",
@@ -3185,7 +3741,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/2b.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Ai Hoshino (animated)",
@@ -3193,7 +3750,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/ai-hoshino-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 6
   },
   {
    "Nom": "Ai Hoshino",
@@ -3201,7 +3759,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/ai-hoshino.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Akane Kurokawa (animated)",
@@ -3209,7 +3768,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/akane-kurokawa-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Akane Kurokawa",
@@ -3217,7 +3777,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/akane-kurokawa.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Aqua (animated)",
@@ -3225,7 +3786,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/aqua-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 5
   },
   {
    "Nom": "Aqua",
@@ -3233,7 +3795,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/aqua.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Artoria Pendragon (animated)",
@@ -3249,7 +3812,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/artoria-pendragon.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Asuka Langley Soryu (animated)",
@@ -3265,7 +3829,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/asuka-langley-soryu.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Asuna Yuuki (animated)",
@@ -3273,7 +3838,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/asuna-yuuki-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Asuna Yuuki",
@@ -3281,7 +3847,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/asuna-yuuki.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "CC (animated)",
@@ -3289,7 +3856,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/cc-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "CC",
@@ -3297,7 +3865,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/cc.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 5
   },
   {
    "Nom": "Chika Fujiwara (animated)",
@@ -3305,7 +3874,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/chika-fujiwara-v2-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Chika Fujiwara",
@@ -3313,7 +3883,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/chika-fujiwara-v2.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Chisato Nishikigi (animated)",
@@ -3321,7 +3892,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/chisato-nishikigi-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Chisato Nishikigi",
@@ -3329,7 +3901,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/chisato-nishikigi.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Daki (animated)",
@@ -3337,7 +3910,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/daki-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 7
   },
   {
    "Nom": "Daki",
@@ -3353,7 +3927,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/emilia-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 8
   },
   {
    "Nom": "Emilia",
@@ -3361,7 +3936,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/emilia.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Esdeath (animated)",
@@ -3369,7 +3945,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/esdeath-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 5
   },
   {
    "Nom": "Esdeath",
@@ -3377,7 +3954,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/esdeath.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Himiko Toga (animated)",
@@ -3385,7 +3963,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/himiko-toga-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Himiko Toga",
@@ -3393,7 +3972,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/himiko-toga.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Hitori Gotoh (animated)",
@@ -3401,7 +3981,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/hitori-gotoh-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Hitori Gotoh",
@@ -3409,7 +3990,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/hitori-gotoh.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Holo (animated)",
@@ -3417,7 +3999,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/holo-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Holo",
@@ -3433,7 +4016,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/kaguya-shinomiya-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Kaguya Shinomiya",
@@ -3441,7 +4025,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/kaguya-shinomiya.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Kana Arima (animated)",
@@ -3449,7 +4034,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/kana-arima-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Kana Arima",
@@ -3457,7 +4043,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/kana-arima.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Kanao Tsuyuri (animated)",
@@ -3465,7 +4052,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/kanao-tsuyuri-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Kanao Tsuyuri",
@@ -3473,7 +4061,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/kanao-tsuyuri.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Kaoruko Waguri (animated)",
@@ -3481,7 +4070,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/kaoruko-waguri-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Kaoruko Waguri",
@@ -3489,7 +4079,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/kaoruko-waguri.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Kurisu Makise (animated)",
@@ -3497,7 +4088,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/kurisu-makise-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Kurisu Makise",
@@ -3505,7 +4097,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/kurisu-makise.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Kurumi Tokisaki (animated)",
@@ -3513,7 +4106,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/kurumi-tokisaki-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Kurumi Tokisaki",
@@ -3529,7 +4123,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/lucy-edgerunners-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Lucy Edgerunners",
@@ -3537,7 +4132,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/lucy-edgerunners.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Lucy Heartfilia (animated)",
@@ -3545,7 +4141,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/lucy-heartfilia-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Lucy Heartfilia",
@@ -3553,7 +4150,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/lucy-heartfilia.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Maki Zenin (animated)",
@@ -3561,7 +4159,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/maki-zenin-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Maki Zenin",
@@ -3569,7 +4168,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/maki-zenin.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Maomao (animated)",
@@ -3577,7 +4177,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/maomao-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Maomao",
@@ -3585,7 +4186,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/maomao.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Megumin (animated)",
@@ -3593,7 +4195,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/megumin-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Megumin",
@@ -3601,7 +4204,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/megumin.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Mikasa Ackerman (animated)",
@@ -3617,7 +4221,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/mikasa-ackerman.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Mirko (animated)",
@@ -3625,7 +4230,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/mirko-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 5
   },
   {
    "Nom": "Mirko",
@@ -3641,7 +4247,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/mitsuri-kanroji-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Mitsuri Kanroji",
@@ -3657,7 +4264,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/momo-ayase-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Momo Ayase",
@@ -3673,7 +4281,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/nezuko-kamado-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 143
   },
   {
    "Nom": "Nezuko Kamado",
@@ -3681,7 +4290,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/nezuko-kamado.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Nino Nakano (animated)",
@@ -3689,7 +4299,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/nino-nakano-v2-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Nino Nakano",
@@ -3697,7 +4308,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/nino-nakano-v2.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Nobara Kugisaki (animated)",
@@ -3705,7 +4317,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/nobara-kugisaki-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Nobara Kugisaki",
@@ -3721,7 +4334,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/noko-shikanoko-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Noko Shikanoko",
@@ -3737,7 +4351,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/ochaco-uraraka-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Ochaco Uraraka",
@@ -3745,7 +4360,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/ochaco-uraraka.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Power (animated)",
@@ -3753,7 +4369,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/power-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 5
   },
   {
    "Nom": "Power",
@@ -3761,7 +4378,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/power.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Rebecca (animated)",
@@ -3769,7 +4387,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/rebecca-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Rebecca",
@@ -3777,7 +4396,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/rebecca.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Rei Ayanami (animated)",
@@ -3785,7 +4405,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/rei-ayanami-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Rei Ayanami",
@@ -3793,7 +4414,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/rei-ayanami.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Rem (animated)",
@@ -3801,7 +4423,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/rem-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Rem",
@@ -3809,7 +4432,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/rem.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Reze (animated)",
@@ -3833,7 +4457,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/rias-gremory-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Rias Gremory",
@@ -3849,7 +4474,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/roxy-migurdia-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Roxy Migurdia",
@@ -3865,7 +4491,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/ryuko-matoi-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Ryuko Matoi",
@@ -3873,7 +4500,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/ryuko-matoi.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Shinobu Kocho (animated)",
@@ -3881,7 +4509,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/shinobu-kocho-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Shinobu Kocho",
@@ -3889,7 +4518,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/shinobu-kocho.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Tatsumaki (animated)",
@@ -3897,7 +4527,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/tatsumaki-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Tatsumaki",
@@ -3905,7 +4536,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/tatsumaki.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Ubel (animated)",
@@ -3913,7 +4545,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/ubel-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Ubel",
@@ -3921,7 +4554,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/ubel.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Usagi Tsukino (animated)",
@@ -3945,7 +4579,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/violet-evergarden-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Violet Evergarden",
@@ -3953,7 +4588,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/violet-evergarden.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Zero Two (animated)",
@@ -3961,7 +4597,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/zero-two-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 118
   },
   {
    "Nom": "Zero Two",
@@ -3985,7 +4622,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/akari-kawamoto.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Anko Mitarashi (animated)",
@@ -4009,7 +4647,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/annie-leonhart-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Annie Leonhart",
@@ -4017,7 +4656,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/annie-leonhart.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Ayame Sarutobi (animated)",
@@ -4025,7 +4665,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/ayame-sarutobi-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Ayame Sarutobi",
@@ -4033,7 +4674,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/ayame-sarutobi.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Belo Betty (animated)",
@@ -4041,7 +4683,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/belo-betty-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Belo Betty",
@@ -4049,7 +4692,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/belo-betty.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Biscuit Krueger (animated)",
@@ -4057,7 +4701,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/biscuit-krueger-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 5
   },
   {
    "Nom": "Biscuit Krueger",
@@ -4065,7 +4710,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/biscuit-krueger.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Cornelia li Britannia (animated)",
@@ -4073,7 +4719,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/cornelia-li-britannia-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Cornelia li Britannia",
@@ -4105,7 +4752,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/gyokuyou-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Gyokuyou",
@@ -4121,7 +4769,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/hild-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Hild",
@@ -4129,7 +4778,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/hild.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Hitagi Senjougahara (animated)",
@@ -4137,7 +4787,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/hitagi-senjougahara-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Hitagi Senjougahara",
@@ -4145,7 +4796,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/hitagi-senjougahara.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Ino Yamanaka (animated)",
@@ -4153,7 +4805,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/ino-yamanaka-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Ino Yamanaka",
@@ -4161,7 +4814,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/ino-yamanaka.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Jolyne Cujoh (animated)",
@@ -4177,7 +4831,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/jolyne-cujoh.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Kalifa (animated)",
@@ -4185,7 +4840,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/kalifa-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Kalifa",
@@ -4193,7 +4849,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/kalifa.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Kasumi Tendo (animated)",
@@ -4201,7 +4858,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/kasumi-tendo-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Kasumi Tendo",
@@ -4217,7 +4875,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/kukaku-shiba-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Kukaku Shiba",
@@ -4233,7 +4892,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/kurenai-yuhi-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Kurenai Yuhi",
@@ -4241,7 +4901,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/kurenai-yuhi.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Kurotsuchi (animated)",
@@ -4249,7 +4910,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/kurotsuchi-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Kurotsuchi",
@@ -4257,7 +4919,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/kurotsuchi.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Lady Nagant (animated)",
@@ -4265,7 +4928,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/lady-nagant-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Lady Nagant",
@@ -4273,7 +4937,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/lady-nagant.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Machi Komacine (animated)",
@@ -4281,7 +4946,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/machi-komacine-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Machi Komacine",
@@ -4289,7 +4955,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/machi-komacine.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Marcille Donato (animated)",
@@ -4297,7 +4964,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/marcille-donato-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Marcille Donato",
@@ -4305,7 +4973,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/marcille-donato.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Mei Terumi (animated)",
@@ -4313,7 +4982,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/mei-terumi-v2-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Mei Terumi",
@@ -4321,7 +4991,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/mei-terumi-v2.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Nia Teppelin (animated)",
@@ -4329,7 +5000,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/nia-teppelin-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 6
   },
   {
    "Nom": "Nia Teppelin",
@@ -4337,7 +5009,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/nia-teppelin.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Noi (animated)",
@@ -4345,7 +5018,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/noi-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 5
   },
   {
    "Nom": "Noi",
@@ -4353,7 +5027,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/noi.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Pakunoda (animated)",
@@ -4361,7 +5036,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/pakunoda-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Pakunoda",
@@ -4369,7 +5045,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/pakunoda.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Pieck Finger (animated)",
@@ -4377,7 +5054,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/pieck-finger-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Pieck Finger",
@@ -4385,7 +5063,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/pieck-finger.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Sakura Igawa (animated)",
@@ -4401,7 +5080,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/sakura-igawa.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Seiko Ayase (animated)",
@@ -4409,7 +5089,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/seiko-ayase-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Seiko Ayase",
@@ -4417,7 +5098,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/seiko-ayase.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Senjumaru Shutara (animated)",
@@ -4425,7 +5107,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/senjumaru-shutara-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 5
   },
   {
    "Nom": "Senjumaru Shutara",
@@ -4433,7 +5116,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/senjumaru-shutara.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Serie (animated)",
@@ -4441,7 +5125,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/serie-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 5
   },
   {
    "Nom": "Serie",
@@ -4449,7 +5134,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/serie.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Setsuna Meioh (animated)",
@@ -4457,7 +5143,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/setsuna-meioh-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Setsuna Meioh",
@@ -4465,7 +5152,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/setsuna-meioh.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Shiranui Mizuki (animated)",
@@ -4481,7 +5169,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/shiranui-mizuki.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Shizuku Murasaki (animated)",
@@ -4489,7 +5178,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/shizuku-murasaki-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Shizuku Murasaki",
@@ -4497,7 +5187,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/shizuku-murasaki.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Shizune (animated)",
@@ -4505,7 +5196,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/shizune-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Shizune",
@@ -4513,7 +5205,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/shizune.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Soi Fon (animated)",
@@ -4521,7 +5214,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/soi-fon-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 5
   },
   {
    "Nom": "Soi Fon",
@@ -4529,7 +5223,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/soi-fon.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 2
   },
   {
    "Nom": "Stussy (animated)",
@@ -4537,7 +5232,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/stussy-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Stussy",
@@ -4545,7 +5241,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/stussy.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Tenten (animated)",
@@ -4553,7 +5250,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/tenten-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Tenten",
@@ -4561,7 +5259,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/tenten.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Tsukuyo (animated)",
@@ -4577,7 +5276,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/tsukuyo.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Videl (animated)",
@@ -4585,7 +5285,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/videl-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Videl",
@@ -4593,7 +5294,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/videl.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 1
   },
   {
    "Nom": "Viola (animated)",
@@ -4601,7 +5303,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/viola-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 4
   },
   {
    "Nom": "Viola",
@@ -4609,7 +5312,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/viola.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Vladilena Milize (animated)",
@@ -4617,7 +5321,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/vladilena-milize-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 7
   },
   {
    "Nom": "Vladilena Milize",
@@ -4625,7 +5330,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/vladilena-milize.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 5
   },
   {
    "Nom": "Winry Rockbell (animated)",
@@ -4633,7 +5339,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/winry-rockbell-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 8
   },
   {
    "Nom": "Winry Rockbell",
@@ -4641,7 +5348,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/winry-rockbell.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 3
   },
   {
    "Nom": "Yoko Littner (animated)",
@@ -4649,7 +5357,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/yoko-littner-anim.gif",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 16
   },
   {
    "Nom": "Yoko Littner",
@@ -4657,7 +5366,8 @@
    "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/gifs/yoko-littner.png",
    "Taille": 192,
    "X": 0,
-   "Y": 0
+   "Y": 0,
+   "Joueurs": 6
   }
  ]
 }
