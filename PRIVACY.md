@@ -1,6 +1,6 @@
 # Crosshair Patch – Privacy policy
 
-_Last updated: December 7, 2026_
+_Last updated: December 8, 2026_
 
 Crosshair Patch shows a custom crosshair on top of your screen. It does not read or modify any game.
 
@@ -25,6 +25,16 @@ Starting with version 1.6.0, it also sends:
 - **errors the app recovered from** on its own: the type of error, where it happened in the app's code and its message, with any file or folder path removed;
 - when a code is pasted into the library search box: only its kind (crosshair, colours, Pro or invite code), never the code itself;
 - use of the invite window (opened, invite copied, code used and its result), and the number of friends validated.
+
+Starting with version 1.7.0, it also sends, when you turn **Boost FPS** on or off: the game's program name, the **brand of your graphics card** (NVIDIA, AMD, Intel or other) and whether the PC has more than one, and which Boost settings were applied or refused. Never the card's serial number or anything that identifies your PC.
+
+In the **Library** (same version), it also sends when you open the big view of a crosshair, click the crosshair of the day, or use a crosshair from the big view. For a community crosshair drawn by a player, the crosshair chosen is now reported by its public code instead of its name.
+
+**Players per crosshair:** from version 1.7.0, the public Community crosshairs list shows how many players use each crosshair. This is a total of different players over the last 30 days, computed from the statistics above (the crosshair chosen). Only that total is published, never who uses which crosshair.
+
+When you make a **setup image** (Share button), it sends that you opened it, copied it or opened its folder, and whether the card shows colours, an FPS result, a mouse rate and a mouse name. The names of your mouse and keyboard are read on your PC to be written on the image: they are **never sent**. It also sends whether you finished or skipped the welcome tour (and at which step), and when you turn click sounds or the Christmas theme on or off.
+
+In the **Optimizer** page (same version), it also sends: which settings you turned on or off and whether Windows permission was refused, how much space a cleaning freed (a size only, never file names), how many startup apps you turned off (never their names or paths), your FPS test results (average and 1% low) and the polling rate measured by the mouse test (a number in Hz).
 
 Each installation gets a **random identifier** that is not linked to you. The app **never** sends your name, email address, Microsoft account, computer name, files, IP address, or anything from inside the game you play (only its name, see above). Purchases are handled by the Microsoft Store or, if you choose another way to pay, by Stripe (see below): the app never sees your payment details.
 
@@ -67,7 +77,13 @@ Crosshair Patch affiche un viseur personnalisé par-dessus ton écran. Il ne lit
 - affichage de l'écran Pro et résultat d'une tentative d'achat ;
 - version, langue, pays (réglage régional de Windows), version de Windows, résolution d'écran ;
 - depuis la 1.5.5 : le **nom du jeu en plein écran** au premier plan (par exemple « Valorant », jamais rien de ce qui se passe dans le jeu ; jamais les navigateurs, lecteurs vidéo et logiciels courants), les mots tapés dans la **recherche de la bibliothèque** avec le nombre de résultats, les **rapports de plantage** (type d'erreur et endroit dans le code), l'état du widget Xbox Game Bar, le temps passé sur l'écran Pro et, pour un abonnement Pro, la date de fin de la période en cours (essai gratuit ou mois payé), jamais tes informations de paiement ;
-- depuis la 1.6.0 : les demandes d'avis affichées, la proposition d'un autre moyen de paiement après un achat pas terminé, les **erreurs rattrapées** par l'appli (type, endroit dans le code et message, sans aucun chemin de fichier ou de dossier), le genre d'un code collé dans la recherche (viseur, couleurs, Pro ou invitation, jamais le code lui-même), l'utilisation de la fenêtre d'invitation et le nombre d'amis validés.
+- depuis la 1.6.0 : les demandes d'avis affichées, la proposition d'un autre moyen de paiement après un achat pas terminé, les **erreurs rattrapées** par l'appli (type, endroit dans le code et message, sans aucun chemin de fichier ou de dossier), le genre d'un code collé dans la recherche (viseur, couleurs, Pro ou invitation, jamais le code lui-même), l'utilisation de la fenêtre d'invitation et le nombre d'amis validés ;
+- depuis la version 1.7.0 : quand tu actives ou coupes le **Boost FPS**, le nom du programme du jeu, la **marque de ta carte graphique** (NVIDIA, AMD, Intel ou autre) et s'il y en a plusieurs, et les réglages du Boost appliqués ou refusés. Jamais le numéro de série de la carte ni rien qui identifie ton PC.
+- dans la **Bibliothèque** (même version) : l'ouverture de la grande vue d'un viseur, le clic sur le viseur du jour, et l'utilisation d'un viseur depuis la grande vue. Pour un viseur de la communauté dessiné par un joueur, le viseur choisi est désormais indiqué par son code public plutôt que par son nom.
+- **Joueurs par viseur** : depuis la version 1.7.0, la liste publique des viseurs de la communauté indique combien de joueurs utilisent chaque viseur. C'est un total de joueurs différents sur les 30 derniers jours, calculé à partir des statistiques ci-dessus (le viseur choisi). Seul ce total est publié, jamais qui utilise quel viseur.
+- quand tu crées une **image de ton setup** (bouton Partager) : que tu l'as ouverte, copiée ou que tu as ouvert son dossier, et si la carte montre des couleurs, un résultat de FPS, une fréquence de souris et un nom de souris. Les noms de ta souris et de ton clavier sont lus sur ton PC pour être écrits sur l'image : ils ne sont **jamais envoyés** ;
+- si tu as terminé ou passé la visite de bienvenue (et à quelle étape), et quand tu actives ou coupes les sons de clic ou le thème de Noël ;
+- dans la page **Optimiseur** (même version) : les réglages que tu actives ou coupes et si l'autorisation de Windows a été refusée, la place libérée par un nettoyage (une taille seulement, jamais de noms de fichiers), le nombre d'applis de démarrage coupées (jamais leurs noms ni leurs chemins), les résultats du test de FPS (moyenne et 1 % low) et le polling rate mesuré par le test de souris (un nombre en Hz).
 
 Chaque installation reçoit un **identifiant aléatoire** qui n'est pas lié à toi. Jamais de nom, d'e-mail, de compte Microsoft, de nom de PC, de fichiers, d'adresse IP, ni rien de ce qui se passe dans le jeu (seulement son nom, voir plus haut). Les paiements sont gérés par le Microsoft Store ou, si tu choisis un autre moyen de paiement, par Stripe (voir plus bas).
 
