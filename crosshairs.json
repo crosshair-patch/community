@@ -1,6 +1,87 @@
 {
  "Crosshairs": [
   {
+   "Nom": "Pixel Art",
+   "Code": "CX-AmP4b23NxMCiJiEhIPCB_4f8H_s_9jV2NjYMUGBjU2MHEvsh_4FfnQmo-P___yC1oQwMoZkOjJlZAawroyawLRWbwDaFNYA1gAENgMRAciA1ILUgPSC9AA"
+  },
+  {
+   "Nom": "Red Diamond",
+   "Auteur": "skibidi",
+   "Code": "CX-AQD_OzsRFB0w1AI"
+  },
+  {
+   "Nom": "White Dot",
+   "Code": "CX-AQD___8BFwQREgwZ"
+  },
+  {
+   "Nom": "White Dot",
+   "Code": "CX-AQD___8BFwQREgwZMGQ"
+  },
+  {
+   "Nom": "Red Cross",
+   "Code": "CX-AQD_OzsFBggAMGQ"
+  },
+  {
+   "Nom": "White Pixel",
+   "Code": "CX-AmP4__8_ixong54DA4MzBwMDAyOPApBkMWgAkgKHgASmsOAjkLB7B0hYDiTc4tHCwMAkqCTAwMDh0gE0SVFIEYvwB4VJjswH6oE2_mBgOqlygYGBc8k0oGqlSYFA1W2eINWSaiDVJhuAwgqXDgKFG8-xMCgwsVsIMP7_L5H8_w-D8v-PIOF_LEDVrC9AqsUXgFTXNwKF-_8fYbD_f0zi__8GDpkHDkCtxSDhZm-Qal4dkOqUGSAHTkoECnd5ugCFM1UnMDBwq0x2YJAHOu0f84EmTxZ-IrwDFWapQA8TwiEIEgYA"
+  },
+  {
+   "Nom": "White Pixel",
+   "Code": "CX-AQD___8EJh8fAgLw"
+  },
+  {
+   "Nom": "Neon White Cross",
+   "Code": "CX-AQD___8RMmQ"
+  },
+  {
+   "Nom": "White Pixel",
+   "Code": "CX-AmP4__8_i5qEhIAA8wEYZGD4IQ-BDAwIUYM5LAA"
+  },
+  {
+   "Nom": "Red Cross",
+   "Code": "CX-AQD_OzswZA"
+  },
+  {
+   "Nom": "Neon Cyan X",
+   "Code": "CX-AQAAv_8CBBEWBBgZHgQgBCEEIwQlBDB4MsgBN_87Ow"
+  },
+  {
+   "Nom": "Green Circle",
+   "Code": "CX-AQQFCgYECAIUFgQeBCAEIQQjBDBk"
+  },
+  {
+   "Nom": "White Pixel",
+   "Code": "CX-AmP4__8_i5qEpAAfYwMCAgX_I_MNUgA"
+  },
+  {
+   "Nom": "White Pixel",
+   "Code": "CX-AQD___8EJhocDAgGAGAGD___8GAGAGAwZA"
+  },
+  {
+   "Nom": "Green Cross",
+   "Code": "CX-AQUS"
+  },
+  {
+   "Nom": "Blue X",
+   "Code": "CX-AQAea_8CAAUCBgYIABg"
+  },
+  {
+   "Nom": "Neon Red T",
+   "Code": "CX-AQD_OzsKMmQ"
+  },
+  {
+   "Nom": "Pink Cross",
+   "Code": "CX-AQD_abQICBE"
+  },
+  {
+   "Nom": "Pixel Art",
+   "Code": "CX-AQD_OzsCAAQmHB4IBDz__zwnAv87O____xweCAQGkKaappoGkA"
+  },
+  {
+   "Nom": "Red Circle",
+   "Code": "CX-AQD_OzsEFBYE"
+  },
+  {
    "Nom": "Red Pixel",
    "Code": "CX-AQD_OzsEJhocDAgGAGAGD___8GAGAGA",
    "Joueurs": 1
