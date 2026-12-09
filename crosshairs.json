@@ -1,6 +1,79 @@
 {
  "Crosshairs": [
   {
+   "Nom": "Green Pixel",
+   "Code": "CX-AQQmGhwMCAYAYAYP___wYAYAYA"
+  },
+  {
+   "Nom": "White Dot",
+   "Code": "CX-AQD___8ECAAREhQZMIwB"
+  },
+  {
+   "Nom": "Green Dot",
+   "Code": "CX-AQQFCAYICAARHgQgBCEEIwQweA"
+  },
+  {
+   "Nom": "Green Dot",
+   "Code": "CX-AQQFCAYICAARHgQgBCEEIwQw3AE"
+  },
+  {
+   "Nom": "Green Dot",
+   "Code": "CX-AQQFCAYICAARHgQgBCEEIwQw2AQ"
+  },
+  {
+   "Nom": "Green Cross",
+   "Code": "CX-AQUIBggIAB4EIAQhBCMEMNwB"
+  },
+  {
+   "Nom": "Green Cross",
+   "Code": "CX-AQYKFQQeBCAEIQQjBDC0AQ"
+  },
+  {
+   "Nom": "Red Cross",
+   "Code": "CX-AQD_OzsFCAYECABJyKwTCwwGDQYPAlDAzCUVDh4KIAohBCMKMLQB"
+  },
+  {
+   "Nom": "Neon Red X",
+   "Code": "CX-AQD_OzsCAAU8BjwIABIYFVAYGhAePCA8IR4jPDBkMmQ"
+  },
+  {
+   "Nom": "White Cross",
+   "Code": "CX-AQD___8FCAYICAQQIzB4"
+  },
+  {
+   "Nom": "Green X",
+   "Code": "CX-AQIABTwGPAgAEhgVUBYMGBoQHjwgPCEeIzwlDDBk"
+  },
+  {
+   "Nom": "Red X",
+   "Code": "CX-AQD_OzsCAAU8BjwIABIYFVAWDBgaEB48IDwhHiM8JQwwZA"
+  },
+  {
+   "Nom": "Pixel Art",
+   "Auteur": "Crosshair",
+   "Code": "CX-AmOYHfOfRU1Sko-PvUGOoYLxAXvzfzD4A-EBBdWZgGqAAKSIQcqBgXEJA4JiDV0augoCQqNCA1DkQBQA"
+  },
+  {
+   "Nom": "Green Cross",
+   "Code": "CX-AQgIER4UIBQhCiMU"
+  },
+  {
+   "Nom": "White Chevron",
+   "Code": "CX-AQD___8EESIlBA"
+  },
+  {
+   "Nom": "Purple Cross",
+   "Code": "CX-AQDCDLUCAAcICAQw3AE"
+  },
+  {
+   "Nom": "Cyan Dot",
+   "Code": "CX-AQAA__8EERIMGTDcAQ"
+  },
+  {
+   "Nom": "Magenta Pixel",
+   "Code": "CX-AQD_AP8EJhsbCgoMAwDAMP__8MAwDAMA"
+  },
+  {
    "Nom": "Pixel Art",
    "Code": "CX-AmP4b23NxMCiJiEhIPCB_4f8H_s_9jV2NjYMUGBjU2MHEvsh_4FfnQmo-P___yC1oQwMoZkOjJlZAawroyawLRWbwDaFNYA1gAENgMRAciA1ILUgPSC9AA"
   },
