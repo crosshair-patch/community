@@ -1,6 +1,6 @@
 # Crosshair Patch – Privacy policy
 
-_Last updated: December 8, 2026_
+_Last updated: December 12, 2026_
 
 Crosshair Patch shows a custom crosshair on top of your screen. It does not read or modify any game.
 
@@ -36,7 +36,7 @@ When you make a **setup image** (Share button), it sends that you opened it, cop
 
 In the **Optimizer** page (same version), it also sends: which settings you turned on or off and whether Windows permission was refused, how much space a cleaning freed (a size only, never file names), how many startup apps you turned off (never their names or paths), your FPS test results (average and 1% low) and the polling rate measured by the mouse test (a number in Hz).
 
-Each installation gets a **random identifier** that is not linked to you. The app **never** sends your name, email address, Microsoft account, computer name, files, IP address, or anything from inside the game you play (only its name, see above). Purchases are handled by the Microsoft Store or, if you choose another way to pay, by Stripe (see below): the app never sees your payment details.
+Each installation gets a **random identifier** that is not linked to you. The app **never** sends your name, email address, Microsoft account details (except the anonymous ID described in "Microsoft account sign-in", only if you sign in), computer name, files, IP address, or anything from inside the game you play (only its name, see above). Purchases are handled by the Microsoft Store or, if you choose another way to pay, by Stripe (see below): the app never sees your payment details.
 
 The statistics are processed by PostHog (servers in the European Union) on our behalf, and are used only to improve Crosshair Patch. They are never sold or used for advertising.
 
@@ -61,6 +61,9 @@ Starting with version 1.5.9, you can also buy Pro through **Stripe** instead of 
 
 Purchases made through the Microsoft Store are not concerned and send nothing to Stripe.
 
+## Microsoft account sign-in (optional, since 1.8.1)
+Only if you click **"Sign in with Microsoft"** (to keep Pro bought on the website on your PCs). The sign-in happens on Microsoft's own page in your browser; the app never sees your password. It asks only for the `openid` permission: **no email address, no name, no access to your account**. Microsoft gives back an anonymous identifier for this app; our licence server (Cloudflare, Europe) only stores a **one-way hash** of it, linked to the fingerprints of up to 3 of your PCs (see "Paying with Stripe") and to your website purchases. "Unlink this PC" in the app removes the link for that PC.
+
 ## Inviting friends
 Starting with version 1.6.0, you can invite friends: your friend gets free Pro days, and you get free Pro days when your friend really plays with the app. Only if you open the invite window or use an invite code, our licence server (Cloudflare, Europe) keeps:
 - the **fingerprint of your PC** (see above) and your **invite code**;
@@ -71,6 +74,9 @@ No name, email address or account is needed or stored for invites.
 
 ## Crosshairs you share with the community
 Starting with version 1.5.2, when you save a crosshair in the Builder with **"Share in the community"** checked (you can uncheck it), the app sends that crosshair's code and, only if you typed one, the **name you chose** to show with it. We review shared crosshairs before adding some of them to the public Community crosshairs, with that name if you gave one. Leave the name empty to stay anonymous. This goes through the same anonymous statistics service, so nothing is sent if statistics are turned off.
+
+## Downloading the library
+The Community library (crosshair list, images, what's new) is downloaded from GitHub. From version 1.8.2, if GitHub does not answer, the app downloads the same public files from crosshairpatch.com (hosted by Cloudflare). As with any website, the host sees your IP address during the download; we do not record it.
 
 ## Contact
 Questions or a request about your data: open an issue at https://github.com/crosshair-patch/community/issues
@@ -96,7 +102,7 @@ Crosshair Patch affiche un viseur personnalisé par-dessus ton écran. Il ne lit
 - si tu as terminé ou passé la visite de bienvenue (et à quelle étape), et quand tu actives ou coupes les sons de clic ou le thème de Noël ;
 - dans la page **Optimiseur** (même version) : les réglages que tu actives ou coupes et si l'autorisation de Windows a été refusée, la place libérée par un nettoyage (une taille seulement, jamais de noms de fichiers), le nombre d'applis de démarrage coupées (jamais leurs noms ni leurs chemins), les résultats du test de FPS (moyenne et 1 % low) et le polling rate mesuré par le test de souris (un nombre en Hz).
 
-Chaque installation reçoit un **identifiant aléatoire** qui n'est pas lié à toi. Jamais de nom, d'e-mail, de compte Microsoft, de nom de PC, de fichiers, d'adresse IP, ni rien de ce qui se passe dans le jeu (seulement son nom, voir plus haut). Les paiements sont gérés par le Microsoft Store ou, si tu choisis un autre moyen de paiement, par Stripe (voir plus bas).
+Chaque installation reçoit un **identifiant aléatoire** qui n'est pas lié à toi. Jamais de nom, d'e-mail, d'infos de ton compte Microsoft (sauf l'identifiant anonyme décrit dans « Connexion avec un compte Microsoft », seulement si tu te connectes), de nom de PC, de fichiers, d'adresse IP, ni rien de ce qui se passe dans le jeu (seulement son nom, voir plus haut). Les paiements sont gérés par le Microsoft Store ou, si tu choisis un autre moyen de paiement, par Stripe (voir plus bas).
 
 Les statistiques sont traitées par PostHog (serveurs dans l'Union européenne), uniquement pour améliorer l'appli, et ne sont jamais vendues ni utilisées pour de la publicité.
 
@@ -114,8 +120,12 @@ Le nom de ton compte Windows et celui de ton PC sont remplacés par `<user>` et 
 
 **Paiement avec Stripe (Apple Pay, Google Pay, BLIK..., depuis la 1.5.9) :** seulement si tu choisis ce moyen de paiement, la page de paiement est gérée par Stripe, qui reçoit ton e-mail et tes informations de paiement selon sa propre politique (https://stripe.com/privacy) ; on ne voit jamais ta carte ni ton compte bancaire. Notre serveur de licences (Cloudflare, Europe) garde ton e-mail (pour t'aider si tu changes de PC ou demandes un remboursement), ton offre (à vie ou mensuelle), les références de paiement Stripe et une **empreinte de ton PC** : un code à sens unique calculé à partir d'un identifiant Windows, pour que ta licence Pro ne marche que sur ton PC (impossible de retrouver l'identifiant à partir de ce code). Pour bloquer les abus, il compte aussi les requêtes par adresse IP pendant quelques minutes, sous une forme brouillée, effacée au bout de 24 heures maximum. Les achats faits par le Microsoft Store n'envoient rien à Stripe.
 
+**Connexion avec un compte Microsoft (facultatif, depuis la 1.8.1) :** seulement si tu cliques sur **« Se connecter avec Microsoft »** (pour garder la Pro achetée sur le site sur tes PC). La connexion se fait sur la page officielle de Microsoft dans ton navigateur ; l'appli ne voit jamais ton mot de passe. Elle ne demande que la permission `openid` : **ni e-mail, ni nom, ni accès à ton compte**. Microsoft renvoie un identifiant anonyme propre à cette appli ; notre serveur de licences (Cloudflare, Europe) n'en garde qu'un **hachage à sens unique**, relié aux empreintes de 3 de tes PC au plus et à tes achats faits sur le site. « Délier ce PC » dans l'appli retire le lien pour ce PC.
+
 **Inviter des amis (depuis la 1.6.0) :** seulement si tu ouvres la fenêtre d'invitation ou utilises un code, notre serveur de licences (Cloudflare, Europe) garde l'**empreinte de ton PC** et ton **code d'invitation** ; pour un ami invité : qui l'a invité (l'empreinte de l'autre PC) et **combien il a vraiment joué** avec l'appli pendant ses 14 premiers jours (minutes avec un jeu devant, le viseur allumé et la souris ou le clavier utilisés, sur combien de jours, et combien de fois un viseur ou un réglage a changé ; jamais rien du jeu, ni quel jeu) ; et une **forme brouillée de ton adresse réseau**, pour qu'une invitation ne serve pas sur le réseau de celui qui invite (effacée dès que l'invitation est validée ou expire pour l'ami ; remplacée à chaque vérification pour celui qui invite). Aucun nom, e-mail ni compte n'est demandé ni gardé.
 
 **Viseurs partagés avec la communauté (depuis la 1.5.2) :** quand tu enregistres un viseur dans le Builder avec **« Partager dans la communauté »** cochée (tu peux la décocher), l'appli envoie le code de ce viseur et, seulement si tu en as écrit un, le **pseudo choisi**. On vérifie les viseurs reçus avant d'en ajouter certains aux viseurs publics de la Communauté, avec ce pseudo s'il y en a un. Laisse le pseudo vide pour rester anonyme. L'envoi passe par le même service de statistiques : rien n'est envoyé si les stats sont coupées.
+
+**Téléchargement de la bibliothèque :** la bibliothèque Communauté (liste des viseurs, images, nouveautés) est téléchargée depuis GitHub. Depuis la 1.8.2, si GitHub ne répond pas, l'appli télécharge les mêmes fichiers publics depuis crosshairpatch.com (hébergé par Cloudflare). Comme pour tout site, l'hébergeur voit ton adresse IP pendant le téléchargement ; nous ne l'enregistrons pas.
 
 **Contact :** ouvre un ticket sur https://github.com/crosshair-patch/community/issues
