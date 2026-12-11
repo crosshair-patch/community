@@ -42,6 +42,17 @@ The statistics are processed by PostHog (servers in the European Union) on our b
 
 **You can turn them off at any time**: right-click the Crosshair Patch icon near the clock, then uncheck "Send anonymous usage stats". Nothing is sent after that, and statistics not yet sent are deleted.
 
+## Sending a report (only when you click)
+Starting with version 1.8.0, the app keeps a **local activity log** on your PC (`journal.txt`, the last 600 lines): the pages and settings you used and the full text of errors. **Nothing in it is sent** unless you click **"Send a report"** (About window, the icon near the clock, or the offer shown after an error). The report then goes once to PostHog (EU), even if usage stats are off, so the developer can fix your problem. It contains:
+- your message, if you write one;
+- the app version, your Pro status and language;
+- Windows version, processor and graphics card models, memory, screen sizes;
+- your Crosshair Patch settings (gift codes are hidden);
+- the names and sizes of the app's own data files;
+- that activity log.
+
+Your Windows account name and PC name are replaced by `<user>` and `<pc>`. It never contains passwords, payment details, your files or anything from the game. You get a short code (R-XXXXXX) to give to the developer. Reports are kept like the other statistics and only used for support.
+
 ## Paying with Stripe (Apple Pay, Google Pay, BLIK...)
 Starting with version 1.5.9, you can also buy Pro through **Stripe** instead of the Microsoft Store. Only if you choose this:
 - the payment page is run by Stripe, which receives your email address and payment details under its own privacy policy (https://stripe.com/privacy). We never see your card or bank details;
@@ -90,6 +101,16 @@ Chaque installation reçoit un **identifiant aléatoire** qui n'est pas lié à 
 Les statistiques sont traitées par PostHog (serveurs dans l'Union européenne), uniquement pour améliorer l'appli, et ne sont jamais vendues ni utilisées pour de la publicité.
 
 **Tu peux les couper à tout moment :** clic droit sur l'icône près de l'horloge, puis décocher « Envoyer des stats anonymes ».
+
+**Envoyer un rapport (seulement quand tu cliques, depuis la 1.8.0) :** l'appli garde sur ton PC un **journal d'activité** (`journal.txt`, les 600 dernières lignes) : les pages et réglages utilisés et le texte complet des erreurs. **Rien n'est envoyé** tant que tu ne cliques pas sur **« Envoyer un rapport »** (fenêtre À propos, icône près de l'horloge, ou proposition après une erreur). Le rapport part alors une fois vers PostHog (UE), même si les statistiques sont coupées, pour que le développeur règle ton problème. Il contient :
+- ton message, si tu en écris un ;
+- la version de l'appli, ton statut Pro et ta langue ;
+- la version de Windows, les modèles de processeur et de carte graphique, la mémoire et la taille des écrans ;
+- tes réglages Crosshair Patch (les codes cadeaux sont masqués) ;
+- les noms et tailles des fichiers de l'appli ;
+- ce journal.
+
+Le nom de ton compte Windows et celui de ton PC sont remplacés par `<user>` et `<pc>`. Jamais de mot de passe, d'infos de paiement, de fichiers perso ni rien du jeu. Tu reçois un code court (R-XXXXXX) à donner au développeur.
 
 **Paiement avec Stripe (Apple Pay, Google Pay, BLIK..., depuis la 1.5.9) :** seulement si tu choisis ce moyen de paiement, la page de paiement est gérée par Stripe, qui reçoit ton e-mail et tes informations de paiement selon sa propre politique (https://stripe.com/privacy) ; on ne voit jamais ta carte ni ton compte bancaire. Notre serveur de licences (Cloudflare, Europe) garde ton e-mail (pour t'aider si tu changes de PC ou demandes un remboursement), ton offre (à vie ou mensuelle), les références de paiement Stripe et une **empreinte de ton PC** : un code à sens unique calculé à partir d'un identifiant Windows, pour que ta licence Pro ne marche que sur ton PC (impossible de retrouver l'identifiant à partir de ce code). Pour bloquer les abus, il compte aussi les requêtes par adresse IP pendant quelques minutes, sous une forme brouillée, effacée au bout de 24 heures maximum. Les achats faits par le Microsoft Store n'envoient rien à Stripe.
 
