@@ -1,6 +1,141 @@
 {
   "Versions": [
     {
+      "Version": "1.8.0",
+      "Items": [
+        {
+          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.8.0/resolution.png",
+          "Titre": {
+            "en": "Stretched resolution",
+            "fr": "Résolution étirée",
+            "es": "Resolución estirada",
+            "pt": "Resolução esticada",
+            "ru": "Растянутое разрешение",
+            "de": "Gestreckte Auflösung",
+            "pl": "Rozciągnięta rozdzielczość",
+            "it": "Risoluzione allungata",
+            "tr": "Uzatılmış çözünürlük"
+          },
+          "Texte": {
+            "en": "Play in 1440x1080 or another stretched resolution: bigger enemies and more FPS. Your screen switches by itself when the game starts and goes back when it closes. Boost FPS > Resolution.",
+            "fr": "Joue en 1440x1080 ou une autre résolution étirée : ennemis plus gros et plus de FPS. Ton écran change tout seul quand le jeu démarre et revient quand il se ferme. Boost FPS > Résolution.",
+            "es": "Juega en 1440x1080 u otra resolución estirada: enemigos más grandes y más FPS. Tu pantalla cambia sola al abrir el juego y vuelve al cerrarlo. Boost FPS > Resolución.",
+            "pt": "Jogue em 1440x1080 ou outra resolução esticada: inimigos maiores e mais FPS. Sua tela muda sozinha quando o jogo abre e volta quando ele fecha. Boost FPS > Resolução.",
+            "ru": "Играй в 1440x1080 или другом растянутом разрешении: враги крупнее и больше FPS. Экран сам переключается при запуске игры и возвращается после её закрытия. Boost FPS > Разрешение.",
+            "de": "Spiele in 1440x1080 oder einer anderen gestreckten Auflösung: größere Gegner und mehr FPS. Dein Bildschirm wechselt beim Spielstart von selbst und beim Beenden zurück. Boost FPS > Auflösung.",
+            "pl": "Graj w 1440x1080 lub innej rozciągniętej rozdzielczości: więksi przeciwnicy i więcej FPS. Ekran sam się przełącza po uruchomieniu gry i wraca po jej zamknięciu. Boost FPS > Rozdzielczość.",
+            "it": "Gioca in 1440x1080 o un'altra risoluzione allungata: nemici più grandi e più FPS. Lo schermo cambia da solo quando parte il gioco e torna normale quando si chiude. Boost FPS > Risoluzione.",
+            "tr": "1440x1080 veya başka bir uzatılmış çözünürlükte oyna: daha büyük düşmanlar ve daha fazla FPS. Ekranın oyun açılınca kendiliğinden değişir, kapanınca geri döner. Boost FPS > Çözünürlük."
+          }
+        },
+        {
+          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.8.0/test-fps.png",
+          "Titre": {
+            "en": "FPS test in game",
+            "fr": "Test de FPS en jeu",
+            "es": "Prueba de FPS en el juego",
+            "pt": "Teste de FPS no jogo",
+            "ru": "Тест FPS в игре",
+            "de": "FPS-Test im Spiel",
+            "pl": "Test FPS w grze",
+            "it": "Test FPS in gioco",
+            "tr": "Oyun içi FPS testi"
+          },
+          "Texte": {
+            "en": "Start the FPS test and go back to your game: a countdown shows on top of the game, with a sound when it's done.",
+            "fr": "Lance le test de FPS et retourne dans ton jeu : un compte à rebours s'affiche par-dessus le jeu, avec un son à la fin.",
+            "es": "Inicia la prueba de FPS y vuelve a tu juego: aparece una cuenta atrás sobre el juego, con un sonido al terminar.",
+            "pt": "Inicie o teste de FPS e volte ao jogo: uma contagem regressiva aparece sobre o jogo, com um som no final.",
+            "ru": "Запусти тест FPS и вернись в игру: поверх игры появится обратный отсчёт, а в конце прозвучит сигнал.",
+            "de": "Starte den FPS-Test und geh zurück ins Spiel: Ein Countdown erscheint über dem Spiel, mit einem Ton am Ende.",
+            "pl": "Uruchom test FPS i wróć do gry: nad grą pojawi się odliczanie, a na końcu dźwięk.",
+            "it": "Avvia il test FPS e torna al gioco: un conto alla rovescia appare sopra il gioco, con un suono alla fine.",
+            "tr": "FPS testini başlat ve oyununa dön: oyunun üstünde bir geri sayım belirir, bitince bir ses çalar."
+          }
+        },
+        {
+          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.8.0/couleurs.png",
+          "Titre": {
+            "en": "Colours stay on",
+            "fr": "Les couleurs restent",
+            "es": "Los colores se quedan",
+            "pt": "As cores ficam",
+            "ru": "Цвета остаются",
+            "de": "Farben bleiben",
+            "pl": "Kolory zostają",
+            "it": "I colori restano",
+            "tr": "Renkler kalır"
+          },
+          "Texte": {
+            "en": "New option on the Colours page: keep your colours even after you close the app.",
+            "fr": "Nouvelle option dans la page Couleurs : garde tes couleurs même après avoir fermé l'appli.",
+            "es": "Nueva opción en la página Colores: conserva tus colores incluso después de cerrar la aplicación.",
+            "pt": "Nova opção na página Cores: mantenha suas cores mesmo depois de fechar o aplicativo.",
+            "ru": "Новая опция на странице «Цвета»: цвета сохраняются даже после закрытия приложения.",
+            "de": "Neue Option auf der Farben-Seite: Behalte deine Farben auch nach dem Schließen der App.",
+            "pl": "Nowa opcja na stronie Kolory: zachowaj swoje kolory nawet po zamknięciu aplikacji.",
+            "it": "Nuova opzione nella pagina Colori: mantieni i tuoi colori anche dopo aver chiuso l'app.",
+            "tr": "Renkler sayfasında yeni seçenek: uygulamayı kapattıktan sonra bile renklerini koru."
+          }
+        },
+        {
+          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.8.0/rapport.png",
+          "Titre": {
+            "en": "Report a problem",
+            "fr": "Signaler un problème",
+            "es": "Informar de un problema",
+            "pt": "Relatar um problema",
+            "ru": "Сообщить о проблеме",
+            "de": "Problem melden",
+            "pl": "Zgłoś problem",
+            "it": "Segnala un problema",
+            "tr": "Sorun bildir"
+          },
+          "Texte": {
+            "en": "Something doesn't work? Click Report a problem (ⓘ button) and send us the R- code: we see exactly what happened and can fix it fast.",
+            "fr": "Quelque chose ne marche pas ? Clique sur Signaler un problème (bouton ⓘ) et envoie-nous le code R- : on voit exactement ce qui s'est passé et on corrige vite.",
+            "es": "¿Algo no funciona? Pulsa Informar de un problema (botón ⓘ) y envíanos el código R-: vemos exactamente qué pasó y lo arreglamos rápido.",
+            "pt": "Algo não funciona? Clique em Relatar um problema (botão ⓘ) e envie o código R-: vemos exatamente o que aconteceu e corrigimos rápido.",
+            "ru": "Что-то не работает? Нажми «Сообщить о проблеме» (кнопка ⓘ) и пришли нам код R-: мы увидим, что случилось, и быстро исправим.",
+            "de": "Etwas funktioniert nicht? Klicke auf Problem melden (ⓘ-Taste) und schick uns den R-Code: Wir sehen genau, was passiert ist, und beheben es schnell.",
+            "pl": "Coś nie działa? Kliknij Zgłoś problem (przycisk ⓘ) i wyślij nam kod R-: zobaczymy dokładnie, co się stało, i szybko to naprawimy.",
+            "it": "Qualcosa non funziona? Clicca su Segnala un problema (pulsante ⓘ) e inviaci il codice R-: vediamo esattamente cosa è successo e lo sistemiamo in fretta.",
+            "tr": "Bir şey çalışmıyor mu? Sorun bildir'e (ⓘ düğmesi) tıkla ve bize R- kodunu gönder: ne olduğunu tam olarak görür, hızla düzeltiriz."
+          }
+        }
+      ]
+    },
+    {
+      "Version": "1.7.1",
+      "Items": [
+        {
+          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.7.1/game-bar.png",
+          "Titre": {
+            "en": "Xbox Game Bar crosshair",
+            "fr": "Viseur Xbox Game Bar",
+            "es": "Mira de Xbox Game Bar",
+            "pt": "Mira da Xbox Game Bar",
+            "ru": "Прицел Xbox Game Bar",
+            "de": "Xbox Game Bar-Fadenkreuz",
+            "pl": "Celownik Xbox Game Bar",
+            "it": "Mirino Xbox Game Bar",
+            "tr": "Xbox Game Bar nişangâhı"
+          },
+          "Texte": {
+            "en": "The crosshair widget opens and recenters again. Pick Game Bar widget under Fullscreen games, pin it, and enable click-through. You can then quit the desktop app.",
+            "fr": "Le widget de viseur s’ouvre et se recentre à nouveau. Dans Jeux en plein écran, choisis Widget Game Bar, épingle-le et active le mode clic. Tu peux ensuite quitter l’appli.",
+            "es": "El widget de mira vuelve a abrirse y centrarse. En Juegos en pantalla completa, elige el widget de Game Bar, ánclalo y deja pasar los clics. Luego puedes cerrar la aplicación.",
+            "pt": "O widget de mira volta a abrir e centralizar. Em Jogos em tela cheia, escolha o widget da Game Bar, fixe-o e deixe os cliques passarem. Depois você pode fechar o aplicativo.",
+            "ru": "Виджет прицела снова открывается и центрируется. В разделе полноэкранных игр выбери виджет Game Bar, закрепи его и включи пропуск щелчков. После этого приложение можно закрыть.",
+            "de": "Das Fadenkreuz-Widget öffnet sich wieder und wird zentriert. Wähle unter Vollbildspiele das Game Bar-Widget, hefte es an und aktiviere Durchklicken. Danach kannst du die App beenden.",
+            "pl": "Widżet celownika znów się otwiera i centruje. W grach pełnoekranowych wybierz widżet Game Bar, przypnij go i włącz klikanie przez widżet. Potem możesz zamknąć aplikację.",
+            "it": "Il widget del mirino si apre e si centra di nuovo. In Giochi a schermo intero, scegli il widget Game Bar, fissalo e abilita il passaggio dei clic. Poi puoi chiudere l’app.",
+            "tr": "Nişangâh bileşeni yeniden açılıp ortalanır. Tam ekran oyunlarda Game Bar bileşenini seç, sabitle ve tıklamaları oyuna geçir. Ardından uygulamayı kapatabilirsin."
+          }
+        }
+      ]
+    },
+    {
       "Version": "1.7.0",
       "Items": [
         {
