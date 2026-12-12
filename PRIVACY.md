@@ -7,6 +7,10 @@ Crosshair Patch shows a custom crosshair on top of your screen. It does not read
 ## What stays on your PC
 Your settings (chosen crosshair, colours, hotkeys, profiles) are saved only on your computer, in `%APPDATA%\CrosshairPatch`, and are deleted when you uninstall the app.
 
+The same goes for your **Session** history (since version 1.9.0): the last 400 games, with the date, the game, the setup used, the time played, the number of left clicks and the time spent aiming. To count them, the app only looks at the left and right mouse buttons, and only while the game's window is in front. It reads nothing inside the game. **Your clicks, your aiming time and this history are never sent.**
+
+The screenshot you can pick in **Best colour** is also analysed on your PC and never sent.
+
 ## Anonymous usage statistics
 Starting with version 1.3.0, the app sends **anonymous usage statistics** to understand what players use and what to improve:
 - app opened or closed, pages visited, crosshair chosen (for example "zero-two-anim.gif"), features turned on (scope, colour boost, crosshair per weapon...);
@@ -34,7 +38,17 @@ In the **Library** (same version), it also sends when you open the big view of a
 
 When you make a **setup image** (Share button), it sends that you opened it, copied it or opened its folder, and whether the card shows colours, an FPS result, a mouse rate and a mouse name. The names of your mouse and keyboard are read on your PC to be written on the image: they are **never sent**. It also sends whether you finished or skipped the welcome tour (and at which step), and when you turn click sounds or the Christmas theme on or off.
 
-In the **Optimizer** page (same version), it also sends: which settings you turned on or off and whether Windows permission was refused, how much space a cleaning freed (a size only, never file names), how many startup apps you turned off (never their names or paths), your FPS test results (average and 1% low) and the polling rate measured by the mouse test (a number in Hz).
+Starting with version 1.9.0, it also sends:
+- the style you pick (Classic, Hard, Chill) and its tint;
+- for **Session**: when you turn it on or off, when a session starts (the game's program name, whether a setup is loaded and whether the boost is on) and when it ends (the length in minutes, nothing else);
+- for the **FPS proof**: the average FPS of each measurement, the difference in percent, and whether you shared the result;
+- for **sharing**: that you opened the Share window, copied a setup code, used a friend's setup code (only its style and whether it has colours, never the code or its name), or made or saved a clip;
+- for **Best colour**: that you opened it, and the score of the colour you applied;
+- that you opened the support window (from where and which topic) or sent a message: its topic, how many images, and whether a report or an email address is attached (never the message or the address themselves), and the way to pay you picked (Microsoft Store or card).
+
+**Image, clip and setup code:** the image and the 6-second clip are made on your PC. They can show the model of your mouse, keyboard and graphics card, and your FPS. The app writes them only on the file you create; making it sends none of these models. Who gets the file is up to you. A **setup code** (CS-...) contains only your crosshair, your colours, the firing animation, the app style and the name you gave the setup.
+
+In the **Optimizer** page (since version 1.7.0), it also sends: which settings you turned on or off and whether Windows permission was refused, how much space a cleaning freed (a size only, never file names), how many startup apps you turned off (never their names or paths), your FPS test results (average and 1% low) and the polling rate measured by the mouse test (a number in Hz).
 
 Each installation gets a **random identifier** that is not linked to you. The app **never** sends your name, email address, Microsoft account details (except the anonymous ID described in "Microsoft account sign-in", only if you sign in), computer name, files, IP address, or anything from inside the game you play (only its name, see above). Purchases are handled by the Microsoft Store or, if you choose another way to pay, by Stripe (see below): the app never sees your payment details.
 
@@ -78,8 +92,16 @@ Starting with version 1.5.2, when you save a crosshair in the Builder with **"Sh
 ## Downloading the library
 The Community library (crosshair list, images, what's new) is downloaded from GitHub. From version 1.8.2, if GitHub does not answer, the app downloads the same public files from crosshairpatch.com (hosted by Cloudflare). As with any website, the host sees your IP address during the download; we do not record it.
 
+## Contacting support
+Only if you write to us: the form on crosshairpatch.com, an email to contact@crosshairpatch.com, or the support window of the app (since version 1.9.0). Our support server (Cloudflare) then keeps:
+- your message, its topic, our answers and the screenshots you add;
+- your **email address**, if you give it or write by email, only to answer you;
+- your language and, from the app, its version, whether you have Pro and, if you leave the option on, the technical report described in "Send a report".
+
+To answer faster, messages, screenshots and technical reports can be read and answered with the help of an AI assistant (Claude, by Anthropic); it is not given your email address separately, and a human takes over when needed. Screenshots are deleted after **60 days** and conversations after **6 months** without activity. Ask us to delete them sooner if you want. Please never send a password or card number. To block abuse, requests are counted with a scrambled (hashed) form of the IP address, deleted after a day or two.
+
 ## Contact
-Questions or a request about your data: open an issue at https://github.com/crosshair-patch/community/issues
+Questions or a request about your data: contact@crosshairpatch.com or https://crosshairpatch.com/support/
 
 ---
 
@@ -87,7 +109,7 @@ Questions or a request about your data: open an issue at https://github.com/cros
 
 Crosshair Patch affiche un viseur personnalisé par-dessus ton écran. Il ne lit ni ne modifie aucun jeu.
 
-**Ce qui reste sur ton PC :** tes réglages (viseur, couleurs, raccourcis, profils) sont enregistrés uniquement sur ton ordinateur (`%APPDATA%\CrosshairPatch`) et supprimés à la désinstallation.
+**Ce qui reste sur ton PC :** tes réglages (viseur, couleurs, raccourcis, profils) sont enregistrés uniquement sur ton ordinateur (`%APPDATA%\CrosshairPatch`) et supprimés à la désinstallation. C'est pareil pour l'historique de **Session** (depuis la 1.9.0) : les 400 dernières parties, avec la date, le jeu, le setup utilisé, le temps de jeu, le nombre de clics gauches et le temps passé à viser. Pour les compter, l'appli regarde seulement les boutons gauche et droit de la souris, et seulement quand la fenêtre du jeu est devant. Elle ne lit rien dans le jeu. **Tes clics, ton temps de visée et cet historique ne sont jamais envoyés.** La capture que tu peux choisir dans **Meilleure couleur** est aussi analysée sur ton PC et jamais envoyée.
 
 **Statistiques d'utilisation anonymes (depuis la 1.3.0) :**
 - pages visitées, viseur choisi et fonctions utilisées ;
@@ -100,7 +122,10 @@ Crosshair Patch affiche un viseur personnalisé par-dessus ton écran. Il ne lit
 - **Joueurs par viseur** : depuis la version 1.7.0, la liste publique des viseurs de la communauté indique combien de joueurs utilisent chaque viseur. C'est un total de joueurs différents sur les 30 derniers jours, calculé à partir des statistiques ci-dessus (le viseur choisi). Seul ce total est publié, jamais qui utilise quel viseur.
 - quand tu crées une **image de ton setup** (bouton Partager) : que tu l'as ouverte, copiée ou que tu as ouvert son dossier, et si la carte montre des couleurs, un résultat de FPS, une fréquence de souris et un nom de souris. Les noms de ta souris et de ton clavier sont lus sur ton PC pour être écrits sur l'image : ils ne sont **jamais envoyés** ;
 - si tu as terminé ou passé la visite de bienvenue (et à quelle étape), et quand tu actives ou coupes les sons de clic ou le thème de Noël ;
-- dans la page **Optimiseur** (même version) : les réglages que tu actives ou coupes et si l'autorisation de Windows a été refusée, la place libérée par un nettoyage (une taille seulement, jamais de noms de fichiers), le nombre d'applis de démarrage coupées (jamais leurs noms ni leurs chemins), les résultats du test de FPS (moyenne et 1 % low) et le polling rate mesuré par le test de souris (un nombre en Hz).
+- dans la page **Optimiseur** (depuis la 1.7.0) : les réglages que tu actives ou coupes et si l'autorisation de Windows a été refusée, la place libérée par un nettoyage (une taille seulement, jamais de noms de fichiers), le nombre d'applis de démarrage coupées (jamais leurs noms ni leurs chemins), les résultats du test de FPS (moyenne et 1 % low) et le polling rate mesuré par le test de souris (un nombre en Hz) ;
+- depuis la version 1.9.0 : le style choisi (Classique, Hard, Chill) et sa teinte ; pour **Session**, quand tu l'actives ou la coupes, le début d'une session (le nom du programme du jeu, si un setup est chargé et si le boost est activé) et sa fin (la durée en minutes, rien d'autre) ; pour la **Preuve FPS**, la moyenne de FPS de chaque mesure, l'écart en pourcentage et si tu as partagé le résultat ; pour le **partage**, que tu as ouvert la fenêtre Partager, copié un code de setup, utilisé celui d'un ami (seulement son style et s'il contient des couleurs, jamais le code ni son nom), créé ou enregistré un clip ; pour **Meilleure couleur**, que tu l'as ouverte et le score de la couleur posée ; que tu as ouvert la fenêtre de support (depuis où et pour quel sujet) ou envoyé un message : son sujet, le nombre d'images et s'il y a un rapport ou une adresse e-mail (jamais le message ni l'adresse), et le moyen de paiement choisi (Microsoft Store ou carte).
+
+**Image, clip et code de setup (depuis la 1.9.0) :** l'image et le clip de 6 secondes sont fabriqués sur ton PC. Ils peuvent montrer le modèle de ta souris, de ton clavier et de ta carte graphique, et tes FPS. L'appli les écrit seulement sur le fichier que tu crées ; le fabriquer n'envoie aucun de ces modèles. C'est toi qui décides à qui tu donnes ce fichier. Un **code de setup** (CS-...) contient seulement ton viseur, tes couleurs, l'animation de tir, le style de l'appli et le nom que tu as donné au setup.
 
 Chaque installation reçoit un **identifiant aléatoire** qui n'est pas lié à toi. Jamais de nom, d'e-mail, d'infos de ton compte Microsoft (sauf l'identifiant anonyme décrit dans « Connexion avec un compte Microsoft », seulement si tu te connectes), de nom de PC, de fichiers, d'adresse IP, ni rien de ce qui se passe dans le jeu (seulement son nom, voir plus haut). Les paiements sont gérés par le Microsoft Store ou, si tu choisis un autre moyen de paiement, par Stripe (voir plus bas).
 
@@ -128,4 +153,11 @@ Le nom de ton compte Windows et celui de ton PC sont remplacés par `<user>` et 
 
 **Téléchargement de la bibliothèque :** la bibliothèque Communauté (liste des viseurs, images, nouveautés) est téléchargée depuis GitHub. Depuis la 1.8.2, si GitHub ne répond pas, l'appli télécharge les mêmes fichiers publics depuis crosshairpatch.com (hébergé par Cloudflare). Comme pour tout site, l'hébergeur voit ton adresse IP pendant le téléchargement ; nous ne l'enregistrons pas.
 
-**Contact :** ouvre un ticket sur https://github.com/crosshair-patch/community/issues
+**Contacter le support :** seulement si tu nous écris : le formulaire de crosshairpatch.com, un e-mail à contact@crosshairpatch.com, ou la fenêtre de support de l'appli (depuis la 1.9.0). Notre serveur de support (Cloudflare) garde alors :
+- ton message, son sujet, nos réponses et les captures que tu ajoutes ;
+- ton **adresse e-mail**, si tu la donnes ou si tu écris par e-mail, seulement pour te répondre ;
+- ta langue et, depuis l'appli, sa version, si tu as la Pro et, si tu laisses l'option activée, le rapport technique décrit dans « Envoyer un rapport ».
+
+Pour répondre plus vite, les messages, captures et rapports techniques peuvent être lus et traités avec l'aide d'un assistant IA (Claude, d'Anthropic) ; ton adresse e-mail ne lui est pas transmise à part, et un humain prend le relais quand il faut. Les captures sont effacées après **60 jours** et les conversations après **6 mois** sans activité. Tu peux demander à les effacer plus tôt. N'envoie jamais de mot de passe ni de numéro de carte. Pour bloquer les abus, les demandes sont comptées avec une forme brouillée de l'adresse IP, effacée au bout d'un jour ou deux.
+
+**Contact :** contact@crosshairpatch.com ou https://crosshairpatch.com/support/
