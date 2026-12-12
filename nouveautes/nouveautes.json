@@ -1,6 +1,137 @@
 {
   "Versions": [
     {
+      "Version": "1.9.0",
+      "Items": [
+        {
+          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.9.0/styles.png",
+          "Titre": {
+            "en": "Three styles, one click",
+            "fr": "Trois styles, un clic",
+            "es": "Tres estilos, un clic",
+            "pt": "Três estilos, um clique",
+            "ru": "Три стиля в один клик",
+            "de": "Drei Styles, ein Klick",
+            "pl": "Trzy style, jedno kliknięcie",
+            "it": "Tre stili, un clic",
+            "tr": "Üç stil, tek tık"
+          },
+          "Texte": {
+            "en": "The app has a new look, and you choose it. Classic: dark and clean. Hard: night and neon. Chill: bright and calm. Switch at the top of the window, any time. Free.",
+            "fr": "L'appli a un nouveau look, et c'est toi qui choisis. Classique : sombre et net. Hard : la nuit et les néons. Chill : clair et calme. Change quand tu veux, en haut de la fenêtre. Gratuit.",
+            "es": "La aplicación tiene un nuevo look y lo eliges tú. Clásico: oscuro y limpio. Hard: noche y neón. Chill: claro y tranquilo. Cambia cuando quieras, arriba en la ventana. Gratis.",
+            "pt": "O aplicativo tem um novo visual, e é você quem escolhe. Clássico: escuro e limpo. Hard: noite e neon. Chill: claro e calmo. Troque quando quiser, no topo da janela. Grátis.",
+            "ru": "У приложения новый вид, и выбираешь его ты. Классика: тёмный и чёткий. Hard: ночь и неон. Chill: светлый и спокойный. Меняй когда угодно в верхней части окна. Бесплатно.",
+            "de": "Die App hat einen neuen Look, und du wählst ihn. Klassisch: dunkel und klar. Hard: Nacht und Neon. Chill: hell und ruhig. Wechsle jederzeit oben im Fenster. Kostenlos.",
+            "pl": "Aplikacja ma nowy wygląd, a wybierasz go ty. Klasyczny: ciemny i czysty. Hard: noc i neony. Chill: jasny i spokojny. Zmieniaj, kiedy chcesz, u góry okna. Za darmo.",
+            "it": "L'app ha un nuovo look e lo scegli tu. Classico: scuro e pulito. Hard: notte e neon. Chill: chiaro e tranquillo. Cambia quando vuoi, in alto nella finestra. Gratis.",
+            "tr": "Uygulamanın yeni bir görünümü var ve onu sen seçiyorsun. Klasik: koyu ve net. Hard: gece ve neon. Chill: açık ve sakin. İstediğin an pencerenin üstünden değiştir. Ücretsiz."
+          }
+        },
+        {
+          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.9.0/session.png",
+          "Titre": {
+            "en": "Session: just start your game",
+            "fr": "Session : lance juste ton jeu",
+            "es": "Session: solo abre tu juego",
+            "pt": "Session: é só abrir o jogo",
+            "ru": "Session: просто запусти игру",
+            "de": "Session: Starte einfach dein Spiel",
+            "pl": "Session: po prostu włącz grę",
+            "it": "Session: avvia solo il gioco",
+            "tr": "Session: sadece oyununu aç"
+          },
+          "Texte": {
+            "en": "The app loads your setup and your boost by itself, then puts everything back when you quit. At the end you see your time played, your clicks and your time aiming. (Pro)",
+            "fr": "L'appli met ton setup et ton boost toute seule, puis remet tout comme avant quand tu quittes. À la fin, tu vois ton temps de jeu, tes clics et ton temps à viser. (Pro)",
+            "es": "La aplicación pone tu setup y tu boost sola, y lo deja todo como antes cuando sales. Al final ves tu tiempo de juego, tus clics y tu tiempo apuntando. (Pro)",
+            "pt": "O aplicativo ativa seu setup e seu boost sozinho e deixa tudo como antes quando você sai. No final, você vê seu tempo de jogo, seus cliques e seu tempo mirando. (Pro)",
+            "ru": "Приложение само включает твой сетап и буст, а после выхода из игры возвращает всё как было. В конце ты видишь время в игре, клики и время прицеливания. (Pro)",
+            "de": "Die App lädt dein Setup und deinen Boost von selbst und stellt beim Beenden alles wieder her. Am Ende siehst du Spielzeit, Klicks und Zielzeit. (Pro)",
+            "pl": "Aplikacja sama włącza twój setup i boost, a po wyjściu z gry przywraca wszystko. Na końcu widzisz czas gry, kliknięcia i czas celowania. (Pro)",
+            "it": "L'app attiva da sola il tuo setup e il boost, poi rimette tutto com'era quando esci. Alla fine vedi il tempo di gioco, i clic e il tempo di mira. (Pro)",
+            "tr": "Uygulama setup'ını ve boost'unu kendisi açar, oyundan çıkınca her şeyi eski haline getirir. Sonunda oyun süreni, tıklamalarını ve nişan alma süreni görürsün. (Pro)"
+          }
+        },
+        {
+          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.9.0/partager.png",
+          "Titre": {
+            "en": "Share your whole setup",
+            "fr": "Partage tout ton setup",
+            "es": "Comparte todo tu setup",
+            "pt": "Compartilhe seu setup inteiro",
+            "ru": "Поделись всем сетапом",
+            "de": "Teile dein ganzes Setup",
+            "pl": "Udostępnij cały setup",
+            "it": "Condividi tutto il tuo setup",
+            "tr": "Tüm setup'ını paylaş"
+          },
+          "Texte": {
+            "en": "One code for your crosshair, your colours and your style. Or let the app make an image, or a 6-second vertical clip you can download and post on TikTok.",
+            "fr": "Un seul code pour ton viseur, tes couleurs et ton style. Ou laisse l'appli faire une image, ou un clip vertical de 6 secondes à télécharger et à poster sur TikTok.",
+            "es": "Un solo código para tu mira, tus colores y tu estilo. O deja que la aplicación cree una imagen, o un clip vertical de 6 segundos para descargar y subir a TikTok.",
+            "pt": "Um só código para sua mira, suas cores e seu estilo. Ou deixe o aplicativo criar uma imagem, ou um clipe vertical de 6 segundos para baixar e postar no TikTok.",
+            "ru": "Один код для прицела, цветов и стиля. Или пусть приложение сделает картинку либо вертикальный клип на 6 секунд: скачай его и выложи в TikTok.",
+            "de": "Ein Code für dein Fadenkreuz, deine Farben und deinen Style. Oder lass die App ein Bild machen, oder einen 6-Sekunden-Clip im Hochformat zum Herunterladen und Posten auf TikTok.",
+            "pl": "Jeden kod na celownik, kolory i styl. Albo niech aplikacja zrobi obrazek lub pionowy klip 6 sekund, który pobierzesz i wrzucisz na TikToka.",
+            "it": "Un solo codice per il mirino, i colori e lo stile. Oppure fai creare all'app un'immagine, o una clip verticale di 6 secondi da scaricare e pubblicare su TikTok.",
+            "tr": "Nişangâhın, renklerin ve stilin için tek kod. Ya da uygulama senin için bir görsel veya indirip TikTok'ta paylaşabileceğin 6 saniyelik dikey bir klip hazırlasın."
+          }
+        },
+        {
+          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.9.0/preuve-fps.png",
+          "Titre": {
+            "en": "Does the boost work? See it",
+            "fr": "Le boost marche ? Vérifie",
+            "es": "¿Funciona el boost? Míralo",
+            "pt": "O boost funciona? Confira",
+            "ru": "Буст работает? Проверь",
+            "de": "Wirkt der Boost? Sieh nach",
+            "pl": "Czy boost działa? Sprawdź",
+            "it": "Il boost funziona? Verifica",
+            "tr": "Boost işe yarıyor mu? Gör"
+          },
+          "Texte": {
+            "en": "The app measures your FPS in your game without the boost, then with it, and shows both curves. If it changes nothing on your PC, it tells you. Boost FPS > FPS test. (Pro)",
+            "fr": "L'appli mesure tes FPS dans ton jeu sans le boost, puis avec, et te montre les deux courbes. Si ça ne change rien sur ton PC, elle te le dit. Boost FPS > Test de FPS. (Pro)",
+            "es": "La aplicación mide tus FPS en tu juego sin el boost y luego con él, y te muestra las dos curvas. Si no cambia nada en tu PC, te lo dice. Boost FPS > Prueba de FPS. (Pro)",
+            "pt": "O aplicativo mede seus FPS no jogo sem o boost e depois com ele, e mostra as duas curvas. Se não mudar nada no seu PC, ele avisa. Boost FPS > Teste de FPS. (Pro)",
+            "ru": "Приложение измеряет FPS в твоей игре без буста, потом с ним, и показывает обе кривые. Если на твоём ПК ничего не изменилось, оно так и скажет. Boost FPS > Тест FPS. (Pro)",
+            "de": "Die App misst deine FPS im Spiel erst ohne, dann mit Boost und zeigt dir beide Kurven. Ändert sich auf deinem PC nichts, sagt sie es dir. Boost FPS > FPS-Test. (Pro)",
+            "pl": "Aplikacja mierzy FPS w twojej grze bez boosta, potem z nim, i pokazuje obie krzywe. Jeśli na twoim PC nic się nie zmienia, powie ci to. Boost FPS > Test FPS. (Pro)",
+            "it": "L'app misura i tuoi FPS in gioco senza il boost, poi con il boost, e ti mostra le due curve. Se sul tuo PC non cambia nulla, te lo dice. Boost FPS > Test FPS. (Pro)",
+            "tr": "Uygulama oyununda FPS'ini önce boost olmadan, sonra boost ile ölçer ve iki eğriyi de gösterir. PC'nde hiçbir şey değişmiyorsa bunu söyler. Boost FPS > FPS testi. (Pro)"
+          }
+        },
+        {
+          "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.9.0/support.png",
+          "Titre": {
+            "en": "Need help? Write to us",
+            "fr": "Besoin d'aide ? Écris-nous",
+            "es": "¿Necesitas ayuda? Escríbenos",
+            "pt": "Precisa de ajuda? Escreva",
+            "ru": "Нужна помощь? Напиши нам",
+            "de": "Hilfe nötig? Schreib uns",
+            "pl": "Potrzebujesz pomocy? Napisz",
+            "it": "Serve aiuto? Scrivici",
+            "tr": "Yardım mı lazım? Bize yaz"
+          },
+          "Texte": {
+            "en": "New Contact support button, at the bottom left. Tell us what's wrong and add a screenshot: you get the answer in the app, and by email too if you want.",
+            "fr": "Nouveau bouton Contacter le support, en bas à gauche. Dis-nous ce qui ne va pas et ajoute une capture d'écran : tu reçois la réponse dans l'appli, et par e-mail si tu veux.",
+            "es": "Nuevo botón Contactar con soporte, abajo a la izquierda. Cuéntanos qué pasa y añade una captura: recibes la respuesta en la aplicación, y también por correo si quieres.",
+            "pt": "Novo botão Falar com o suporte, embaixo à esquerda. Conte o que houve e adicione uma captura de tela: você recebe a resposta no aplicativo, e por e-mail também se quiser.",
+            "ru": "Новая кнопка «Написать в поддержку» слева внизу. Расскажи, что не так, и добавь скриншот: ответ придёт в приложение, а если хочешь, то и на почту.",
+            "de": "Neuer Button „Support kontaktieren“ unten links. Sag uns, was los ist, und füge einen Screenshot hinzu: Die Antwort kommt in der App und auf Wunsch auch per E-Mail.",
+            "pl": "Nowy przycisk Napisz do pomocy, na dole po lewej. Opisz problem i dodaj zrzut ekranu: odpowiedź dostaniesz w aplikacji, a jeśli chcesz, także e-mailem.",
+            "it": "Nuovo pulsante Contatta l'assistenza, in basso a sinistra. Dicci cosa non va e aggiungi uno screenshot: ricevi la risposta nell'app e, se vuoi, anche via email.",
+            "tr": "Sol altta yeni Desteğe yaz düğmesi. Sorunu anlat ve ekran görüntüsü ekle: cevap uygulamaya gelir, istersen e-postana da."
+          }
+        }
+      ]
+    },
+    { "Version": "1.8.2", "Items": [] },
+    {
       "Version": "1.8.1",
       "Items": [
         {
