@@ -1,8 +1,8 @@
 # Crosshair Patch – Privacy policy
 
-_Last updated: December 12, 2026_
+_Last updated: December 13, 2026_
 
-Crosshair Patch shows a custom crosshair on top of your screen. It does not read or modify any game.
+Crosshair Patch shows a custom crosshair on top of your screen. It does not read the memory of any game. From version 1.9.1, one optional tool, **light graphics for Rob Run**, edits your own Rob Run settings file on your PC, only if you turn it on; the file is never sent.
 
 ## What stays on your PC
 Your settings (chosen crosshair, colours, hotkeys, profiles) are saved only on your computer, in `%APPDATA%\CrosshairPatch`, and are deleted when you uninstall the app.
@@ -18,9 +18,9 @@ Starting with version 1.3.0, the app sends **anonymous usage statistics** to und
 - technical context: app version, language, country (from your Windows region setting), Windows version and screen resolution, and whether the app was installed from the Microsoft Store.
 
 Starting with version 1.5.5, it also sends:
-- the **name of the fullscreen game** in front while Crosshair Patch runs (for example "Valorant"), so we know which games to support first. Only the program's name: never anything from inside the game. Browsers, video players and common apps are never reported;
+- the **name of the fullscreen game** in front while Crosshair Patch runs (for example "Valorant"), so we know which games to support first. Only the program's name: never anything from inside the game. Known browsers, video players and everyday apps are ignored;
 - the words typed in the **library search box** and the number of results, so we can add the crosshairs players look for;
-- **crash reports**: the type of error and where it happened in the app's code, nothing else;
+- **crash reports**: the type of error and where it happened in the app's code (plus, from version 1.9.1 and only when graphics memory runs out, the memory figures listed below);
 - whether the Xbox Game Bar widget is installed and pinned, and how long the Pro screen stayed open.
 - for a Pro subscription: the date the current period ends (free trial or paid month), so we know whether a subscription is in its free trial or paid. Never any payment details.
 
@@ -46,6 +46,15 @@ Starting with version 1.9.0, it also sends:
 - for **Best colour**: that you opened it, and the score of the colour you applied;
 - that you opened the support window (from where and which topic) or sent a message: its topic, how many images, and whether a report or an email address is attached (never the message or the address themselves), and the way to pay you picked (Microsoft Store or card).
 
+Starting with version 1.9.1, when you finish an **FPS test** (before and after), the result also comes with: the lowest FPS, what you tested, which FPS settings were on, the game's program name, and the type of PC: graphics card and processor models, number of cores, amount of memory, laptop or desktop, and Windows version. This shows which settings really help, and on which PCs. Never a serial number, a PC name or a file name. It also sends when you turn **light graphics** for Rob Run on or off, the brand of your graphics card, and the error if it failed.
+
+Also from version 1.9.1, it sends:
+- once each time the app starts: **how long the app took to open** (rounded to a tenth of a second), the **amount of memory of your PC** (rounded, in GB) and the **Windows display scale** (for example 125 %), so we know on which PCs the app is slow or too small;
+- when an FPS test fails: the reason, as one word from a fixed list (for example "permission refused");
+- when the app closes: how it was closed (Quit button, menu, required update or Windows);
+- when the Xbox Game Bar widget is really pinned, and the crosshair display mode;
+- with a crash report caused by a lack of graphics memory: how many drawing objects and how much memory the app was using, and how full your PC's memory was (in percent).
+
 **Image, clip and setup code:** the image and the 6-second clip are made on your PC. They can show the model of your mouse, keyboard and graphics card, and your FPS. The app writes them only on the file you create; making it sends none of these models. Who gets the file is up to you. A **setup code** (CS-...) contains only your crosshair, your colours, the firing animation, the app style and the name you gave the setup.
 
 In the **Optimizer** page (since version 1.7.0), it also sends: which settings you turned on or off and whether Windows permission was refused, how much space a cleaning freed (a size only, never file names), how many startup apps you turned off (never their names or paths), your FPS test results (average and 1% low) and the polling rate measured by the mouse test (a number in Hz).
@@ -62,7 +71,8 @@ Starting with version 1.8.0, the app keeps a **local activity log** on your PC (
 - the app version, your Pro status and language;
 - Windows version, processor and graphics card models, memory, screen sizes;
 - your Crosshair Patch settings (gift codes are hidden);
-- the names and sizes of the app's own data files;
+- the names and sizes of the app's own data files, and the content of the small ones that store your FPS boost, graphics, optimizer and FPS test settings;
+- the random number your usage stats are sent under, so the developer can match the report with them;
 - that activity log.
 
 Your Windows account name and PC name are replaced by `<user>` and `<pc>`. It never contains passwords, payment details, your files or anything from the game. You get a short code (R-XXXXXX) to give to the developer. Reports are kept like the other statistics and only used for support.
@@ -74,6 +84,8 @@ Starting with version 1.5.9, you can also buy Pro through **Stripe** instead of 
 - to block abuse, the server also counts requests per IP address for a few minutes, using a scrambled (hashed) form of the address, deleted after 24 hours at most.
 
 Purchases made through the Microsoft Store are not concerned and send nothing to Stripe.
+
+From version 1.9.1: each time you open the Pro screen, and also when the app starts if you already bought or linked Pro on the website, the app asks our licence server whether this PC already has a purchase, so you never pay twice. It sends only the fingerprint of your PC (a one-way code, not your name or files). If there is no purchase, the server does not keep it. After you open the website payment page, the app keeps asking for up to 24 hours, until your payment arrives. If the main address of this server does not answer, the app asks the same server through crosshairpatch.com. The server also tells the app whether this PC or its linked account already had free days, so the app only offers a free trial to players who can have one.
 
 ## Microsoft account sign-in (optional, since 1.8.1)
 Only if you click **"Sign in with Microsoft"** (to keep Pro bought on the website on your PCs). The sign-in happens on Microsoft's own page in your browser; the app never sees your password. It asks only for the `openid` permission: **no email address, no name, no access to your account**. Microsoft gives back an anonymous identifier for this app; our licence server (Cloudflare, Europe) only stores a **one-way hash** of it, linked to the fingerprints of up to 3 of your PCs (see "Paying with Stripe") and to your website purchases. "Unlink this PC" in the app removes the link for that PC.
@@ -107,7 +119,7 @@ Questions or a request about your data: contact@crosshairpatch.com or https://cr
 
 # Crosshair Patch – Politique de confidentialité (FR)
 
-Crosshair Patch affiche un viseur personnalisé par-dessus ton écran. Il ne lit ni ne modifie aucun jeu.
+Crosshair Patch affiche un viseur personnalisé par-dessus ton écran. Il ne lit la mémoire d'aucun jeu. Depuis la version 1.9.1, un outil en option, les **graphismes légers pour Rob Run**, modifie ton propre fichier de réglages Rob Run sur ton PC, seulement si tu l'actives ; ce fichier n'est jamais envoyé.
 
 **Ce qui reste sur ton PC :** tes réglages (viseur, couleurs, raccourcis, profils) sont enregistrés uniquement sur ton ordinateur (`%APPDATA%\CrosshairPatch`) et supprimés à la désinstallation. C'est pareil pour l'historique de **Session** (depuis la 1.9.0) : les 400 dernières parties, avec la date, le jeu, le setup utilisé, le temps de jeu, le nombre de clics gauches et le temps passé à viser. Pour les compter, l'appli regarde seulement les boutons gauche et droit de la souris, et seulement quand la fenêtre du jeu est devant. Elle ne lit rien dans le jeu. **Ton temps de jeu, tes clics, ton temps de visée et cet historique ne sont jamais envoyés.** La capture que tu peux choisir dans **Meilleure couleur** est aussi analysée sur ton PC et jamais envoyée.
 
@@ -115,7 +127,7 @@ Crosshair Patch affiche un viseur personnalisé par-dessus ton écran. Il ne lit
 - pages visitées, viseur choisi et fonctions utilisées ;
 - affichage de l'écran Pro et résultat d'une tentative d'achat ;
 - version, langue, pays (réglage régional de Windows), version de Windows, résolution d'écran ;
-- depuis la 1.5.5 : le **nom du jeu en plein écran** au premier plan (par exemple « Valorant », jamais rien de ce qui se passe dans le jeu ; jamais les navigateurs, lecteurs vidéo et logiciels courants), les mots tapés dans la **recherche de la bibliothèque** avec le nombre de résultats, les **rapports de plantage** (type d'erreur et endroit dans le code), l'état du widget Xbox Game Bar, le temps passé sur l'écran Pro et, pour un abonnement Pro, la date de fin de la période en cours (essai gratuit ou mois payé), jamais tes informations de paiement ;
+- depuis la 1.5.5 : le **nom du jeu en plein écran** au premier plan (par exemple « Valorant », jamais rien de ce qui se passe dans le jeu ; les navigateurs, lecteurs vidéo et logiciels courants connus sont ignorés), les mots tapés dans la **recherche de la bibliothèque** avec le nombre de résultats, les **rapports de plantage** (type d'erreur et endroit dans le code ; depuis la 1.9.1, seulement quand la mémoire graphique manque, aussi les chiffres de mémoire décrits plus bas), l'état du widget Xbox Game Bar, le temps passé sur l'écran Pro et, pour un abonnement Pro, la date de fin de la période en cours (essai gratuit ou mois payé), jamais tes informations de paiement ;
 - depuis la 1.6.0 : les demandes d'avis affichées, la proposition d'un autre moyen de paiement après un achat pas terminé, les **erreurs rattrapées** par l'appli (type, endroit dans le code et message, sans aucun chemin de fichier ou de dossier), le genre d'un code collé dans la recherche (viseur, couleurs, Pro ou invitation, jamais le code lui-même), l'utilisation de la fenêtre d'invitation et le nombre d'amis validés ;
 - depuis la version 1.7.0 : quand tu actives ou coupes le **Boost FPS**, le nom du programme du jeu, la **marque de ta carte graphique** (NVIDIA, AMD, Intel ou autre) et s'il y en a plusieurs, et les réglages du Boost appliqués ou refusés. Jamais le numéro de série de la carte ni rien qui identifie ton PC.
 - dans la **Bibliothèque** (même version) : l'ouverture de la grande vue d'un viseur, le clic sur le viseur du jour, et l'utilisation d'un viseur depuis la grande vue. Pour un viseur de la communauté dessiné par un joueur, le viseur choisi est désormais indiqué par son code public plutôt que par son nom.
@@ -124,6 +136,8 @@ Crosshair Patch affiche un viseur personnalisé par-dessus ton écran. Il ne lit
 - si tu as terminé ou passé la visite de bienvenue (et à quelle étape), et quand tu actives ou coupes les sons de clic ou le thème de Noël ;
 - dans la page **Optimiseur** (depuis la 1.7.0) : les réglages que tu actives ou coupes et si l'autorisation de Windows a été refusée, la place libérée par un nettoyage (une taille seulement, jamais de noms de fichiers), le nombre d'applis de démarrage coupées (jamais leurs noms ni leurs chemins), les résultats du test de FPS (moyenne et 1 % low) et le polling rate mesuré par le test de souris (un nombre en Hz) ;
 - depuis la version 1.9.0 : le style choisi (Classique, Hard, Chill) et sa teinte ; pour **Session**, quand tu l'actives ou la coupes et le début d'une session (le nom du programme du jeu, si un setup est chargé et si le boost est activé), jamais ton temps de jeu ; pour la **Preuve FPS**, la moyenne de FPS de chaque mesure, l'écart en pourcentage et si tu as partagé le résultat ; pour le **partage**, que tu as ouvert la fenêtre Partager, copié un code de setup, utilisé celui d'un ami (seulement son style et s'il contient des couleurs, jamais le code ni son nom), créé ou enregistré un clip ; pour **Meilleure couleur**, que tu l'as ouverte et le score de la couleur posée ; que tu as ouvert la fenêtre de support (depuis où et pour quel sujet) ou envoyé un message : son sujet, le nombre d'images et s'il y a un rapport ou une adresse e-mail (jamais le message ni l'adresse), et le moyen de paiement choisi (Microsoft Store ou carte).
+- depuis la version 1.9.1, quand tu finis un **test de FPS** (avant et après) : les FPS les plus bas, ce que tu as testé, les réglages de FPS allumés, le nom du programme du jeu et le type de PC (modèles de la carte graphique et du processeur, nombre de cœurs, mémoire, portable ou fixe, version de Windows). Cela montre quels réglages aident vraiment, et sur quels PC. Jamais un numéro de série, un nom de PC ou un nom de fichier. Aussi, quand tu actives ou coupes les **graphismes légers** de Rob Run : la marque de ta carte graphique et l'erreur en cas d'échec ;
+- aussi depuis la version 1.9.1 : une fois à chaque ouverture, **le temps que l'appli a mis à s'ouvrir** (arrondi au dixième de seconde), la **mémoire de ton PC** (arrondie, en Go) et **l'échelle d'affichage de Windows** (par exemple 125 %), pour savoir sur quels PC l'appli est lente ou trop petite ; quand un test de FPS échoue, la raison, un mot d'une liste fixe (par exemple « autorisation refusée ») ; quand l'appli se ferme, comment (bouton Quitter, menu, mise à jour obligatoire ou Windows) ; quand le widget Xbox Game Bar est vraiment épinglé, et le mode d'affichage du viseur ; et, avec un rapport de plantage dû à un manque de mémoire graphique, le nombre d'objets de dessin et la mémoire utilisés par l'appli, et le remplissage de la mémoire de ton PC (en pourcentage) ;
 
 **Image, clip et code de setup (depuis la 1.9.0) :** l'image et le clip de 6 secondes sont fabriqués sur ton PC. Ils peuvent montrer le modèle de ta souris, de ton clavier et de ta carte graphique, et tes FPS. L'appli les écrit seulement sur le fichier que tu crées ; le fabriquer n'envoie aucun de ces modèles. C'est toi qui décides à qui tu donnes ce fichier. Un **code de setup** (CS-...) contient seulement ton viseur, tes couleurs, l'animation de tir, le style de l'appli et le nom que tu as donné au setup.
 
@@ -144,6 +158,8 @@ Les statistiques sont traitées par PostHog (serveurs dans l'Union européenne),
 Le nom de ton compte Windows et celui de ton PC sont remplacés par `<user>` et `<pc>`. Jamais de mot de passe, d'infos de paiement, de fichiers perso ni rien du jeu. Tu reçois un code court (R-XXXXXX) à donner au développeur.
 
 **Paiement avec Stripe (Apple Pay, Google Pay, BLIK..., depuis la 1.5.9) :** seulement si tu choisis ce moyen de paiement, la page de paiement est gérée par Stripe, qui reçoit ton e-mail et tes informations de paiement selon sa propre politique (https://stripe.com/privacy) ; on ne voit jamais ta carte ni ton compte bancaire. Notre serveur de licences (Cloudflare, Europe) garde ton e-mail (pour t'aider si tu changes de PC ou demandes un remboursement), ton offre (à vie ou mensuelle), les références de paiement Stripe et une **empreinte de ton PC** : un code à sens unique calculé à partir d'un identifiant Windows, pour que ta licence Pro ne marche que sur ton PC (impossible de retrouver l'identifiant à partir de ce code). Pour bloquer les abus, il compte aussi les requêtes par adresse IP pendant quelques minutes, sous une forme brouillée, effacée au bout de 24 heures maximum. Les achats faits par le Microsoft Store n'envoient rien à Stripe.
+
+Depuis la version 1.9.1 : à chaque ouverture de l'écran Pro, et aussi au démarrage de l'appli si tu as déjà acheté ou lié la Pro sur le site, l'appli demande à notre serveur de licences si ce PC a déjà un achat, pour que tu ne paies jamais deux fois. Elle envoie seulement l'empreinte de ton PC (un code à sens unique, ni ton nom ni tes fichiers). S'il n'y a pas d'achat, le serveur ne la garde pas. Après l'ouverture de la page de paiement du site, l'appli redemande pendant 24 heures au plus, jusqu'à l'arrivée du paiement. Si l'adresse principale de ce serveur ne répond pas, l'appli interroge le même serveur par crosshairpatch.com. Le serveur dit aussi à l'appli si ce PC ou son compte lié a déjà eu des jours gratuits, pour ne proposer l'essai qu'aux joueurs qui y ont droit.
 
 **Connexion avec un compte Microsoft (facultatif, depuis la 1.8.1) :** seulement si tu cliques sur **« Se connecter avec Microsoft »** (pour garder la Pro achetée sur le site sur tes PC). La connexion se fait sur la page officielle de Microsoft dans ton navigateur ; l'appli ne voit jamais ton mot de passe. Elle ne demande que la permission `openid` : **ni e-mail, ni nom, ni accès à ton compte**. Microsoft renvoie un identifiant anonyme propre à cette appli ; notre serveur de licences (Cloudflare, Europe) n'en garde qu'un **hachage à sens unique**, relié aux empreintes de 3 de tes PC au plus et à tes achats faits sur le site. « Délier ce PC » dans l'appli retire le lien pour ce PC.
 
