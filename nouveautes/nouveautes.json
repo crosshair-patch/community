@@ -295,26 +295,26 @@
     {
      "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.8.1/compte.png",
      "Titre": {
-      "en": "Pro on all your PCs",
-      "fr": "La Pro sur tous tes PC",
-      "es": "Pro en todos tus PC",
-      "pt": "Pro em todos os seus PCs",
-      "ru": "Pro на всех твоих ПК",
-      "de": "Pro auf all deinen PCs",
-      "pl": "Pro na wszystkich twoich PC",
-      "it": "Il Pro su tutti i tuoi PC",
-      "tr": "Tüm PC'lerinde Pro"
+      "en": "Keep your Pro when you change PC",
+      "fr": "Garde ta Pro si tu changes de PC",
+      "es": "Conserva tu Pro si cambias de PC",
+      "pt": "Mantenha seu Pro se trocar de PC",
+      "ru": "Сохрани Pro при смене ПК",
+      "de": "Behalte Pro, wenn du den PC wechselst",
+      "pl": "Zachowaj Pro przy zmianie PC",
+      "it": "Tieni il Pro se cambi PC",
+      "tr": "PC değiştirince Pro'nu koru"
      },
      "Texte": {
-      "en": "Bought Pro on the website? Sign in with your Microsoft account: new PC or Windows reinstalled, Pro comes back by itself (up to 3 PCs).",
-      "fr": "Pro achetée sur le site ? Connecte ton compte Microsoft : nouveau PC ou Windows réinstallé, la Pro revient toute seule (jusqu'à 3 PC).",
-      "es": "¿Compraste Pro en la web? Inicia sesión con tu cuenta Microsoft: PC nuevo o Windows reinstalado, el Pro vuelve solo (hasta 3 PC).",
-      "pt": "Comprou o Pro no site? Entre com sua conta Microsoft: PC novo ou Windows reinstalado, o Pro volta sozinho (até 3 PCs).",
-      "ru": "Купил Pro на сайте? Войди через аккаунт Microsoft: новый ПК или переустановка Windows, и Pro вернётся сам (до 3 ПК).",
-      "de": "Pro auf der Website gekauft? Melde dich mit deinem Microsoft-Konto an: neuer PC oder Windows neu installiert, Pro kommt von selbst zurück (bis zu 3 PCs).",
-      "pl": "Kupiłeś Pro na stronie? Zaloguj się kontem Microsoft: nowy PC albo reinstalacja Windows, a Pro wróci samo (do 3 PC).",
-      "it": "Hai comprato il Pro sul sito? Accedi con il tuo account Microsoft: nuovo PC o Windows reinstallato, il Pro torna da solo (fino a 3 PC).",
-      "tr": "Pro'yu siteden mi aldın? Microsoft hesabınla giriş yap: yeni PC ya da yeniden kurulan Windows, Pro kendiliğinden geri gelir (en fazla 3 PC)."
+      "en": "Bought Pro on the website? Sign in with your Microsoft account: new PC or Windows reinstalled, Pro comes back by itself (one PC at a time).",
+      "fr": "Pro achetée sur le site ? Connecte ton compte Microsoft : nouveau PC ou Windows réinstallé, la Pro revient toute seule (un seul PC à la fois).",
+      "es": "¿Compraste Pro en la web? Inicia sesión con tu cuenta Microsoft: PC nuevo o Windows reinstalado, el Pro vuelve solo (un solo PC a la vez).",
+      "pt": "Comprou o Pro no site? Entre com sua conta Microsoft: PC novo ou Windows reinstalado, o Pro volta sozinho (um PC por vez).",
+      "ru": "Купил Pro на сайте? Войди через аккаунт Microsoft: новый ПК или переустановка Windows, и Pro вернётся сам (один ПК одновременно).",
+      "de": "Pro auf der Website gekauft? Melde dich mit deinem Microsoft-Konto an: neuer PC oder Windows neu installiert, Pro kommt von selbst zurück (immer nur ein PC).",
+      "pl": "Kupiłeś Pro na stronie? Zaloguj się kontem Microsoft: nowy PC albo reinstalacja Windows, a Pro wróci samo (jeden PC naraz).",
+      "it": "Hai comprato il Pro sul sito? Accedi con il tuo account Microsoft: nuovo PC o Windows reinstallato, il Pro torna da solo (un PC alla volta).",
+      "tr": "Pro'yu siteden mi aldın? Microsoft hesabınla giriş yap: yeni PC ya da yeniden kurulan Windows, Pro kendiliğinden geri gelir (aynı anda tek PC)."
      }
     }
    ]
