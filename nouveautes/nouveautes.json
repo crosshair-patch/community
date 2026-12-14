@@ -1,6 +1,61 @@
 {
  "Versions": [
   {
+   "Version": "1.9.2",
+   "Items": [
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.9.2/roue.png",
+     "Titre": {
+      "en": "The look wheel",
+      "fr": "La roue des looks",
+      "es": "La rueda de looks",
+      "pt": "A roda de looks",
+      "ru": "Колесо образов",
+      "de": "Das Look-Rad",
+      "pl": "Koło looków",
+      "it": "La ruota dei look",
+      "tr": "Look çarkı"
+     },
+     "Texte": {
+      "en": "Hold F3 in game, move your mouse to a look, let go: your colours change at once. Let go in the middle to cancel. Try it right now from the Colours page. Pro.",
+      "fr": "Garde F3 enfoncée en jeu, va vers un look avec la souris, relâche : tes couleurs changent tout de suite. Relâche au milieu pour annuler. Essaie-la dès maintenant dans la page Couleurs. Pro.",
+      "es": "Mantén F3 en el juego, lleva el ratón a un look y suelta: tus colores cambian al momento. Suelta en el centro para cancelar. Pruébala ya en la página Colores. Pro.",
+      "pt": "Segure F3 no jogo, leve o mouse até um look e solte: suas cores mudam na hora. Solte no meio para cancelar. Teste agora na página Cores. Pro.",
+      "ru": "Удерживай F3 в игре, наведи мышь на образ и отпусти: цвета сразу изменятся. Отпусти в центре, чтобы отменить. Попробуй прямо сейчас на странице цветов. Pro.",
+      "de": "Halte im Spiel F3 gedrückt, zieh die Maus auf einen Look und lass los: Deine Farben ändern sich sofort. In der Mitte loslassen bricht ab. Probier es gleich auf der Farben-Seite aus. Pro.",
+      "pl": "Przytrzymaj F3 w grze, najedź myszą na look i puść: kolory zmienią się od razu. Puść na środku, aby anulować. Wypróbuj już teraz na stronie Kolory. Pro.",
+      "it": "Tieni premuto F3 in gioco, porta il mouse su un look e lascia: i colori cambiano subito. Lascia al centro per annullare. Provala subito nella pagina Colori. Pro.",
+      "tr": "Oyunda F3'ü basılı tut, fareyi bir look'a götür ve bırak: renklerin hemen değişir. Ortada bırakırsan iptal olur. Renkler sayfasında hemen dene. Pro."
+     }
+    },
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.9.2/touches.png",
+     "Titre": {
+      "en": "Any key you want",
+      "fr": "Toutes les touches que tu veux",
+      "es": "Las teclas que quieras",
+      "pt": "As teclas que você quiser",
+      "ru": "Любые клавиши",
+      "de": "Jede Taste, die du willst",
+      "pl": "Dowolne klawisze",
+      "it": "I tasti che vuoi",
+      "tr": "İstediğin tuşlar"
+     },
+     "Texte": {
+      "en": "Click a shortcut, then press the key you want, with or without Ctrl, Alt or Shift. The app tells you if it is already used. All your keys are in Settings. Free, mouse buttons with Pro.",
+      "fr": "Clique sur un raccourci, puis appuie sur la touche que tu veux, avec ou sans Ctrl, Alt ou Shift. L'appli te dit si elle est déjà prise. Toutes tes touches sont dans Réglages. Gratuit, boutons de souris avec la Pro.",
+      "es": "Haz clic en un atajo y pulsa la tecla que quieras, con o sin Ctrl, Alt o Shift. La app te avisa si ya está en uso. Todas tus teclas están en Ajustes. Gratis, botones del ratón con Pro.",
+      "pt": "Clique em um atalho e aperte a tecla que quiser, com ou sem Ctrl, Alt ou Shift. O app avisa se ela já está em uso. Todas as suas teclas ficam em Configurações. Grátis, botões do mouse com o Pro.",
+      "ru": "Нажми на сочетание, затем на нужную клавишу, с Ctrl, Alt или Shift или без них. Приложение подскажет, если она занята. Все клавиши в настройках. Бесплатно, кнопки мыши в Pro.",
+      "de": "Klick auf ein Tastenkürzel und drück die gewünschte Taste, mit oder ohne Strg, Alt oder Shift. Die App sagt dir, wenn sie schon belegt ist. Alle Tasten stehen in den Einstellungen. Kostenlos, Maustasten mit Pro.",
+      "pl": "Kliknij skrót i naciśnij dowolny klawisz, z Ctrl, Alt lub Shift albo bez. Aplikacja powie, jeśli jest już zajęty. Wszystkie klawisze są w ustawieniach. Za darmo, przyciski myszy w Pro.",
+      "it": "Clicca su una scorciatoia e premi il tasto che vuoi, con o senza Ctrl, Alt o Shift. L'app ti avvisa se è già usato. Tutti i tasti sono nelle Impostazioni. Gratis, pulsanti del mouse con Pro.",
+      "tr": "Bir kısayola tıkla, sonra istediğin tuşa bas; Ctrl, Alt veya Shift ile ya da onlarsız. Tuş zaten kullanılıyorsa uygulama söyler. Tüm tuşların Ayarlar'da. Ücretsiz, fare düğmeleri Pro ile."
+     }
+    }
+   ]
+  },
+  {
    "Version": "1.9.1",
    "Items": [
     {
