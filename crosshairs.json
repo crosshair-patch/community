@@ -1,6 +1,18 @@
 {
  "Crosshairs": [
   {
+   "Nom": "Red Cross",
+   "Code": "CX-AQD_OzsIADCMAQ"
+  },
+  {
+   "Nom": "Pixel Art",
+   "Code": "CX-AQAA__8CCAQmGxsKCgwPx_n-___3-f4_AwAnBAD___87O5tc_63_LxsbCgoAAkAAAkkkAEpJEgFJtIglORoklORokFJtIgEpJEgAkkkAAAkAADBk"
+  },
+  {
+   "Nom": "Pixel Art",
+   "Code": "CX-AQAA__8CAAQmGxsKCgwPx_n-___3-f4_AwAnBAD___87O5tc_63_LxsbCgoAAkAAAkkkAEpJEgFJtIglORoklORokFJtIgEpJEgAkkkAAAkAADBk"
+  },
+  {
    "Nom": "Green Cross",
    "Code": "CX-ATB4",
    "Joueurs": 2
@@ -13618,5 +13630,5 @@
    "Joueurs": 9
   }
  ],
- "Total": 2492
+ "Total": 2495
 }
