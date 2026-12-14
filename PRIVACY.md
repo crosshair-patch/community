@@ -22,7 +22,7 @@ Starting with version 1.5.5, it also sends:
 - the words typed in the **library search box** and the number of results, so we can add the crosshairs players look for;
 - **crash reports**: the type of error and where it happened in the app's code (plus, from version 1.9.1 and only when graphics memory runs out, the memory figures listed below);
 - whether the Xbox Game Bar widget is installed and pinned, and how long the Pro screen stayed open.
-- for a Pro subscription: the date the current period ends (free trial or paid month), so we know whether a subscription is in its free trial or paid. Never any payment details.
+- for a Pro subscription: the date the current period ends (free trial or paid month), so we know whether a subscription is in its free trial or paid. Never any payment details; from version 1.9.2, when Pro bought on the website stops on a PC, the kind of reason (for example ended, moved to another PC, or the PC's identifier changed).
 
 Starting with version 1.6.0, it also sends:
 - when the app asks you to rate it, and when it suggests another way to pay after an unfinished purchase;
@@ -61,7 +61,7 @@ In the **Optimizer** page (since version 1.7.0), it also sends: which settings y
 
 Each installation gets a **random identifier** that is not linked to you. The app **never** sends your name, email address, Microsoft account details (except the anonymous ID described in "Microsoft account sign-in", only if you sign in), computer name, files, IP address, or anything from inside the game you play (only its name, see above). Purchases are handled by the Microsoft Store or, if you choose another way to pay, by Stripe (see below): the app never sees your payment details.
 
-The statistics are processed by PostHog (servers in the European Union) on our behalf, and are used only to improve Crosshair Patch. They are never sold or used for advertising.
+The statistics are processed by PostHog (servers in the European Union) on our behalf, and are used only to improve Crosshair Patch and to show three totals on crosshairpatch.com (players yesterday, players since launch, players who went Pro; [what they count](https://crosshairpatch.com/numbers/)). They are never sold or used for advertising.
 
 **You can turn them off at any time**: right-click the Crosshair Patch icon near the clock, then uncheck "Send anonymous usage stats". Nothing is sent after that, and statistics not yet sent are deleted.
 
@@ -73,7 +73,10 @@ Starting with version 1.8.0, the app keeps a **local activity log** on your PC (
 - your Crosshair Patch settings (gift codes are hidden);
 - the names and sizes of the app's own data files, and the content of the small ones that store your FPS boost, graphics, optimizer and FPS test settings;
 - the random number your usage stats are sent under, so the developer can match the report with them;
-- that activity log.
+- that activity log;
+- from version 1.9.2, the **history of your Pro on this PC** (kept in `pro-historique.json`, the last 300 lines): when the app started, what our licence server and the Microsoft Store answered, when Pro started or stopped and why, whether a payment page was opened and a payment received, whether a Microsoft account is linked (never which one), big changes of the Windows clock, and the first 8 characters of the PC fingerprint described in "Paying with Stripe", with the previous ones if it changed. It lets us tell you why Pro stopped working.
+
+From version 1.9.2, a new report can also be attached when you reply in an existing support conversation: the option is shown above the Send button and you can turn it off. It replaces the report we had for that conversation.
 
 Your Windows account name and PC name are replaced by `<user>` and `<pc>`. It never contains passwords, payment details, your files or anything from the game. You get a short code (R-XXXXXX) to give to the developer. Reports are kept like the other statistics and only used for support.
 
@@ -102,7 +105,7 @@ No name, email address or account is needed or stored for invites.
 Starting with version 1.5.2, when you save a crosshair in the Builder with **"Share in the community"** checked (you can uncheck it), the app sends that crosshair's code and, only if you typed one, the **name you chose** to show with it. We review shared crosshairs before adding some of them to the public Community crosshairs, with that name if you gave one. Leave the name empty to stay anonymous. This goes through the same anonymous statistics service, so nothing is sent if statistics are turned off.
 
 ## Downloading the library
-The Community library (crosshair list, images, what's new) is downloaded from GitHub. From version 1.8.2, if GitHub does not answer, the app downloads the same public files from crosshairpatch.com (hosted by Cloudflare). As with any website, the host sees your IP address during the download; we do not record it.
+The Community library (crosshair list, images, what's new) is downloaded from GitHub. From version 1.8.2, if GitHub does not answer, the app downloads the same public files from crosshairpatch.com (hosted by Cloudflare). From version 1.9.2, it is the other way round: crosshairpatch.com first, GitHub as a fallback. As with any website, the host sees your IP address during the download; we do not record it.
 
 ## Contacting support
 Only if you write to us: the form on crosshairpatch.com, an email to contact@crosshairpatch.com, or the support window of the app (since version 1.9.0). Our support server (Cloudflare) then keeps:
@@ -143,7 +146,7 @@ Crosshair Patch affiche un viseur personnalisé par-dessus ton écran. Il ne lit
 
 Chaque installation reçoit un **identifiant aléatoire** qui n'est pas lié à toi. Jamais de nom, d'e-mail, d'infos de ton compte Microsoft (sauf l'identifiant anonyme décrit dans « Connexion avec un compte Microsoft », seulement si tu te connectes), de nom de PC, de fichiers, d'adresse IP, ni rien de ce qui se passe dans le jeu (seulement son nom, voir plus haut). Les paiements sont gérés par le Microsoft Store ou, si tu choisis un autre moyen de paiement, par Stripe (voir plus bas).
 
-Les statistiques sont traitées par PostHog (serveurs dans l'Union européenne), uniquement pour améliorer l'appli, et ne sont jamais vendues ni utilisées pour de la publicité.
+Les statistiques sont traitées par PostHog (serveurs dans l'Union européenne), uniquement pour améliorer l'appli et afficher trois totaux sur crosshairpatch.com (joueurs hier, joueurs depuis la sortie, joueurs passés à la Pro ; [ce qu'ils comptent](https://crosshairpatch.com/fr/numbers/)), et ne sont jamais vendues ni utilisées pour de la publicité.
 
 **Tu peux les couper à tout moment :** clic droit sur l'icône près de l'horloge, puis décocher « Envoyer des stats anonymes ».
 
@@ -153,7 +156,10 @@ Les statistiques sont traitées par PostHog (serveurs dans l'Union européenne),
 - la version de Windows, les modèles de processeur et de carte graphique, la mémoire et la taille des écrans ;
 - tes réglages Crosshair Patch (les codes cadeaux sont masqués) ;
 - les noms et tailles des fichiers de l'appli ;
-- ce journal.
+- ce journal ;
+- depuis la 1.9.2, l'**historique de ta Pro sur ce PC** (gardé dans `pro-historique.json`, les 300 dernières lignes) : les lancements de l'appli, les réponses de notre serveur de licences et du Microsoft Store, quand la Pro a commencé ou s'est arrêtée et pourquoi, si une page de paiement a été ouverte et un paiement reçu, si un compte Microsoft est lié (jamais lequel), les gros changements d'heure de Windows, et les 8 premiers caractères de l'empreinte du PC (voir « Paiement avec Stripe »), avec les précédents si elle a changé. Il nous permet de te dire pourquoi la Pro ne marche plus.
+
+Depuis la 1.9.2, un rapport neuf peut aussi être joint quand tu réponds dans une conversation avec le support : l'option est affichée au-dessus du bouton Envoyer et tu peux la couper. Il remplace le rapport qu'on avait pour cette conversation.
 
 Le nom de ton compte Windows et celui de ton PC sont remplacés par `<user>` et `<pc>`. Jamais de mot de passe, d'infos de paiement, de fichiers perso ni rien du jeu. Tu reçois un code court (R-XXXXXX) à donner au développeur.
 
@@ -167,7 +173,7 @@ Depuis la version 1.9.1 : à chaque ouverture de l'écran Pro, et aussi au déma
 
 **Viseurs partagés avec la communauté (depuis la 1.5.2) :** quand tu enregistres un viseur dans le Builder avec **« Partager dans la communauté »** cochée (tu peux la décocher), l'appli envoie le code de ce viseur et, seulement si tu en as écrit un, le **pseudo choisi**. On vérifie les viseurs reçus avant d'en ajouter certains aux viseurs publics de la Communauté, avec ce pseudo s'il y en a un. Laisse le pseudo vide pour rester anonyme. L'envoi passe par le même service de statistiques : rien n'est envoyé si les stats sont coupées.
 
-**Téléchargement de la bibliothèque :** la bibliothèque Communauté (liste des viseurs, images, nouveautés) est téléchargée depuis GitHub. Depuis la 1.8.2, si GitHub ne répond pas, l'appli télécharge les mêmes fichiers publics depuis crosshairpatch.com (hébergé par Cloudflare). Comme pour tout site, l'hébergeur voit ton adresse IP pendant le téléchargement ; nous ne l'enregistrons pas.
+**Téléchargement de la bibliothèque :** la bibliothèque Communauté (liste des viseurs, images, nouveautés) est téléchargée depuis GitHub. Depuis la 1.8.2, si GitHub ne répond pas, l'appli télécharge les mêmes fichiers publics depuis crosshairpatch.com (hébergé par Cloudflare). À partir de la 1.9.2, c'est l'inverse : crosshairpatch.com d'abord, GitHub en secours. Comme pour tout site, l'hébergeur voit ton adresse IP pendant le téléchargement ; nous ne l'enregistrons pas.
 
 **Contacter le support :** seulement si tu nous écris : le formulaire de crosshairpatch.com, un e-mail à contact@crosshairpatch.com, ou la fenêtre de support de l'appli (depuis la 1.9.0). Notre serveur de support (Cloudflare) garde alors :
 - ton message, son sujet, nos réponses et les captures que tu ajoutes ;
