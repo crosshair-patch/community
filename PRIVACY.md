@@ -1,6 +1,6 @@
 # Crosshair Patch – Privacy policy
 
-_Last updated: December 13, 2026_
+_Last updated: December 14, 2026_
 
 Crosshair Patch shows a custom crosshair on top of your screen. It does not read the memory of any game. From version 1.9.1, one optional tool, **light graphics for Rob Run**, edits your own Rob Run settings file on your PC, only if you turn it on; the file is never sent.
 
@@ -54,6 +54,11 @@ Also from version 1.9.1, it sends:
 - when the app closes: how it was closed (Quit button, menu, required update or Windows);
 - when the Xbox Game Bar widget is really pinned, and the crosshair display mode;
 - with a crash report caused by a lack of graphics memory: how many drawing objects and how much memory the app was using, and how full your PC's memory was (in percent).
+
+From version 1.9.4, it also sends:
+- when a custom resolution is refused: the reason, as a short technical code from the graphics driver;
+- when NVIDIA refuses the Potato graphics settings: whether the driver's own settings folder exists and can be written to (never its path or content);
+- that you opened "Manage my subscription" from Settings, and whether the app turned the Xbox Game Bar back on after an older version had turned it off.
 
 **Image, clip and setup code:** the image and the 6-second clip are made on your PC. They can show the model of your mouse, keyboard and graphics card, and your FPS. The app writes them only on the file you create; making it sends none of these models. Who gets the file is up to you. A **setup code** (CS-...) contains only your crosshair, your colours, the firing animation, the app style and the name you gave the setup.
 
@@ -141,6 +146,7 @@ Crosshair Patch affiche un viseur personnalisé par-dessus ton écran. Il ne lit
 - depuis la version 1.9.0 : le style choisi (Classique, Hard, Chill) et sa teinte ; pour **Session**, quand tu l'actives ou la coupes et le début d'une session (le nom du programme du jeu, si un setup est chargé et si le boost est activé), jamais ton temps de jeu ; pour la **Preuve FPS**, la moyenne de FPS de chaque mesure, l'écart en pourcentage et si tu as partagé le résultat ; pour le **partage**, que tu as ouvert la fenêtre Partager, copié un code de setup, utilisé celui d'un ami (seulement son style et s'il contient des couleurs, jamais le code ni son nom), créé ou enregistré un clip ; pour **Meilleure couleur**, que tu l'as ouverte et le score de la couleur posée ; que tu as ouvert la fenêtre de support (depuis où et pour quel sujet) ou envoyé un message : son sujet, le nombre d'images et s'il y a un rapport ou une adresse e-mail (jamais le message ni l'adresse), et le moyen de paiement choisi (Microsoft Store ou carte).
 - depuis la version 1.9.1, quand tu finis un **test de FPS** (avant et après) : les FPS les plus bas, ce que tu as testé, les réglages de FPS allumés, le nom du programme du jeu et le type de PC (modèles de la carte graphique et du processeur, nombre de cœurs, mémoire, portable ou fixe, version de Windows). Cela montre quels réglages aident vraiment, et sur quels PC. Jamais un numéro de série, un nom de PC ou un nom de fichier. Aussi, quand tu actives ou coupes les **graphismes légers** de Rob Run : la marque de ta carte graphique et l'erreur en cas d'échec ;
 - aussi depuis la version 1.9.1 : une fois à chaque ouverture, **le temps que l'appli a mis à s'ouvrir** (arrondi au dixième de seconde), la **mémoire de ton PC** (arrondie, en Go) et **l'échelle d'affichage de Windows** (par exemple 125 %), pour savoir sur quels PC l'appli est lente ou trop petite ; quand un test de FPS échoue, la raison, un mot d'une liste fixe (par exemple « autorisation refusée ») ; quand l'appli se ferme, comment (bouton Quitter, menu, mise à jour obligatoire ou Windows) ; quand le widget Xbox Game Bar est vraiment épinglé, et le mode d'affichage du viseur ; et, avec un rapport de plantage dû à un manque de mémoire graphique, le nombre d'objets de dessin et la mémoire utilisés par l'appli, et le remplissage de la mémoire de ton PC (en pourcentage) ;
+- depuis la version 1.9.4 : quand une résolution personnalisée est refusée, la raison (un code technique court du pilote graphique) ; quand NVIDIA refuse les réglages Potato, si le dossier de réglages du pilote existe et peut être modifié (jamais son chemin ni son contenu) ; que tu as ouvert « Gérer mon abonnement » depuis les Réglages ; et si l'appli a rallumé la Xbox Game Bar qu'une ancienne version avait coupée ;
 
 **Image, clip et code de setup (depuis la 1.9.0) :** l'image et le clip de 6 secondes sont fabriqués sur ton PC. Ils peuvent montrer le modèle de ta souris, de ton clavier et de ta carte graphique, et tes FPS. L'appli les écrit seulement sur le fichier que tu crées ; le fabriquer n'envoie aucun de ces modèles. C'est toi qui décides à qui tu donnes ce fichier. Un **code de setup** (CS-...) contient seulement ton viseur, tes couleurs, l'animation de tir, le style de l'appli et le nom que tu as donné au setup.
 

@@ -1,6 +1,111 @@
 {
  "Versions": [
   {
+   "Version": "1.9.4",
+   "Items": [
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.9.4/f2.png",
+     "Titre": {
+      "en": "The F2 panel, for everyone",
+      "fr": "Le panneau F2, pour tout le monde",
+      "es": "El panel F2, para todos",
+      "pt": "O painel F2, para todo mundo",
+      "ru": "Панель F2 для всех",
+      "de": "Das F2-Panel, für alle",
+      "pl": "Panel F2 dla wszystkich",
+      "it": "Il pannello F2, per tutti",
+      "tr": "F2 paneli artık herkese açık"
+     },
+     "Texte": {
+      "en": "Press F2 in game and change your crosshair right over your match: shape, size, colour, position. It's free now. Pro features are still there, with a padlock.",
+      "fr": "Appuie sur F2 en jeu et change ton viseur par-dessus ta partie : forme, taille, couleur, position. C'est gratuit maintenant. Les fonctions Pro restent visibles, avec un cadenas.",
+      "es": "Pulsa F2 en el juego y cambia tu mira encima de la partida: forma, tamaño, color y posición. Ahora es gratis. Las funciones Pro siguen ahí, con un candado.",
+      "pt": "Aperte F2 no jogo e mude sua mira por cima da partida: forma, tamanho, cor e posição. Agora é grátis. Os recursos Pro continuam lá, com um cadeado.",
+      "ru": "Нажми F2 в игре и меняй прицел прямо поверх матча: форму, размер, цвет, положение. Теперь это бесплатно. Функции Pro тоже видны, но с замком.",
+      "de": "Drück im Spiel F2 und ändere dein Fadenkreuz direkt über der Runde: Form, Größe, Farbe, Position. Ab jetzt kostenlos. Pro-Funktionen bleiben sichtbar, mit einem Schloss.",
+      "pl": "Naciśnij F2 w grze i zmieniaj celownik bez wychodzenia z meczu: kształt, rozmiar, kolor, położenie. Teraz za darmo. Funkcje Pro nadal tam są, z kłódką.",
+      "it": "Premi F2 in gioco e cambia il mirino sopra la partita: forma, dimensione, colore, posizione. Ora è gratis. Le funzioni Pro restano visibili, con un lucchetto.",
+      "tr": "Oyunda F2'ye bas, nişangahını maçın üzerinde değiştir: şekil, boyut, renk, konum. Artık ücretsiz. Pro özellikler de orada, kilit simgesiyle."
+     }
+    },
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.9.4/recentrer.png",
+     "Titre": {
+      "en": "Crosshair off centre? One click",
+      "fr": "Viseur décalé ? Un clic",
+      "es": "¿Mira descentrada? Un clic",
+      "pt": "Mira fora do centro? Um clique",
+      "ru": "Прицел сместился? Один клик",
+      "de": "Fadenkreuz nicht mittig? Ein Klick",
+      "pl": "Celownik przesunięty? Jedno kliknięcie",
+      "it": "Mirino spostato? Un clic",
+      "tr": "Nişangah kaydı mı? Tek tık"
+     },
+     "Texte": {
+      "en": "If your crosshair is no longer in the middle, a button appears on the dashboard and puts it back. The mouse wheel can't move it by accident any more.",
+      "fr": "Si ton viseur n'est plus au milieu, un bouton apparaît sur l'accueil et le remet en place. La molette ne peut plus le déplacer par accident.",
+      "es": "Si tu mira ya no está en el centro, aparece un botón en el inicio que la vuelve a colocar. La rueda del ratón ya no puede moverla sin querer.",
+      "pt": "Se sua mira não estiver mais no meio, um botão aparece no início e a coloca de volta. A roda do mouse não consegue mais movê-la sem querer.",
+      "ru": "Если прицел больше не по центру, на главной появится кнопка, которая вернёт его на место. Колёсико мыши больше не сдвинет его случайно.",
+      "de": "Ist dein Fadenkreuz nicht mehr in der Mitte, erscheint auf der Startseite ein Button, der es zurücksetzt. Das Mausrad kann es nicht mehr aus Versehen verschieben.",
+      "pl": "Jeśli celownik nie jest już na środku, na stronie głównej pojawi się przycisk, który go tam przywróci. Kółko myszy nie przesunie go już przypadkiem.",
+      "it": "Se il mirino non è più al centro, nella schermata iniziale compare un pulsante che lo rimette a posto. La rotellina non può più spostarlo per sbaglio.",
+      "tr": "Nişangahın ortada değilse ana sayfada onu yerine koyan bir düğme çıkar. Fare tekerleği artık onu yanlışlıkla kaydıramaz."
+     }
+    },
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.9.4/abonnement.png",
+     "Titre": {
+      "en": "Your subscription, in Settings",
+      "fr": "Ton abonnement, dans Réglages",
+      "es": "Tu suscripción, en Ajustes",
+      "pt": "Sua assinatura, nos Ajustes",
+      "ru": "Подписка прямо в настройках",
+      "de": "Dein Abo, in den Einstellungen",
+      "pl": "Twoja subskrypcja w ustawieniach",
+      "it": "Il tuo abbonamento, nelle Impostazioni",
+      "tr": "Aboneliğin artık Ayarlar'da"
+     },
+     "Texte": {
+      "en": "Change your card or cancel in two clicks: Settings, then Manage my subscription. Signing in to get your Pro back is more reliable too.",
+      "fr": "Change de carte ou annule en deux clics : Réglages, puis Gérer mon abonnement. Se connecter pour retrouver sa Pro marche mieux aussi.",
+      "es": "Cambia de tarjeta o cancela en dos clics: Ajustes y luego Gestionar mi suscripción. Iniciar sesión para recuperar tu Pro también es más fiable.",
+      "pt": "Troque o cartão ou cancele em dois cliques: Ajustes e depois Gerenciar minha assinatura. Entrar na conta para recuperar o Pro também está mais confiável.",
+      "ru": "Сменить карту или отменить подписку можно в два клика: настройки, затем «Управлять подпиской». Вход для возврата Pro тоже стал надёжнее.",
+      "de": "Karte ändern oder kündigen mit zwei Klicks: Einstellungen, dann „Mein Abo verwalten“. Auch die Anmeldung, um dein Pro zurückzubekommen, klappt zuverlässiger.",
+      "pl": "Zmień kartę lub anuluj w dwóch kliknięciach: Ustawienia, potem Zarządzaj subskrypcją. Logowanie, które przywraca Pro, też działa pewniej.",
+      "it": "Cambia carta o disdici in due clic: Impostazioni, poi Gestisci il mio abbonamento. Anche l'accesso per ritrovare il tuo Pro è più affidabile.",
+      "tr": "Kartını değiştir ya da iki tıkla iptal et: Ayarlar, sonra Aboneliğimi yönet. Pro'nu geri almak için oturum açmak da artık daha güvenilir."
+     }
+    },
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.9.4/corrections.png",
+     "Titre": {
+      "en": "A big round of fixes",
+      "fr": "Une grosse série de corrections",
+      "es": "Una gran tanda de arreglos",
+      "pt": "Uma grande leva de correções",
+      "ru": "Много исправлений",
+      "de": "Viele Fehler behoben",
+      "pl": "Mnóstwo poprawek",
+      "it": "Tante correzioni",
+      "tr": "Bir sürü düzeltme"
+     },
+     "Texte": {
+      "en": "The Chill style no longer shows errors, the Boost page no longer crashes, and Potato, resolution and Rob Run settings now tell you what to do when something blocks them. The Game Bar widget has been rebuilt.",
+      "fr": "Le style Chill n'affiche plus d'erreurs, la page Boost ne plante plus, et Potato, la résolution et les réglages Rob Run te disent quoi faire quand quelque chose bloque. Le widget Game Bar a été refait.",
+      "es": "El estilo Chill ya no muestra errores, la página Boost ya no se cierra, y Potato, la resolución y los ajustes de Rob Run te dicen qué hacer si algo los bloquea. El widget de Game Bar se ha rehecho.",
+      "pt": "O estilo Chill não mostra mais erros, a página Boost não trava mais, e Potato, resolução e ajustes do Rob Run dizem o que fazer quando algo bloqueia. O widget da Game Bar foi refeito.",
+      "ru": "Стиль Chill больше не выдаёт ошибок, страница Boost не вылетает, а Potato, разрешение и настройки Rob Run подсказывают, что делать, если что-то мешает. Виджет Game Bar сделан заново.",
+      "de": "Der Chill-Stil zeigt keine Fehler mehr, die Boost-Seite stürzt nicht mehr ab, und Potato, Auflösung und Rob-Run-Einstellungen sagen dir, was zu tun ist, wenn etwas blockiert. Das Game-Bar-Widget wurde neu gebaut.",
+      "pl": "Styl Chill nie pokazuje już błędów, strona Boost się nie wyłącza, a Potato, rozdzielczość i ustawienia Rob Run mówią, co zrobić, gdy coś je blokuje. Widżet Game Bar powstał od nowa.",
+      "it": "Lo stile Chill non mostra più errori, la pagina Boost non si chiude più, e Potato, risoluzione e impostazioni di Rob Run ti dicono cosa fare se qualcosa li blocca. Il widget della Game Bar è stato rifatto.",
+      "tr": "Chill stili artık hata vermiyor, Boost sayfası çökmüyor; Potato, çözünürlük ve Rob Run ayarları bir engel olduğunda ne yapacağını söylüyor. Game Bar widget'ı yeniden yapıldı."
+     }
+    }
+   ]
+  },
+  {
    "Version": "1.9.2",
    "Items": [
     {
