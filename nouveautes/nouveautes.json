@@ -1,6 +1,61 @@
 {
  "Versions": [
   {
+   "Version": "1.9.5",
+   "Items": [
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.9.5/invitation.png",
+     "Titre": {
+      "en": "Invite a friend, you both get Pro",
+      "fr": "Invite un ami, vous gagnez la Pro tous les deux",
+      "es": "Invita a un amigo: Pro para los dos",
+      "pt": "Convide um amigo: Pro para os dois",
+      "ru": "Пригласи друга: Pro для вас обоих",
+      "de": "Lade einen Freund ein: Pro für euch beide",
+      "pl": "Zaproś znajomego: Pro dla was obojga",
+      "it": "Invita un amico: Pro per entrambi",
+      "tr": "Arkadaşını davet et, ikiniz de Pro kazanın"
+     },
+     "Texte": {
+      "en": "Your friend plays 1 hour over 2 different days, and you both get 3 days of Pro at the same time. The invite window now shows how far along you are.",
+      "fr": "Ton ami joue 1 heure sur 2 jours différents, et vous recevez 3 jours de Pro tous les deux, en même temps. La fenêtre d'invitation montre maintenant où vous en êtes.",
+      "es": "Tu amigo juega 1 hora en 2 días distintos y los dos reciben 3 días de Pro a la vez. La ventana de invitación ahora muestra cuánto les falta.",
+      "pt": "Seu amigo joga 1 hora em 2 dias diferentes e vocês dois ganham 3 dias de Pro ao mesmo tempo. A janela de convite agora mostra quanto falta.",
+      "ru": "Друг играет 1 час за 2 разных дня, и вы оба одновременно получаете 3 дня Pro. Окно приглашения теперь показывает, сколько осталось.",
+      "de": "Dein Freund spielt 1 Stunde an 2 verschiedenen Tagen, und ihr bekommt beide gleichzeitig 3 Tage Pro. Das Einladungsfenster zeigt jetzt, wie weit ihr seid.",
+      "pl": "Znajomy gra 1 godzinę w 2 różne dni i oboje dostajecie 3 dni Pro w tym samym momencie. Okno zaproszeń pokazuje teraz, ile wam brakuje.",
+      "it": "Il tuo amico gioca 1 ora in 2 giorni diversi e ricevete entrambi 3 giorni di Pro nello stesso momento. La finestra degli inviti ora mostra a che punto siete.",
+      "tr": "Arkadaşın 2 farklı günde toplam 1 saat oynar, ikiniz de aynı anda 3 gün Pro alırsınız. Davet penceresi artık ne kadar kaldığını gösteriyor."
+     }
+    },
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/1.9.5/plein-ecran.png",
+     "Titre": {
+      "en": "A cleaner full screen",
+      "fr": "Un plein écran plus propre",
+      "es": "Pantalla completa más limpia",
+      "pt": "Tela cheia mais limpa",
+      "ru": "Аккуратный полный экран",
+      "de": "Aufgeräumtes Vollbild",
+      "pl": "Czytelniejszy pełny ekran",
+      "it": "Schermo intero più pulito",
+      "tr": "Daha temiz tam ekran"
+     },
+     "Texte": {
+      "en": "Maximise the app: every page now stays centred, and buttons and sliders keep a normal size.",
+      "fr": "Mets l'appli en grand : chaque page reste centrée, et les boutons et curseurs gardent une taille normale.",
+      "es": "Maximiza la app: cada página queda centrada, y los botones y controles mantienen un tamaño normal.",
+      "pt": "Maximize o app: cada página fica centralizada, e os botões e controles mantêm um tamanho normal.",
+      "ru": "Разверни приложение на весь экран: страницы остаются по центру, а кнопки и ползунки обычного размера.",
+      "de": "Maximiere die App: Jede Seite bleibt zentriert, und Knöpfe und Regler behalten eine normale Größe.",
+      "pl": "Zmaksymalizuj aplikację: każda strona jest wyśrodkowana, a przyciski i suwaki mają normalny rozmiar.",
+      "it": "Ingrandisci l'app: ogni pagina resta centrata, e pulsanti e cursori mantengono una dimensione normale.",
+      "tr": "Uygulamayı büyüt: her sayfa ortada kalır, düğmeler ve kaydırıcılar normal boyutunu korur."
+     }
+    }
+   ]
+  },
+  {
    "Version": "1.9.4",
    "Items": [
     {
