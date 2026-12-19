@@ -1,6 +1,161 @@
 {
  "Versions": [
   {
+   "Version": "2.0.0",
+   "Items": [
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/2.0.0/mondes.jpg",
+     "Titre": {
+      "en": "2.0 is here: a living world behind your app",
+      "fr": "La 2.0 est là : un monde vivant derrière ton appli",
+      "es": "Llega la 2.0: un mundo vivo detrás de tu app",
+      "pt": "A 2.0 chegou: um mundo vivo atrás do seu app",
+      "ru": "Вышла 2.0: живой мир за приложением",
+      "de": "2.0 ist da: eine lebendige Welt hinter deiner App",
+      "pl": "Jest 2.0: żywy świat za twoją aplikacją",
+      "it": "È arrivata la 2.0: un mondo vivo dietro la tua app",
+      "tr": "2.0 geldi: uygulamanın arkasında canlı bir dünya"
+     },
+     "Texte": {
+      "en": "Hard style has ten themes, from the galaxy to the black hole. They move and react to your mouse. Ultraviolet is free, the other nine come with Pro.",
+      "fr": "Le style Hard a dix thèmes, de la galaxie au trou noir. Ils bougent et réagissent à ta souris. Ultraviolet est gratuit, les neuf autres viennent avec la Pro.",
+      "es": "El estilo Hard tiene diez temas, de la galaxia al agujero negro. Se mueven y reaccionan a tu ratón. Ultravioleta es gratis, los otros nueve vienen con Pro.",
+      "pt": "O estilo Hard tem dez temas, da galáxia ao buraco negro. Eles se movem e reagem ao seu mouse. Ultravioleta é grátis, os outros nove vêm com o Pro.",
+      "ru": "В стиле Hard десять тем, от галактики до чёрной дыры. Они движутся и реагируют на мышь. Ультрафиолет бесплатно, остальные девять с Pro.",
+      "de": "Der Hard-Style hat zehn Themes, von der Galaxie bis zum Schwarzen Loch. Sie bewegen sich und reagieren auf deine Maus. Ultraviolett ist gratis, die anderen neun gibt es mit Pro.",
+      "pl": "Styl Hard ma dziesięć motywów, od galaktyki po czarną dziurę. Ruszają się i reagują na mysz. Ultrafiolet jest za darmo, pozostałe dziewięć z Pro.",
+      "it": "Lo stile Hard ha dieci temi, dalla galassia al buco nero. Si muovono e reagiscono al mouse. Ultravioletto è gratis, gli altri nove sono con Pro.",
+      "tr": "Hard stilinde galaksiden kara deliğe on tema var. Hareket ederler ve farene tepki verirler. Ultraviyole ücretsiz, diğer dokuzu Pro ile."
+     }
+    },
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/2.0.0/couleurs.jpg",
+     "Titre": {
+      "en": "Free colours in Rob Run",
+      "fr": "Couleurs gratuites dans Rob Run",
+      "es": "Colores gratis en Rob Run",
+      "pt": "Cores grátis no Rob Run",
+      "ru": "Бесплатные цвета в Rob Run",
+      "de": "Gratis-Farben in Rob Run",
+      "pl": "Darmowe kolory w Rob Run",
+      "it": "Colori gratis in Rob Run",
+      "tr": "Rob Run'da ücretsiz renkler"
+     },
+     "Texte": {
+      "en": "Turn the saturation up to 200% in Rob Run, without paying anything. Your desktop keeps its normal colours. Your other games, 300% and the looks come with Pro.",
+      "fr": "Monte la saturation jusqu'à 200 % dans Rob Run, sans rien payer. Ton bureau garde ses couleurs normales. Tes autres jeux, les 300 % et les looks viennent avec la Pro.",
+      "es": "Sube la saturación hasta 200 % en Rob Run, sin pagar nada. Tu escritorio conserva sus colores. Tus otros juegos, el 300 % y los looks vienen con Pro.",
+      "pt": "Aumente a saturação até 200% no Rob Run, sem pagar nada. Sua área de trabalho continua normal. Seus outros jogos, os 300% e os looks vêm com o Pro.",
+      "ru": "Подними насыщенность до 200 % в Rob Run, ничего не платя. Рабочий стол остаётся обычным. Другие игры, 300 % и стили доступны с Pro.",
+      "de": "Dreh die Sättigung in Rob Run auf bis zu 200 %, ohne etwas zu zahlen. Dein Desktop bleibt normal. Deine anderen Spiele, 300 % und die Looks gibt es mit Pro.",
+      "pl": "Podkręć nasycenie do 200% w Rob Run i nic nie płać. Pulpit zachowuje zwykłe kolory. Twoje inne gry, 300% i looki są z Pro.",
+      "it": "Porta la saturazione fino al 200 % in Rob Run, senza pagare nulla. Il desktop resta normale. Gli altri giochi, il 300 % e i look sono con Pro.",
+      "tr": "Rob Run'da doygunluğu hiçbir şey ödemeden %200'e kadar artır. Masaüstün normal kalır. Diğer oyunların, %300 ve looklar Pro ile."
+     }
+    },
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/2.0.0/pc.jpg",
+     "Titre": {
+      "en": "What holds your FPS back? (Pro)",
+      "fr": "Qu'est-ce qui limite tes FPS ? (Pro)",
+      "es": "¿Qué frena tus FPS? (Pro)",
+      "pt": "O que segura seus FPS? (Pro)",
+      "ru": "Что ограничивает твой FPS? (Pro)",
+      "de": "Was bremst deine FPS? (Pro)",
+      "pl": "Co ogranicza twoje FPS? (Pro)",
+      "it": "Cosa limita i tuoi FPS? (Pro)",
+      "tr": "FPS'ini ne sınırlıyor? (Pro)"
+     },
+     "Texte": {
+      "en": "My PC shows your parts in green or red, and how to fix the red ones. The apps you pick close while you play and open again after.",
+      "fr": "Mon PC montre tes pièces en vert ou en rouge, et comment régler les rouges. Les applis que tu choisis se ferment pendant que tu joues, puis se rouvrent.",
+      "es": "Mi PC muestra tus piezas en verde o rojo, y cómo arreglar las rojas. Las apps que elijas se cierran mientras juegas y se abren de nuevo después.",
+      "pt": "Meu PC mostra suas peças em verde ou vermelho, e como corrigir as vermelhas. Os apps que você escolher fecham enquanto você joga e abrem de novo depois.",
+      "ru": "«Мой ПК» показывает железо зелёным или красным и как исправить красное. Выбранные программы закрываются на время игры и потом открываются снова.",
+      "de": "Mein PC zeigt deine Teile in Grün oder Rot und wie du die roten behebst. Apps deiner Wahl schließen beim Spielen und gehen danach wieder auf.",
+      "pl": "Mój PC pokazuje twoje podzespoły na zielono lub czerwono i jak naprawić czerwone. Wybrane aplikacje zamykają się na czas gry, a potem wracają.",
+      "it": "Il mio PC mostra i tuoi componenti in verde o rosso, e come sistemare quelli rossi. Le app che scegli si chiudono mentre giochi e poi si riaprono.",
+      "tr": "Bilgisayarım sayfası parçalarını yeşil ya da kırmızı gösterir, kırmızıları nasıl düzelteceğini anlatır. Seçtiğin uygulamalar oyunda kapanır, sonra yeniden açılır."
+     }
+    },
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/2.0.0/looks.jpg",
+     "Titre": {
+      "en": "A library of looks",
+      "fr": "Une bibliothèque de looks",
+      "es": "Una biblioteca de looks",
+      "pt": "Uma biblioteca de looks",
+      "ru": "Библиотека стилей",
+      "de": "Eine Bibliothek voller Looks",
+      "pl": "Biblioteka looków",
+      "it": "Una libreria di look",
+      "tr": "Bir look kütüphanesi"
+     },
+     "Texte": {
+      "en": "Our looks and the ones players share, in one place. Try them all on the picture for free. With Pro, one click puts them in your game.",
+      "fr": "Nos looks et ceux que les joueurs partagent, au même endroit. Essaie-les tous sur l'image, gratuitement. Avec la Pro, un clic les met dans ton jeu.",
+      "es": "Nuestros looks y los que comparten los jugadores, en un solo lugar. Pruébalos todos gratis en la imagen. Con Pro, un clic los pone en tu juego.",
+      "pt": "Nossos looks e os que os jogadores compartilham, no mesmo lugar. Teste todos de graça na imagem. Com o Pro, um clique coloca no seu jogo.",
+      "ru": "Наши стили и стили игроков в одном месте. Пробуй все на картинке бесплатно. С Pro один клик включает их в игре.",
+      "de": "Unsere Looks und die, die Spieler teilen, an einem Ort. Probier alle gratis am Bild aus. Mit Pro bringt sie ein Klick in dein Spiel.",
+      "pl": "Nasze looki i te od graczy w jednym miejscu. Wypróbuj wszystkie na obrazku za darmo. Z Pro jedno kliknięcie włącza je w grze.",
+      "it": "I nostri look e quelli condivisi dai giocatori, in un solo posto. Provali tutti gratis sull'immagine. Con Pro, un clic li mette nel gioco.",
+      "tr": "Bizim looklarımız ve oyuncuların paylaştıkları tek yerde. Hepsini resimde ücretsiz dene. Pro ile tek tıkla oyununda."
+     }
+    },
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/2.0.0/perf.jpg",
+     "Titre": {
+      "en": "Faster everywhere, and a Perf style",
+      "fr": "Plus rapide partout, et un style Perf",
+      "es": "Más rápida en todo, y un estilo Perf",
+      "pt": "Mais rápido em tudo, e um estilo Perf",
+      "ru": "Быстрее везде, и стиль Perf",
+      "de": "Überall schneller, und ein Perf-Style",
+      "pl": "Wszędzie szybciej, i styl Perf",
+      "it": "Più veloce ovunque, e uno stile Perf",
+      "tr": "Her yerde daha hızlı ve Perf stili"
+     },
+     "Texte": {
+      "en": "Pages open much faster, and the app uses less memory while you play. Small PC? Pick Perf: nothing moves, as light as possible. Free.",
+      "fr": "Les pages s'ouvrent bien plus vite, et l'appli prend moins de mémoire pendant que tu joues. Petit PC ? Prends Perf : rien ne bouge, le plus léger possible. Gratuit.",
+      "es": "Las páginas se abren mucho más rápido y la app usa menos memoria mientras juegas. ¿PC modesto? Elige Perf: nada se mueve, lo más ligero posible. Gratis.",
+      "pt": "As páginas abrem bem mais rápido e o app usa menos memória enquanto você joga. PC fraco? Escolha Perf: nada se mexe, o mais leve possível. Grátis.",
+      "ru": "Страницы открываются намного быстрее, а в игре приложение занимает меньше памяти. Слабый ПК? Выбери Perf: ничего не движется, минимум нагрузки. Бесплатно.",
+      "de": "Seiten öffnen viel schneller, und die App braucht beim Spielen weniger Speicher. Kleiner PC? Nimm Perf: Nichts bewegt sich, so leicht wie möglich. Gratis.",
+      "pl": "Strony otwierają się dużo szybciej, a w grze aplikacja zajmuje mniej pamięci. Słabszy PC? Wybierz Perf: nic się nie rusza, najlżej jak się da. Za darmo.",
+      "it": "Le pagine si aprono molto più in fretta e l'app usa meno memoria mentre giochi. PC modesto? Scegli Perf: niente si muove, il più leggero possibile. Gratis.",
+      "tr": "Sayfalar çok daha hızlı açılır, uygulama sen oynarken daha az bellek kullanır. Zayıf bilgisayar mı? Perf'i seç: hiçbir şey hareket etmez, en hafif hâli. Ücretsiz."
+     }
+    },
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/2.0.0/createurs.jpg",
+     "Titre": {
+      "en": "The creator program is open",
+      "fr": "Le programme créateurs est ouvert",
+      "es": "El programa de creadores está abierto",
+      "pt": "O programa de criadores está aberto",
+      "ru": "Программа для авторов открыта",
+      "de": "Das Creator-Programm ist offen",
+      "pl": "Program dla twórców jest otwarty",
+      "it": "Il programma creator è aperto",
+      "tr": "İçerik üreticisi programı açıldı"
+     },
+     "Texte": {
+      "en": "Make gaming videos and share your code. For each online purchase with it: €2 per lifetime Pro, €1 per paid month (12 months at most). See Settings in 2.0.",
+      "fr": "Fais des vidéos de jeux et partage ton code. Pour chaque achat en ligne avec : 2 € par Pro à vie, 1 € par mois payé (12 mois au plus). Voir Réglages dans la 2.0.",
+      "es": "Haz vídeos de juegos y comparte tu código. Por cada compra en línea con él: 2 € por Pro de por vida, 1 € por mes pagado (12 meses como máximo). Mira Ajustes en la 2.0.",
+      "pt": "Faça vídeos de jogos e compartilhe seu código. Por compra online com ele: 2 € por Pro vitalício, 1 € por mês pago (12 meses no máximo). Veja Ajustes na 2.0.",
+      "ru": "Снимай видео об играх и делись кодом. За онлайн-покупку с ним: 2 € за бессрочный Pro, 1 € за оплаченный месяц (не больше 12 месяцев). Смотри настройки в 2.0.",
+      "de": "Mach Gaming-Videos und teile deinen Code. Pro Online-Kauf damit: 2 € für Pro Lifetime, 1 € pro bezahltem Monat (höchstens 12 Monate). In 2.0 in den Einstellungen.",
+      "pl": "Nagrywaj filmy o grach i dziel się kodem. Za zakup online z kodem: 2 € za Pro dożywotnie, 1 € za opłacony miesiąc (najwyżej 12 miesięcy). Zobacz Ustawienia w 2.0.",
+      "it": "Fai video di giochi e condividi il tuo codice. Per ogni acquisto online: 2 € per Pro a vita, 1 € per mese pagato (al massimo 12 mesi). Vedi Impostazioni nella 2.0.",
+      "tr": "Oyun videoları çek, kodunu paylaş. Kodunla internetten her alımda: ömür boyu Pro için €2, ödenen her ay için €1 (en fazla 12 ay). 2.0'da Ayarlar'a bak."
+     }
+    }
+   ]
+  },
+  {
    "Version": "1.9.5",
    "Items": [
     {
