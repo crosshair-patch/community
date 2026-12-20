@@ -1,6 +1,18 @@
 {
  "Crosshairs": [
   {
+   "Nom": "Pixel Art",
+   "Code": "CX-AmNgYGBgYmBRExcXEmL-wPCHwZ6B_wCIwf8fGaBIMagzAXX9t7YGaWJgDQVysiYwMLCtRGOEhq0MDVu1atXKLCAxDcaYGpo1NRRTMYQRGsBgsIURAA"
+  },
+  {
+   "Nom": "Red Pixel",
+   "Code": "CX-AmP4b23NxMCiJiEhIMB8AAH_QwGymMEWRgA"
+  },
+  {
+   "Nom": "Cyan X",
+   "Code": "CX-AQAA__8DMgUiBhwICBgwrAI"
+  },
+  {
    "Nom": "Magenta Pixel",
    "Code": "CX-AmP4z_CfRU1Sgk-ApUGRAQgUBBQZDBQYG1h4GFo4WEAiLYwKBi1MAA"
   },
@@ -15282,7 +15294,7 @@
    "Joueurs": 9
   }
  ],
- "Total": 4393,
+ "Total": 4396,
  "Paquets": [
   "0001-5334a7f4d3.json"
  ]
