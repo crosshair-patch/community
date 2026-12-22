@@ -1,6 +1,136 @@
 {
  "Versions": [
   {
+   "Version": "2.1.0",
+   "Items": [
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/2.1.0/ping.jpg",
+     "Titre": {
+      "en": "New: Ping Booster (beta, Pro)",
+      "fr": "Nouveau : Ping Booster (bêta, Pro)",
+      "es": "Nuevo: Ping Booster (beta, Pro)",
+      "pt": "Novo: Ping Booster (beta, Pro)",
+      "ru": "Новое: Ping Booster (бета, Pro)",
+      "de": "Neu: Ping Booster (Beta, Pro)",
+      "pl": "Nowość: Ping Booster (beta, Pro)",
+      "it": "Novità: Ping Booster (beta, Pro)",
+      "tr": "Yeni: Ping Booster (beta, Pro)"
+     },
+     "Texte": {
+      "en": "One click sets your network card to full power. Then test your connection: the app shows what makes you lag. It's a beta: the result depends on your PC.",
+      "fr": "Un clic met ta carte réseau à pleine puissance. Teste ensuite ta connexion : l'appli montre ce qui te fait laguer. C'est une bêta : le résultat dépend de ton PC.",
+      "es": "Un clic pone tu tarjeta de red a máxima potencia. Luego prueba tu conexión: la app muestra lo que te causa lag. Es una beta: el resultado depende de tu PC.",
+      "pt": "Um clique coloca sua placa de rede na potência máxima. Depois teste sua conexão: o app mostra o que te dá lag. É um beta: o resultado depende do seu PC.",
+      "ru": "Один клик включает сетевую карту на полную мощность. Потом проверь подключение: приложение покажет, из-за чего лагает. Это бета: результат зависит от твоего ПК.",
+      "de": "Ein Klick bringt deine Netzwerkkarte auf volle Leistung. Teste dann deine Verbindung: Die App zeigt, warum du laggst. Es ist eine Beta: Das Ergebnis hängt von deinem PC ab.",
+      "pl": "Jedno kliknięcie ustawia kartę sieciową na pełną moc. Potem przetestuj połączenie: aplikacja pokaże, czemu laguje. To beta: wynik zależy od twojego PC.",
+      "it": "Un clic mette la scheda di rete alla massima potenza. Poi testa la connessione: l'app mostra perché laggi. È una beta: il risultato dipende dal tuo PC.",
+      "tr": "Tek tık ağ kartını tam güce alır. Sonra bağlantını test et: uygulama neden lag yaşadığını gösterir. Bu bir beta: sonuç bilgisayarına bağlı."
+     }
+    },
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/2.1.0/jeux.jpg",
+     "Titre": {
+      "en": "Your game's settings in 1 click (Pro)",
+      "fr": "Les réglages de ton jeu en 1 clic (Pro)",
+      "es": "Los ajustes de tu juego en 1 clic (Pro)",
+      "pt": "As configurações do seu jogo em 1 clique (Pro)",
+      "ru": "Настройки твоей игры в 1 клик (Pro)",
+      "de": "Deine Spieleinstellungen mit 1 Klick (Pro)",
+      "pl": "Ustawienia twojej gry w 1 kliknięcie (Pro)",
+      "it": "Le impostazioni del tuo gioco in 1 clic (Pro)",
+      "tr": "1 tıkla oyununun ayarları (Pro)"
+     },
+     "Texte": {
+      "en": "Pick Max FPS or Competitive: the app sets the game for you, in 21 games. For 6 more, you get the list to copy in their menu. One click puts everything back.",
+      "fr": "Choisis Max FPS ou Compétitif : l'appli règle le jeu pour toi, dans 21 jeux. Pour 6 autres, tu as la liste à recopier dans leur menu. Un clic annule tout.",
+      "es": "Elige Máx. FPS o Competitivo: la app ajusta el juego por ti, en 21 juegos. Para otros 6, tienes la lista para copiarla en su menú. Un clic lo deja todo como antes.",
+      "pt": "Escolha Máx. FPS ou Competitivo: o app ajusta o jogo para você, em 21 jogos. Para outros 6, você tem a lista para copiar no menu deles. Um clique desfaz tudo.",
+      "ru": "Выбери «Макс. FPS» или «Соревновательный»: приложение само настроит 21 игру. Ещё для 6 игр есть список для меню игры. Один клик вернёт всё как было.",
+      "de": "Wähl Max FPS oder Kompetitiv: Die App stellt das Spiel für dich ein, in 21 Spielen. Für 6 weitere bekommst du die Liste für ihr Menü. Ein Klick macht alles rückgängig.",
+      "pl": "Wybierz Max FPS lub Rywalizacja: aplikacja ustawi grę za ciebie, w 21 grach. Dla 6 kolejnych dostajesz listę do ustawienia w ich menu. Jedno kliknięcie cofa wszystko.",
+      "it": "Scegli Max FPS o Competitivo: l'app imposta il gioco per te, in 21 giochi. Per altri 6 hai la lista da copiare nel loro menu. Un clic rimette tutto com'era.",
+      "tr": "Maks FPS ya da Rekabetçi'yi seç: uygulama 21 oyunda ayarları senin için yapar. 6 oyun için de menülerine gireceğin liste hazır. Tek tık her şeyi geri alır."
+     }
+    },
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/2.1.0/fps.jpg",
+     "Titre": {
+      "en": "Is your PC set up right? Check it for free",
+      "fr": "Ton PC est-il bien réglé ? Regarde gratuitement",
+      "es": "¿Tu PC está bien ajustado? Míralo gratis",
+      "pt": "Seu PC está bem ajustado? Veja grátis",
+      "ru": "Твой ПК хорошо настроен? Проверь бесплатно",
+      "de": "Ist dein PC gut eingestellt? Prüf es gratis",
+      "pl": "Czy twój PC jest dobrze ustawiony? Sprawdź za darmo",
+      "it": "Il tuo PC è impostato bene? Controlla gratis",
+      "tr": "PC'n iyi ayarlı mı? Ücretsiz bak"
+     },
+     "Texte": {
+      "en": "Open the FPS page: the app reads your settings, changes nothing, and tells you if some still need fixing. Pro shows which ones and fixes them in one click.",
+      "fr": "Ouvre la page FPS : l'appli lit tes réglages, sans rien changer, et te dit s'il en reste à corriger. La Pro montre lesquels et les corrige en un clic.",
+      "es": "Abre la página FPS: la app lee tus ajustes, sin cambiar nada, y te dice si quedan algunos por corregir. Pro te muestra cuáles y los corrige en un clic.",
+      "pt": "Abra a página FPS: o app lê seus ajustes, sem mudar nada, e diz se ainda há algum para corrigir. O Pro mostra quais e corrige em um clique.",
+      "ru": "Открой страницу FPS: приложение прочитает настройки, ничего не меняя, и скажет, осталось ли что исправить. Pro покажет, что именно, и исправит в один клик.",
+      "de": "Öffne die FPS-Seite: Die App liest deine Einstellungen, ändert nichts und sagt dir, ob noch etwas zu beheben ist. Pro zeigt dir, was, und behebt es mit einem Klick.",
+      "pl": "Otwórz stronę FPS: aplikacja odczyta ustawienia, nic nie zmieniając, i powie, czy zostało coś do poprawy. Pro pokaże co i poprawi to jednym kliknięciem.",
+      "it": "Apri la pagina FPS: l'app legge le tue impostazioni, senza cambiare nulla, e ti dice se ne restano da sistemare. Pro ti mostra quali e le sistema in un clic.",
+      "tr": "FPS sayfasını aç: uygulama ayarlarını okur, hiçbir şeyi değiştirmez ve düzeltilecek ayar kalıp kalmadığını söyler. Pro hangileri olduğunu gösterir ve tek tıkla düzeltir."
+     }
+    },
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/2.1.0/setup.jpg",
+     "Titre": {
+      "en": "Ping Booster on your Dashboard, new click sounds",
+      "fr": "Ping Booster au Tableau de bord, nouveaux sons",
+      "es": "Ping Booster en tu Panel y nuevos sonidos",
+      "pt": "Ping Booster no seu Painel e novos sons",
+      "ru": "Ping Booster на Панели и новые звуки кликов",
+      "de": "Ping Booster in der Übersicht, neue Klicksounds",
+      "pl": "Ping Booster na Pulpicie i nowe dźwięki",
+      "it": "Ping Booster nel Pannello e nuovi suoni",
+      "tr": "Pano'da Ping Booster ve yeni tıklama sesleri"
+     },
+     "Texte": {
+      "en": "The Dashboard now has Ping Booster. The click sounds are new, and you can turn them off in Settings. The library no longer shows the same image twice.",
+      "fr": "Le Tableau de bord a maintenant le Ping Booster. Les sons au clic sont nouveaux, et tu peux les couper dans les Réglages. Plus d'images en double dans la bibliothèque.",
+      "es": "El Panel ahora tiene Ping Booster. Los sonidos al hacer clic son nuevos, y puedes quitarlos en Ajustes. La biblioteca ya no muestra dos veces la misma imagen.",
+      "pt": "O Painel agora tem o Ping Booster. Os sons de clique são novos, e dá para desligar em Ajustes. A biblioteca não mostra mais a mesma imagem duas vezes.",
+      "ru": "На Панели появился Ping Booster. Звуки кликов новые, их можно выключить в настройках. В библиотеке одна и та же картинка больше не появляется дважды.",
+      "de": "Die Übersicht hat jetzt den Ping Booster. Die Klickgeräusche sind neu, in den Einstellungen kannst du sie ausschalten. Die Bibliothek zeigt kein Bild mehr doppelt.",
+      "pl": "Na Pulpicie jest teraz Ping Booster. Dźwięki kliknięć są nowe, możesz je wyłączyć w Ustawieniach. Biblioteka nie pokazuje już dwa razy tego samego obrazka.",
+      "it": "Il Pannello ora ha il Ping Booster. I suoni al clic sono nuovi, e puoi spegnerli nelle Impostazioni. La libreria non mostra più due volte la stessa immagine.",
+      "tr": "Pano'da artık Ping Booster var. Tıklama sesleri yeni, Ayarlar'dan kapatabilirsin. Kütüphane artık aynı resmi iki kez göstermiyor."
+     }
+    },
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/2.1.0/couleurs.jpg",
+     "Titre": {
+      "en": "Free colours: any game, for 24 hours",
+      "fr": "Couleurs gratuites : tous tes jeux, pendant 24 h",
+      "es": "Colores gratis: cualquier juego, durante 24 h",
+      "pt": "Cores grátis: qualquer jogo, por 24 h",
+      "ru": "Бесплатные цвета: любая игра, 24 часа",
+      "de": "Gratis-Farben: jedes Spiel, 24 Stunden lang",
+      "pl": "Darmowe kolory: każda gra, przez 24 godziny",
+      "it": "Colori gratis: qualsiasi gioco, per 24 ore",
+      "tr": "Ücretsiz renkler: her oyunda, 24 saat"
+     },
+     "Texte": {
+      "en": "Saturation up to 200% and brightness in any game, free for 24 hours on your PC. Then they come with Pro. Before, it was free only in Rob Run, with no time limit.",
+      "fr": "Saturation jusqu'à 200 % et luminosité dans tous tes jeux, gratuites 24 h sur ton PC. Ensuite, c'est avec la Pro. Avant : gratuit sans limite, mais seulement dans Rob Run.",
+      "es": "Saturación hasta 200 % y brillo en cualquier juego, gratis 24 h en tu PC. Luego vienen con Pro. Antes, era gratis solo en Rob Run, sin límite de tiempo.",
+      "pt": "Saturação até 200% e brilho em qualquer jogo, grátis por 24 h no seu PC. Depois, só com o Pro. Antes, era grátis só no Rob Run, sem limite de tempo.",
+      "ru": "Насыщенность до 200 % и яркость в любой игре, бесплатно 24 часа на твоём ПК. Потом с Pro. Раньше это было бесплатно только в Rob Run, без ограничения по времени.",
+      "de": "Sättigung bis 200 % und Helligkeit in jedem Spiel, 24 Stunden gratis auf deinem PC. Danach mit Pro. Vorher war es nur in Rob Run gratis, ohne Zeitlimit.",
+      "pl": "Nasycenie do 200% i jasność w każdej grze, za darmo przez 24 godziny na twoim PC. Potem z Pro. Wcześniej było za darmo tylko w Rob Run, bez limitu czasu.",
+      "it": "Saturazione fino al 200 % e luminosità in qualsiasi gioco, gratis per 24 ore sul tuo PC. Poi con Pro. Prima era gratis solo in Rob Run, senza limiti di tempo.",
+      "tr": "Her oyunda %200'e kadar doygunluk ve parlaklık, PC'nde 24 saat ücretsiz. Sonra Pro ile. Önceden sadece Rob Run'da ücretsizdi, süre sınırı yoktu."
+     }
+    }
+   ]
+  },
+  {
    "Version": "2.0.1",
    "Items": []
   },
