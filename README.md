@@ -1,6 +1,6 @@
 # Crosshair Patch
 
-**Free crosshair overlay for PC games on Windows 10 and 11.** Pick from 466 free crosshairs or build your own. Version 2.0 also gives you saturation up to 200% in Rob Run for free. Pro adds every game colour, potato graphics and FPS tools.
+**Free crosshair overlay for PC games on Windows 10 and 11.** Free crosshairs in every style, and a free builder to make any crosshair you want. Boost your colours in any game, free for 24 hours. Pro adds 4,500+ community crosshairs, every colour setting, potato graphics, FPS tools and Ping Booster.
 
 ![Crosshair Patch 2.0: the Colours page in front, two other styles of the app behind](apercu-2.0.jpg)
 
@@ -10,13 +10,12 @@
 - **Help:** [support](https://crosshairpatch.com/support/)
 - **Privacy:** [privacy policy](PRIVACY.md)
 
-## What is new in 2.0
+## What is new in 2.1
 
-- Looks made by players, a look for each game, a key for each look (Pro)
-- Ten living themes for the Hard style, and Perf, a new light style where nothing moves
-- My PC shows what holds your FPS back, and an FPS counter (Pro)
-- A second crosshair on top of the first, and CS2 crosshair codes
-- Zoom & Dark Boost is now a separate add-on. Already paid for Pro before 2.0? It is included. Get lifetime Pro before January 6: Dark Boost and the zoom are yours forever. Some games can forbid them: read your game's rules first.
+- Ping Booster (beta, Pro): sets up your network card and tests your connection
+- Game settings (Pro): Max FPS or Competitive in 1 click in 21 games, and the list to copy for 6 others
+- FPS check: see for free if there is something left to optimise on your PC
+- Colours: saturation up to 200% in any game, free for 24 hours on each PC. After that, they come with Pro
 
 ## What is in this repository
 
