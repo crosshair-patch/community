@@ -1,6 +1,136 @@
 {
  "Versions": [
   {
+   "Version": "2.2.0",
+   "Items": [
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/2.2.0/code.jpg",
+     "Titre": {
+      "en": "Your whole setup in 5 characters",
+      "fr": "Tout ton setup en 5 signes",
+      "es": "Todo tu setup en 5 caracteres",
+      "pt": "Seu setup inteiro em 5 caracteres",
+      "ru": "Весь сетап в 5 символах",
+      "de": "Dein ganzes Setup in 5 Zeichen",
+      "pl": "Cały setup w 5 znakach",
+      "it": "Tutto il tuo setup in 5 caratteri",
+      "tr": "Tüm setup'ın 5 karakterde"
+     },
+     "Texte": {
+      "en": "Crosshair, colours, game settings: one short code for everything. Your friends type it in the search bar, see the setup first, then use it in one click.",
+      "fr": "Viseur, couleurs, réglages du jeu : un code court pour tout. Tes potes le tapent dans la recherche, voient d'abord le setup, puis l'utilisent en un clic.",
+      "es": "Mira, colores, ajustes del juego: un código corto para todo. Tus amigos lo escriben en la búsqueda, ven primero el setup y lo usan en un clic.",
+      "pt": "Mira, cores, configurações do jogo: um código curto para tudo. Seus amigos digitam na busca, veem o setup primeiro e usam em um clique.",
+      "ru": "Прицел, цвета, настройки игры: один короткий код на всё. Друзья вводят его в поиск, сначала видят сетап, а потом включают в один клик.",
+      "de": "Fadenkreuz, Farben, Spieleinstellungen: ein kurzer Code für alles. Freunde tippen ihn in die Suche, sehen zuerst das Setup und nutzen es mit einem Klick.",
+      "pl": "Celownik, kolory, ustawienia gry: jeden krótki kod na wszystko. Znajomi wpisują go w wyszukiwarce, najpierw widzą setup, potem używają jednym kliknięciem.",
+      "it": "Mirino, colori, impostazioni del gioco: un codice corto per tutto. I tuoi amici lo scrivono nella ricerca, vedono prima il setup e lo usano con un clic.",
+      "tr": "Nişangah, renkler, oyun ayarları: hepsi için tek kısa kod. Arkadaşların aramaya yazar, önce setup'ı görür, sonra tek tıkla kullanır."
+     }
+    },
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/2.2.0/accueil.jpg",
+     "Titre": {
+      "en": "New home page: click, it changes",
+      "fr": "Nouvel accueil : tu cliques, ça change",
+      "es": "Nuevo inicio: haces clic y cambia",
+      "pt": "Nova tela inicial: clicou, mudou",
+      "ru": "Новая главная: нажал, и всё изменилось",
+      "de": "Neue Startseite: Klick, und es ändert sich",
+      "pl": "Nowa strona główna: klik i zmiana",
+      "it": "Nuova home: clicchi e cambia",
+      "tr": "Yeni ana sayfa: tıkla, değişsin"
+     },
+     "Texte": {
+      "en": "The crosshairs and colours of the moment are on the home page, shown on a picture of your game. Pick one: it changes right away in your game.",
+      "fr": "Les viseurs et les couleurs du moment sont sur l'accueil, montrés sur une image de ton jeu. Choisis : ça change tout de suite dans ton jeu.",
+      "es": "Las miras y los colores del momento están en el inicio, sobre una imagen de tu juego. Elige: cambia al momento en tu juego.",
+      "pt": "As miras e as cores do momento estão na tela inicial, em uma imagem do seu jogo. Escolha: muda na hora no seu jogo.",
+      "ru": "Популярные прицелы и цвета теперь на главной, на картинке твоей игры. Выбери: в игре всё сразу изменится.",
+      "de": "Fadenkreuze und Farben im Trend sind auf der Startseite, gezeigt auf einem Bild deines Spiels. Wähl etwas: Es ändert sich sofort im Spiel.",
+      "pl": "Celowniki i kolory na czasie są na stronie głównej, pokazane na obrazie z twojej gry. Wybierz: od razu zmieni się w grze.",
+      "it": "I mirini e i colori del momento sono nella home, mostrati su un'immagine del tuo gioco. Scegli: cambia subito nel gioco.",
+      "tr": "Popüler nişangahlar ve renkler ana sayfada, oyununun bir resmi üzerinde. Seç: oyununda hemen değişir."
+     }
+    },
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/2.2.0/regles.jpg",
+     "Titre": {
+      "en": "Allowed in my game?",
+      "fr": "Autorisé dans mon jeu ?",
+      "es": "¿Permitido en mi juego?",
+      "pt": "Permitido no meu jogo?",
+      "ru": "Можно ли в моей игре?",
+      "de": "In meinem Spiel erlaubt?",
+      "pl": "Dozwolone w mojej grze?",
+      "it": "Permesso nel mio gioco?",
+      "tr": "Oyunumda izin var mı?"
+     },
+     "Texte": {
+      "en": "For 27 games, see what the publisher says about crosshairs, colours, zoom and the rest, with a link to the official rule. Find it in Settings, or search \"rules\".",
+      "fr": "Pour 27 jeux, regarde ce que dit l'éditeur sur les viseurs, les couleurs, le zoom et le reste, avec un lien vers la règle officielle. C'est dans les Réglages, ou cherche « règles ».",
+      "es": "Para 27 juegos, mira lo que dice la editora sobre miras, colores, zoom y lo demás, con un enlace a la regla oficial. Está en Ajustes, o busca «regla».",
+      "pt": "Para 27 jogos, veja o que a editora diz sobre miras, cores, zoom e o resto, com um link para a regra oficial. Está em Ajustes, ou busque \"regra\".",
+      "ru": "Для 27 игр: что издатель говорит о прицелах, цветах, зуме и остальном, со ссылкой на официальное правило. Это в настройках, или введи в поиск «правила».",
+      "de": "Für 27 Spiele: was der Publisher zu Fadenkreuzen, Farben, Zoom und dem Rest sagt, mit Link zur offiziellen Regel. In den Einstellungen, oder such nach „Regeln“.",
+      "pl": "Dla 27 gier: co wydawca mówi o celownikach, kolorach, zoomie i reszcie, z linkiem do oficjalnej zasady. Znajdziesz to w Ustawieniach albo szukaj „zasady”.",
+      "it": "Per 27 giochi: cosa dice l'editore su mirini, colori, zoom e il resto, con un link alla regola ufficiale. È nelle Impostazioni, oppure cerca «regole».",
+      "tr": "27 oyun için: yayıncı nişangah, renk, zoom ve diğerleri hakkında ne diyor, resmî kuralın bağlantısıyla. Ayarlar'da, ya da aramaya \"kural\" yaz."
+     }
+    },
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/2.2.0/attente.jpg",
+     "Titre": {
+      "en": "Game settings, even mid-game (Pro)",
+      "fr": "Réglages du jeu, même en pleine partie (Pro)",
+      "es": "Ajustes del juego, incluso jugando (Pro)",
+      "pt": "Ajustes do jogo, mesmo jogando (Pro)",
+      "ru": "Настройки игры, даже во время матча (Pro)",
+      "de": "Spieleinstellungen, sogar mitten im Spiel (Pro)",
+      "pl": "Ustawienia gry, nawet w trakcie gry (Pro)",
+      "it": "Impostazioni del gioco, anche mentre giochi (Pro)",
+      "tr": "Oyun ayarları, oynarken bile (Pro)"
+     },
+     "Texte": {
+      "en": "Pick Max FPS or Competitive while you play: the app waits, then sets everything as soon as you close the game. It works in 19 games, and 7 more have a list to copy.",
+      "fr": "Choisis Max FPS ou Compétitif pendant ta partie : l'appli attend, puis règle tout dès que tu fermes le jeu. Ça marche dans 19 jeux, et 7 autres ont une liste à recopier.",
+      "es": "Elige Máx. FPS o Competitivo mientras juegas: la app espera y lo ajusta todo en cuanto cierras el juego. Funciona en 19 juegos, y otros 7 tienen una lista para copiar.",
+      "pt": "Escolha Máx. FPS ou Competitivo enquanto joga: o app espera e ajusta tudo assim que você fecha o jogo. Funciona em 19 jogos, e outros 7 têm uma lista para copiar.",
+      "ru": "Выбери «Макс. FPS» или «Соревновательный» прямо во время игры: приложение подождёт и всё настроит, как только ты её закроешь. Работает в 19 играх, ещё для 7 есть список.",
+      "de": "Wähl Max FPS oder Kompetitiv, während du spielst: Die App wartet und stellt alles ein, sobald du das Spiel schließt. In 19 Spielen, für 7 weitere gibt es eine Liste.",
+      "pl": "Wybierz Max FPS lub Rywalizacja w trakcie gry: aplikacja poczeka i ustawi wszystko, gdy tylko zamkniesz grę. Działa w 19 grach, a dla 7 kolejnych jest lista.",
+      "it": "Scegli Max FPS o Competitivo mentre giochi: l'app aspetta e imposta tutto appena chiudi il gioco. Funziona in 19 giochi, e altri 7 hanno una lista da copiare.",
+      "tr": "Oynarken Maks FPS ya da Rekabetçi'yi seç: uygulama bekler, oyunu kapatınca her şeyi ayarlar. 19 oyunda çalışır, 7 oyunun da listesi var."
+     }
+    },
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/2.2.0/latence.jpg",
+     "Titre": {
+      "en": "Less latency (Pro, NVIDIA)",
+      "fr": "Moins de latence (Pro, NVIDIA)",
+      "es": "Menos latencia (Pro, NVIDIA)",
+      "pt": "Menos latência (Pro, NVIDIA)",
+      "ru": "Меньше задержка (Pro, NVIDIA)",
+      "de": "Weniger Latenz (Pro, NVIDIA)",
+      "pl": "Mniejsze opóźnienie (Pro, NVIDIA)",
+      "it": "Meno latenza (Pro, NVIDIA)",
+      "tr": "Daha az gecikme (Pro, NVIDIA)"
+     },
+     "Texte": {
+      "en": "A new switch under the Boost button: less delay between your mouse and the screen. On some PCs it can cost a few FPS or cause stutters. If it does, turn it off.",
+      "fr": "Un nouvel interrupteur sous le bouton Boost : moins de délai entre ta souris et l'écran. Sur certains PC, ça peut coûter quelques FPS ou créer des saccades. Si ça t'arrive, coupe-le.",
+      "es": "Un nuevo interruptor bajo el botón Boost: menos retraso entre tu ratón y la pantalla. En algunos PC puede costar unos FPS o causar tirones. Si te pasa, apágalo.",
+      "pt": "Uma nova chave embaixo do botão Boost: menos atraso entre o mouse e a tela. Em alguns PCs pode custar alguns FPS ou causar travadinhas. Se acontecer, desligue.",
+      "ru": "Новый переключатель под кнопкой буста: меньше задержка между мышью и экраном. На некоторых ПК это может стоить нескольких FPS или вызвать рывки. Тогда выключи его.",
+      "de": "Ein neuer Schalter unter dem Boost-Knopf: weniger Verzögerung zwischen Maus und Bildschirm. Auf manchen PCs kostet das ein paar FPS oder es ruckelt. Dann schalt ihn aus.",
+      "pl": "Nowy przełącznik pod przyciskiem Boost: mniejsze opóźnienie między myszką a ekranem. Na niektórych PC może kosztować kilka FPS albo powodować przycięcia. Wtedy go wyłącz.",
+      "it": "Un nuovo interruttore sotto il pulsante Boost: meno ritardo tra il mouse e lo schermo. Su alcuni PC può costare qualche FPS o creare scatti. Se succede, spegnilo.",
+      "tr": "Boost düğmesinin altında yeni bir anahtar: fare ile ekran arasında daha az gecikme. Bazı PC'lerde birkaç FPS'e mal olabilir ya da takılma yapabilir. Olursa kapat."
+     }
+    }
+   ]
+  },
+  {
    "Version": "2.1.0",
    "Items": [
     {
