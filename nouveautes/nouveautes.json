@@ -1,6 +1,61 @@
 {
  "Versions": [
   {
+   "Version": "2.2.1",
+   "Items": [
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/2.2.1/limite.jpg",
+     "Titre": {
+      "en": "What holds your FPS back? (Pro)",
+      "fr": "Qu'est-ce qui limite tes FPS ? (Pro)",
+      "es": "¿Qué frena tus FPS? (Pro)",
+      "pt": "O que segura seus FPS? (Pro)",
+      "ru": "Что ограничивает твой FPS? (Pro)",
+      "de": "Was bremst deine FPS? (Pro)",
+      "pl": "Co ogranicza twoje FPS? (Pro)",
+      "it": "Cosa limita i tuoi FPS? (Pro)",
+      "tr": "FPS'ini ne sınırlıyor? (Pro)"
+     },
+     "Texte": {
+      "en": "New measure: play for 5 minutes, and the app names what holds you back (graphics card, processor, memory, background apps or an FPS limit), with the numbers and what to change. It's in FPS > My PC.",
+      "fr": "Nouvelle mesure : joue 5 minutes, et l'appli te dit ce qui te freine (carte graphique, processeur, mémoire, applis ouvertes ou limite de FPS), avec les chiffres et quoi changer. C'est dans FPS > Mon PC.",
+      "es": "Nueva medición: juega 5 minutos y la app te dice qué te frena (tarjeta gráfica, procesador, memoria, apps abiertas o un límite de FPS), con los números y qué cambiar. Está en FPS > Mi PC.",
+      "pt": "Nova medição: jogue 5 minutos e o app diz o que segura você (placa de vídeo, processador, memória, apps abertos ou um limite de FPS), com os números e o que mudar. Está em FPS > Meu PC.",
+      "ru": "Новый замер: поиграй 5 минут, и приложение скажет, что тебя тормозит (видеокарта, процессор, память, фоновые программы или лимит FPS), покажет цифры и что изменить. Это в FPS > Мой ПК.",
+      "de": "Neue Messung: Spiel 5 Minuten, und die App sagt dir, was dich bremst (Grafikkarte, Prozessor, Speicher, offene Apps oder ein FPS-Limit), mit Zahlen und was du ändern kannst. Zu finden unter FPS > Mein PC.",
+      "pl": "Nowy pomiar: zagraj 5 minut, a aplikacja powie, co cię hamuje (karta graficzna, procesor, pamięć, otwarte aplikacje lub limit FPS), poda liczby i co zmienić. Znajdziesz to w FPS > Mój PC.",
+      "it": "Nuova misura: gioca 5 minuti e l'app ti dice cosa ti frena (scheda grafica, processore, memoria, app aperte o un limite di FPS), con i numeri e cosa cambiare. È in FPS > Il mio PC.",
+      "tr": "Yeni ölçüm: 5 dakika oyna, uygulama seni neyin yavaşlattığını söylesin (ekran kartı, işlemci, bellek, açık uygulamalar veya FPS sınırı), rakamlarla ve ne değiştireceğinle birlikte. FPS > Bilgisayarım bölümünde."
+     }
+    },
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/2.2.1/codes.jpg",
+     "Titre": {
+      "en": "New share codes",
+      "fr": "Nouveaux codes de partage",
+      "es": "Nuevos códigos para compartir",
+      "pt": "Novos códigos para compartilhar",
+      "ru": "Новые коды для обмена",
+      "de": "Neue Codes zum Teilen",
+      "pl": "Nowe kody do udostępniania",
+      "it": "Nuovi codici da condividere",
+      "tr": "Yeni paylaşım kodları"
+     },
+     "Texte": {
+      "en": "Crosshair, colour and setup codes have a new format. Everything you saved stays. A long code made before this update no longer opens: ask for a new one. 5-character codes still work.",
+      "fr": "Les codes de viseur, de couleurs et de setup ont un nouveau format. Tout ce que tu as enregistré reste. Un long code fait avant cette mise à jour ne s'ouvre plus : demande-en un nouveau. Les codes de 5 signes marchent toujours.",
+      "es": "Los códigos de mira, colores y setup tienen un formato nuevo. Todo lo que guardaste se queda. Un código largo hecho antes de esta actualización ya no se abre: pide uno nuevo. Los códigos de 5 caracteres siguen funcionando.",
+      "pt": "Os códigos de mira, cores e setup têm um formato novo. Tudo o que você salvou continua. Um código longo feito antes desta atualização não abre mais: peça um novo. Os códigos de 5 caracteres continuam funcionando.",
+      "ru": "У кодов прицела, цветов и сетапа новый формат. Всё, что ты сохранил, остаётся. Длинный код, созданный до этого обновления, больше не открывается: попроси новый. Коды из 5 символов работают как раньше.",
+      "de": "Codes für Fadenkreuz, Farben und Setup haben ein neues Format. Alles Gespeicherte bleibt. Ein langer Code von vor diesem Update öffnet sich nicht mehr: Frag nach einem neuen. Codes mit 5 Zeichen gehen weiterhin.",
+      "pl": "Kody celownika, kolorów i setupu mają nowy format. Wszystko, co masz zapisane, zostaje. Długi kod sprzed tej aktualizacji już się nie otworzy: poproś o nowy. Kody z 5 znaków nadal działają.",
+      "it": "I codici di mirino, colori e setup hanno un nuovo formato. Tutto ciò che hai salvato resta. Un codice lungo creato prima di questo aggiornamento non si apre più: chiedine uno nuovo. I codici da 5 caratteri funzionano ancora.",
+      "tr": "Nişangah, renk ve setup kodlarının yeni bir formatı var. Kaydettiğin her şey duruyor. Bu güncellemeden önce yapılmış uzun bir kod artık açılmaz: yenisini iste. 5 karakterlik kodlar hâlâ çalışıyor."
+     }
+    }
+   ]
+  },
+  {
    "Version": "2.2.0",
    "Items": [
     {
