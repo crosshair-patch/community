@@ -1,6 +1,111 @@
 {
  "Versions": [
   {
+   "Version": "2.2.2",
+   "Items": [
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/2.2.2/dark-boost.jpg",
+     "Titre": {
+      "en": "A clearer Dark Boost",
+      "fr": "Un Dark Boost plus net",
+      "es": "Un Dark Boost más nítido",
+      "pt": "Um Dark Boost mais nítido",
+      "ru": "Dark Boost стал чётче",
+      "de": "Ein klarerer Dark Boost",
+      "pl": "Wyraźniejszy Dark Boost",
+      "it": "Un Dark Boost più nitido",
+      "tr": "Daha net bir Dark Boost"
+     },
+     "Texte": {
+      "en": "New curve: dark corners open up much more, and bright scenes stay almost normal instead of looking washed out. Your strength setting stays the same. For Zoom & Dark Boost owners.",
+      "fr": "Nouvelle courbe : les coins sombres s'éclaircissent bien plus, et les scènes claires restent presque normales au lieu de paraître délavées. Ta force réglée ne change pas. Pour ceux qui ont Zoom & Dark Boost.",
+      "es": "Nueva curva: los rincones oscuros se aclaran mucho más y las escenas claras quedan casi normales, sin verse lavadas. La fuerza que elegiste no cambia. Para quienes tienen Zoom & Dark Boost.",
+      "pt": "Nova curva: os cantos escuros clareiam bem mais, e as cenas claras ficam quase normais, sem parecer lavadas. A força que você escolheu não muda. Para quem tem Zoom & Dark Boost.",
+      "ru": "Новая кривая: тёмные углы видно гораздо лучше, а светлые сцены остаются почти обычными и не выглядят блёклыми. Твоя сила эффекта не меняется. Для владельцев Zoom & Dark Boost.",
+      "de": "Neue Kurve: Dunkle Ecken werden viel heller, und helle Szenen bleiben fast normal, statt ausgewaschen zu wirken. Deine eingestellte Stärke bleibt gleich. Für alle mit Zoom & Dark Boost.",
+      "pl": "Nowa krzywa: ciemne kąty rozjaśniają się dużo mocniej, a jasne sceny zostają prawie bez zmian i nie są wyblakłe. Twoja ustawiona siła się nie zmienia. Dla posiadaczy Zoom & Dark Boost.",
+      "it": "Nuova curva: gli angoli bui si schiariscono molto di più e le scene chiare restano quasi normali, senza sembrare slavate. La forza che hai scelto non cambia. Per chi ha Zoom & Dark Boost.",
+      "tr": "Yeni eğri: karanlık köşeler çok daha fazla aydınlanır, parlak sahneler ise soluk görünmek yerine neredeyse normal kalır. Seçtiğin güç değişmez. Zoom & Dark Boost sahipleri için."
+     }
+    },
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/2.2.2/connexion.jpg",
+     "Titre": {
+      "en": "Go online once after this update",
+      "fr": "Une connexion après la mise à jour",
+      "es": "Conéctate una vez tras actualizar",
+      "pt": "Conecte-se uma vez após atualizar",
+      "ru": "Один раз подключись к интернету",
+      "de": "Nach dem Update einmal online gehen",
+      "pl": "Połącz się raz po aktualizacji",
+      "it": "Connettiti una volta dopo l'aggiornamento",
+      "tr": "Güncellemeden sonra bir kez bağlan"
+     },
+     "Texte": {
+      "en": "Six paid features need the internet once on each PC: hide while aiming, weapon crosshairs, firing animation, a crosshair per game, zoom and Dark Boost. Open the app online: they come back by themselves in a few seconds, then work offline. Your settings stay, and there is nothing to pay again.",
+      "fr": "Six fonctions payantes ont besoin d'Internet une fois sur chaque PC : caché en visant, viseurs par arme, animation de tir, un viseur par jeu, zoom et Dark Boost. Ouvre l'appli en ligne : elles reviennent toutes seules en quelques secondes, puis marchent hors ligne. Tes réglages restent, et il n'y a rien à repayer.",
+      "es": "Seis funciones de pago necesitan Internet una vez en cada PC: oculta al apuntar, miras por arma, animación de disparo, una mira por juego, zoom y Dark Boost. Abre la app con conexión: vuelven solas en unos segundos y luego funcionan sin conexión. Tus ajustes se quedan y no hay que pagar de nuevo.",
+      "pt": "Seis recursos pagos precisam de internet uma vez em cada PC: oculta ao mirar, miras por arma, animação de tiro, uma mira por jogo, zoom e Dark Boost. Abra o app online: eles voltam sozinhos em alguns segundos e depois funcionam offline. Seus ajustes continuam e não é preciso pagar de novo.",
+      "ru": "Шести платным функциям нужен интернет один раз на каждом ПК: скрытие при прицеливании, прицелы для оружия, анимация выстрела, свой прицел для каждой игры, зум и Dark Boost. Открой приложение с интернетом: они вернутся сами за несколько секунд, а потом работают без сети. Настройки остаются, платить снова не нужно.",
+      "de": "Sechs bezahlte Funktionen brauchen auf jedem PC einmal Internet: beim Zielen ausblenden, Waffen-Fadenkreuze, Schussanimation, ein Fadenkreuz pro Spiel, Zoom und Dark Boost. Öffne die App online: Sie kommen in ein paar Sekunden von selbst zurück und laufen dann offline. Deine Einstellungen bleiben, und du musst nichts neu bezahlen.",
+      "pl": "Sześć płatnych funkcji wymaga internetu jeden raz na każdym PC: ukrywanie przy celowaniu, celowniki broni, animacja strzału, celownik dla każdej gry, zoom i Dark Boost. Otwórz aplikację online: wrócą same w kilka sekund, a potem działają bez internetu. Ustawienia zostają i nie trzeba płacić ponownie.",
+      "it": "Sei funzioni a pagamento hanno bisogno di Internet una volta su ogni PC: nascosto quando miri, mirini per arma, animazione di sparo, un mirino per gioco, zoom e Dark Boost. Apri l'app online: tornano da sole in pochi secondi, poi funzionano offline. Le tue impostazioni restano e non c'è nulla da ripagare.",
+      "tr": "Altı ücretli özellik her PC'de bir kez internet ister: nişan alırken gizleme, silah nişangahları, ateş animasyonu, oyuna özel nişangah, zoom ve Dark Boost. Uygulamayı internete bağlıyken aç: birkaç saniyede kendiliğinden döner, sonra çevrimdışı çalışır. Ayarların kalır, yeniden ödeme gerekmez."
+     }
+    },
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/2.2.2/aide-viseur.jpg",
+     "Titre": {
+      "en": "Crosshair not showing?",
+      "fr": "Tu ne vois pas ton viseur ?",
+      "es": "¿No ves tu mira?",
+      "pt": "Não vê sua mira?",
+      "ru": "Не видишь прицел?",
+      "de": "Fadenkreuz nicht zu sehen?",
+      "pl": "Nie widzisz celownika?",
+      "it": "Non vedi il mirino?",
+      "tr": "Nişangahını göremiyor musun?"
+     },
+     "Texte": {
+      "en": "A new window finds what hides it and shows you how to fix it, often in one click.",
+      "fr": "Une nouvelle fenêtre trouve ce qui le cache et te montre comment le régler, souvent en un clic.",
+      "es": "Una ventana nueva encuentra lo que la oculta y te muestra cómo arreglarlo, a menudo con un clic.",
+      "pt": "Uma nova janela descobre o que esconde a mira e mostra como resolver, muitas vezes com um clique.",
+      "ru": "Новое окно находит, что его скрывает, и показывает, как это исправить, часто одним кликом.",
+      "de": "Ein neues Fenster findet, was es verbirgt, und zeigt dir die Lösung, oft mit einem Klick.",
+      "pl": "Nowe okno znajduje, co go ukrywa, i pokazuje, jak to naprawić, często jednym kliknięciem.",
+      "it": "Una nuova finestra trova cosa lo nasconde e ti mostra come risolvere, spesso con un clic.",
+      "tr": "Yeni bir pencere onu neyin gizlediğini bulur ve nasıl düzelteceğini gösterir, çoğu zaman tek tıkla."
+     }
+    },
+    {
+     "Image": "https://raw.githubusercontent.com/crosshair-patch/community/main/nouveautes/2.2.2/demarrage.jpg",
+     "Titre": {
+      "en": "Start with Windows",
+      "fr": "Démarrer avec Windows",
+      "es": "Iniciar con Windows",
+      "pt": "Iniciar com o Windows",
+      "ru": "Запуск вместе с Windows",
+      "de": "Mit Windows starten",
+      "pl": "Uruchamianie z systemem Windows",
+      "it": "Avvia con Windows",
+      "tr": "Windows ile başlat"
+     },
+     "Texte": {
+      "en": "The app can now open by itself when you turn on your PC. It's off by default: turn it on in Settings.",
+      "fr": "L'appli peut maintenant s'ouvrir toute seule quand tu allumes ton PC. C'est éteint au départ : allume-le dans les Réglages.",
+      "es": "La app ya puede abrirse sola al encender el PC. Viene desactivado: actívalo en Ajustes.",
+      "pt": "O app agora pode abrir sozinho quando você liga o PC. Vem desligado: ligue em Ajustes.",
+      "ru": "Теперь приложение может само открываться при включении ПК. По умолчанию выключено: включи в настройках.",
+      "de": "Die App kann sich jetzt beim Start deines PCs von selbst öffnen. Das ist zuerst aus: Schalte es in den Einstellungen ein.",
+      "pl": "Aplikacja może teraz sama się otwierać po włączeniu PC. Domyślnie wyłączone: włącz w Ustawieniach.",
+      "it": "Ora l'app può aprirsi da sola quando accendi il PC. All'inizio è spento: attivalo nelle Impostazioni.",
+      "tr": "Uygulama artık PC'ni açtığında kendiliğinden açılabilir. Başta kapalıdır: Ayarlar'dan aç."
+     }
+    }
+   ]
+  },
+  {
    "Version": "2.2.1",
    "Items": [
     {
